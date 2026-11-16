@@ -1,38 +1,45 @@
-# Henry Ford: hai lần thất bại, lần thứ ba thành Ford Motor Company
+# Henry Ford: cuộc đời 1863–1947 (vòng 2)
 
-**Headline cố định (2 dòng, in hoa, từ trong *...* tô vàng):**
+**Headline cố định:**
 
 ```
-MUỐN *BỎ CUỘC*?
-NHỚ *2 LẦN THẤT BẠI* CỦA HENRY FORD
+CUỘC ĐỜI *HENRY FORD*
+TỪ TRANG TRẠI ĐẾN *MODEL T*
 ```
 
-- Phong cách `ty-phu`, 9:16, khoảng 58 giây, giọng Bodi tempo 1,2. Lời đọc: `narration.txt` (15 câu, 205 từ đếm theo khoảng trắng).
-- Cấu trúc 5 nhịp: móc (1) → tương phản (2) → địa ngục (3–7) → quyết định (8–9) → lật ngược + bài học (10–15).
-- Mọi dữ kiện: xem `sources.md`. **Không có câu trích trực tiếp** của Ford (các câu nổi tiếng đa phần là giai thoại). Không nêu tài sản.
-- Ảnh: mỗi ảnh có dòng ghi nguồn (mô tả, ngày thật, tác giả, giấy phép). Ảnh xe chụp ở bảo tàng ghi rõ "ảnh 2013/2014". Cảnh vẽ chỉ dùng **đạo cụ** (xe đời đầu, băng chuyền, đồng hồ, tiền, thẻ tên công ty, dấu GIẢI THỂ), gắn chip **Minh họa**. Không người que.
+- Phong cách `ty-phu`, 9:16, 146,6 giây, giọng Bodi tempo 1,2. Lời đọc: `narration.txt` (29 câu). Kể theo trình tự thời gian, không đóng khung "thất bại" (góp ý vòng 1).
+- Mọi dữ kiện: `sources.md` (dòng # tương ứng số câu). Không câu trích của Ford, không nêu tài sản. Hai mặt gây tranh cãi (bài Do Thái 1920–1927, chống công đoàn 1937–1941) nêu bằng sự kiện có nguồn, không bình luận.
+- Hình: `build_scene.py` (mỗi câu một ảnh Commons, ghi nguồn dưới ảnh). Một thẻ chữ Minh họa (câu 4). Không người que.
 
-| # | Câu | Hình | Ghi nguồn / chip |
-|---|---|---|---|
-| 1 | Muốn bỏ cuộc, hãy nhớ hai lần thất bại của Henry Ford. | `henry-ford-1888.jpg`, zoom chậm vào mặt | "Henry Ford, 1888 · khuyết danh · PD" ; chip "1888" |
-| 2 | Sau này, hơn mười lăm triệu chiếc Model T của ông đã lăn bánh. | `first-and-ten-millionth-ford.jpg` + `counter` "15 TRIỆU" | "Ford, Model T thứ 10 triệu và Quadricycle, 4/6/1924 · Detroit Publishing Co. · PD"; dưới số: "Model T, 1908–1927" |
-| 3 | Nhưng tháng 8 năm 1899, công ty ô tô đầu tiên của ông ra đời ở Detroit. | `detroit-automobile-company-delivery-truck-1900.jpg`; `timeline` 1899 | "Xe giao hàng Detroit Automobile Co., 1900 · PD"; chip "8/1899" |
-| 4 | Chỉ làm được khoảng hai mươi chiếc xe, đầu năm 1901 công ty giải thể. | **Cảnh vẽ**: lưới 20 xe đời đầu (`oldCar`) hiện dần, rồi dấu đỏ "GIẢI THỂ"; `counter` "≈ 20 CHIẾC" | chip **Minh họa**, chip "1/1901" |
-| 5 | Tháng 11 năm 1901, ông lập công ty thứ hai, mang chính tên mình. | `henry-ford-1902-full-cropped.jpg` zoom; thẻ "HENRY FORD COMPANY" | "Henry Ford, 1902 · khuyết danh · PD"; chip "11/1901" |
-| 6 | Tháng 3 năm 1902, bất đồng với nhà đầu tư, ông rời đi. | `henry-ford-and-barney-oldfield-with-old-999-1902.jpg` lia ngang | "Ford (đứng) và Barney Oldfield, xe đua 999, 1902 · PD"; chip "3/1902" |
-| 7 | Công ty ấy đổi tên, trở thành Cadillac. | `1903-cadillac-model-a-01.jpg` | "Cadillac Model A 1903 (ảnh bảo tàng 2014) · James Case · CC BY 2.0"; chip "Cadillac · 1902" |
-| 8 | Ngày 16 tháng 6 năm 1903, ở tuổi 39, ông thử lần thứ ba: Ford Motor Company. | **Cảnh vẽ**: ba thẻ công ty xếp dọc: hai thẻ đầu gạch đỏ, thẻ "FORD MOTOR COMPANY" vàng bật lên; `timeline` tới 1903 | chip **Minh họa**, chip "16/6/1903" |
-| 9 | Vốn tiền mặt ban đầu chỉ hai mươi tám nghìn đô la. | `ford-model-a-10hp-1903.jpg` + `counter` "28.000 USD" | "Ford Model A 1903 (ảnh 2013) · Charles01 · CC BY-SA 3.0"; dưới số: "Vốn tiền mặt ban đầu, 1903" |
-| 10 | Ngày 1 tháng 10 năm 1908, Model T ra đời. | `ford-model-t-advertisement.jpg` (quảng cáo Life 10/1908); `timeline` tới 1908 | "Quảng cáo Model T, Life 10/1908 · The Henry Ford · CC BY-SA 2.0"; chip "1/10/1908" |
-| 11 | Năm 1913, dây chuyền lắp ráp di động chạy ở nhà máy Highland Park. | `assembly-line-at-the-ford-motor-company-s-highland-park-plant-lccn2011661021.jpg` lia | "Highland Park, 1913 · Library of Congress · PD"; chip "1913" |
-| 12 | Thời gian lắp một chiếc xe giảm từ hơn mười hai tiếng xuống chín mươi ba phút. | ghép: trên `ford-assembly-line-1913.jpg` (ảnh thật) · dưới **cảnh vẽ** băng chuyền + đồng hồ quay nhanh; `counter` đếm lùi 720 → 93 PHÚT | Ảnh: "Dây chuyền magneto, 1913 · NARA · PD"; cảnh vẽ: chip **Minh họa** |
-| 13 | Ngày 5 tháng 1 năm 1914, ông trả công nhân năm đô la một ngày, hơn gấp đôi mức cũ. | **Cảnh vẽ**: hai xấp tiền "2,34 USD · 9 GIỜ" và "5 USD · 8 GIỜ"; `counter` "5 USD / NGÀY" | chip **Minh họa**, chip "5/1/1914" |
-| 14 | Năm 1925, một chiếc Model T Runabout chỉ còn hai trăm sáu mươi đô la. | **Cảnh vẽ**: xe Model T (`oldCar`) chạy vào, thẻ giá; `counter` "260 USD" | chip **Minh họa**, chip "1925" |
-| 15 | Hai lần thất bại chưa phải là hết, nếu còn dám thử lần thứ ba. | `henry-ford-1919.jpg` + `timeline` trọn: 1899 ✕ · 1902 ✕ · 1903 ✓ · 1908 | "Henry Ford, khoảng 1919 · Fred Hartsook · PD" |
-| kết | (lặng, nhạc) | như 15, thẻ "DÁM THỬ LẦN THỨ BA" | |
-
-## Ghi chú cho đạo diễn
-- Ảnh câu 6 (xe đua 999, 1902) không nói là "ngày rời đi"; chỉ ghi năm 1902.
-- Ảnh câu 7 và 9 là xe thật đời 1903 chụp ở bảo tàng: dòng nguồn ghi rõ năm chụp.
-- Ảnh câu 3: trang Commons mô tả là sản phẩm đầu tiên của Detroit Automobile Company (hoàn thành 1/1900); ghi "1900".
-- Nhạc: trầm, căng ở câu 3–9; dâng từ câu 10 (Model T). Không sfx (lessons: không tiếng "sẹt sẹt").
+| # | Câu | Hình |
+|---|---|---|
+| 1 | Ngày 30 tháng 7 năm 1863, Henry Ford chào đời ở một trang trại tại Michigan, nước Mỹ. | sinh 30/7/1863 |
+| 2 | Năm 1879, mười sáu tuổi, ông rời nhà lên Detroit học nghề thợ máy. | 1879 lên Detroit |
+| 3 | Tháng 4 năm 1888, ông cưới Clara Bryant, con gái một nhà nông trong vùng. | cưới Clara 1888 |
+| 4 | Năm 1891, ông vào làm kỹ sư ở Edison Illuminating Company, công ty điện tại Detroit. | Edison Illuminating 1891 (không có ảnh tự do → thẻ chữ, Minh họa) |
+| 5 | Năm 1893, ông lên kỹ sư trưởng; cùng năm, con trai duy nhất Edsel chào đời. | 1893 kỹ sư trưởng, Edsel ra đời |
+| 6 | Ngoài giờ làm, ông tự chế một chiếc xe trong nhà kho sau căn nhà thuê ở phố Bagley. | tự chế xe sau nhà, phố Bagley |
+| 7 | Ngày 4 tháng 6 năm 1896, chiếc Quadricycle dùng bốn bánh xe đạp lần đầu chạy thử trên phố Detroit. | Quadricycle 4/6/1896 |
+| 8 | Tháng 8 năm 1899, ông cùng các nhà đầu tư lập Detroit Automobile Company. | Detroit Automobile Company 8/1899 |
+| 9 | Công ty làm ra khoảng hai mươi chiếc xe, rồi đầu năm 1901 thì ngừng hoạt động. | ≈20 xe, ngừng đầu 1901 (cùng ảnh, máy tiến sát) |
+| 10 | Tháng 11 năm 1901, ông lập Henry Ford Company, nhưng tháng 3 năm 1902 đã rời đi. | Henry Ford Company 11/1901, rời đi 3/1902 |
+| 11 | Công ty ấy sau đổi tên thành Cadillac. | thành Cadillac |
+| 12 | Ngày 16 tháng 6 năm 1903, ở tuổi 39, ông lập Ford Motor Company. | Ford Motor Company 16/6/1903 |
+| 13 | Ngày 1 tháng 10 năm 1908, Model T ra đời. | Model T 1/10/1908 |
+| 14 | Từ năm 1910, xe được làm tại nhà máy mới Highland Park. | Highland Park 1910 |
+| 15 | Năm 1913, dây chuyền lắp ráp di động bắt đầu chạy ở đây. | dây chuyền 1913 |
+| 16 | Thời gian lắp một chiếc xe giảm từ hơn mười hai tiếng xuống chín mươi ba phút. | hơn 12 giờ → 93 phút |
+| 17 | Ngày 5 tháng 1 năm 1914, công ty trả công nhân năm đô la một ngày, hơn gấp đôi mức cũ. | lương 5 USD/ngày 5/1/1914 |
+| 18 | Năm 1917, ông bắt đầu xây khu nhà máy River Rouge ở Dearborn. | River Rouge khởi công 1917 |
+| 19 | Năm 1919, con trai Edsel lên làm chủ tịch, và gia đình Ford mua lại toàn bộ cổ phần của các cổ đông khác. | 1919 Edsel chủ tịch, mua lại cổ phần |
+| 20 | Từ năm 1920, tờ báo Dearborn Independent của ông đăng loạt bài bài Do Thái. | Dearborn Independent 1920–1927 |
+| 21 | Năm 1927, ông công khai xin lỗi, và cuối năm đó tờ báo đóng cửa. | xin lỗi 1927, báo đóng cửa |
+| 22 | Tháng 5 năm 1927, chiếc Model T thứ mười lăm triệu xuất xưởng, khép lại dòng xe này. | Model T thứ 15 triệu 5/1927 |
+| 23 | Tháng 12 năm 1927, Model A mới ra mắt; năm 1928, khu River Rouge hoàn thành. | Model A 12/1927, River Rouge xong 1928 |
+| 24 | Ông phản đối công đoàn. Ngày 26 tháng 5 năm 1937, lực lượng an ninh của Ford tấn công những người vận động công đoàn UAW ở River Rouge. | 1937 Battle of the Overpass |
+| 25 | Sau cuộc đình công tháng 4 năm 1941, ngày 20 tháng 6, Ford ký hợp đồng đầu tiên với công đoàn UAW. | hợp đồng UAW 20/6/1941 |
+| 26 | Tháng 5 năm 1943, Edsel qua đời; Henry, khi ấy 79 tuổi, trở lại ghế chủ tịch. | Edsel mất 5/1943 |
+| 27 | Tháng 9 năm 1945, ông trao ghế chủ tịch cho cháu nội Henry Ford II. | Henry Ford II 9/1945 |
+| 28 | Ngày 7 tháng 4 năm 1947, Henry Ford qua đời tại dinh thự Fair Lane ở Dearborn, thọ 83 tuổi. | mất 7/4/1947 tại Fair Lane |
+| 29 | Chiếc Quadricycle năm 1896 của ông nay được trưng bày ở bảo tàng The Henry Ford tại Dearborn. | Quadricycle ở bảo tàng |
+| kết | (2,2 s, không lời) | Ford với Model T thứ 10 triệu và Quadricycle (1924), thẻ "HENRY FORD · 1863–1947" |

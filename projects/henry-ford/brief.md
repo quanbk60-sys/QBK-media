@@ -1,3 +1,7 @@
+# Henry Ford: cuộc đời 1863–1947 (vòng 2)
+
+> Vòng 2 (16/11/2026): người dùng góp ý "Bỏ kịch bản là mấy lần thất bại đi. Cứ đi theo cuộc đời ông" (xem `feedback.md`). Kịch bản mới kể theo trình tự thời gian, độ dài vừa nội dung (90–150 giây, ra 146,6 giây). Phần dưới là brief vòng 1, giữ để tham khảo.
+
 # Henry Ford: hai công ty thất bại, lần thứ ba thành Ford Motor Company
 
 - Request: `henry-ford` (yêu cầu người dùng: "Làm về nhân vật ford"). Phong cách: `ty-phu` (Tỉ phú · ảnh thật). Thể loại: Tỉ phú.
