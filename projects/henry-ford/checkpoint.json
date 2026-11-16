@@ -1,0 +1,14 @@
+{
+ "slug": "henry-ford",
+ "request": "henry-ford",
+ "style": "ty-phu",
+ "stage": "Giọng",
+ "aspect": "9:16",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "tempo": 1.2,
+  "duration_s": 55.7,
+  "tempo_note": "ffmpeg atempo on narration-orig.wav (pitch preserved)"
+ }
+}
