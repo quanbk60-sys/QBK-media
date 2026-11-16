@@ -2,3 +2,5 @@
 2026-11-16T17:57:25Z | Kịch bản | Xong brief, kịch bản 15 câu 5 nhịp, nguồn 13 dữ kiện và danh sách 11 ảnh Commons.
 2026-11-16T17:57:25Z | Giọng | Giọng Bodi xong (66,8 s gốc, tăng 1,2 lần còn 55,7 s), đã căn 15 câu phụ đề.
 2026-11-16T17:59:55Z | Dựng | Đã tải 11 ảnh Commons (PD, CC BY, CC BY-SA), ghi tác giả, giấy phép vào photos/commons.json.
+2026-11-16T18:03:19Z | Dựng | Bắt đầu dựng, dự kiến xong lúc 2026-11-16T18:09:19Z.
+2026-11-16T18:04:54Z | Dựng | Dựng xong final.mp4 57,7 s (1080×1920), đã trộn nhạc cinematic, có thumb.jpg.

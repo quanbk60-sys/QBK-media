@@ -2,7 +2,7 @@
  "slug": "henry-ford",
  "request": "henry-ford",
  "style": "ty-phu",
- "stage": "Giọng",
+ "stage": "Dựng xong",
  "aspect": "9:16",
  "voice": "Bodi",
  "tts": {
@@ -10,5 +10,9 @@
   "tempo": 1.2,
   "duration_s": 55.7,
   "tempo_note": "ffmpeg atempo on narration-orig.wav (pitch preserved)"
- }
+ },
+ "length": 58,
+ "output": "output/final.mp4",
+ "thumbnail": "output/thumb.jpg",
+ "duration": 57.71
 }

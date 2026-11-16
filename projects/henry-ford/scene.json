@@ -1,0 +1,925 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 57.71,
+ "textFollowsCamera": true,
+ "headline": "MUỐN *BỎ CUỘC*?\nNHỚ *2 LẦN THẤT BẠI* CỦA HENRY FORD",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.23,
+    "end": 3.33,
+    "text": "Muốn *bỏ* cuộc, hãy nhớ hai lần thất bại của Henry Ford."
+   },
+   {
+    "start": 3.33,
+    "end": 6.42,
+    "text": "Sau này, hơn mười lăm *triệu* chiếc Model T của ông đã lăn bánh."
+   },
+   {
+    "start": 6.42,
+    "end": 10.38,
+    "text": "Nhưng tháng 8 năm 1899, công ty ô tô *đầu* tiên của ông ra đời ở Detroit."
+   },
+   {
+    "start": 10.38,
+    "end": 14.86,
+    "text": "Chỉ làm được khoảng hai mươi chiếc xe, đầu năm 1901 công ty *giải* thể."
+   },
+   {
+    "start": 14.86,
+    "end": 18.92,
+    "text": "Tháng 11 năm 1901, ông lập công ty thứ *hai*, mang chính tên mình."
+   },
+   {
+    "start": 18.92,
+    "end": 22.36,
+    "text": "Tháng 3 năm 1902, bất đồng với nhà đầu tư, ông *rời* đi."
+   },
+   {
+    "start": 22.36,
+    "end": 24.73,
+    "text": "Công ty ấy đổi tên, trở thành *Cadillac*."
+   },
+   {
+    "start": 24.73,
+    "end": 29.64,
+    "text": "Ngày 16 tháng 6 năm 1903, ở tuổi 39, ông thử lần thứ *ba*: Ford Motor Company."
+   },
+   {
+    "start": 29.64,
+    "end": 32.6,
+    "text": "Vốn tiền mặt ban đầu chỉ hai mươi tám *nghìn* đô la."
+   },
+   {
+    "start": 32.6,
+    "end": 35.28,
+    "text": "Ngày 1 tháng 10 năm 1908, Model *T* ra đời."
+   },
+   {
+    "start": 35.28,
+    "end": 39.34,
+    "text": "Năm 1913, *dây* chuyền lắp ráp di động chạy ở nhà máy Highland Park."
+   },
+   {
+    "start": 39.34,
+    "end": 43.51,
+    "text": "Thời gian lắp một chiếc xe giảm từ hơn mười hai tiếng xuống chín mươi ba *phút*."
+   },
+   {
+    "start": 43.51,
+    "end": 48.4,
+    "text": "Ngày 5 tháng 1 năm 1914, ông trả công nhân *năm* đô la một ngày, hơn gấp đôi mức cũ."
+   },
+   {
+    "start": 48.4,
+    "end": 52.91,
+    "text": "Năm 1925, một chiếc Model T Runabout chỉ còn hai trăm sáu *mươi* đô la."
+   },
+   {
+    "start": 52.91,
+    "end": 55.51,
+    "text": "Hai lần thất bại chưa phải là hết, nếu còn dám *thử* lần thứ ba."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-1888.jpg",
+     "focus": [
+      0.5,
+      0.32
+     ],
+     "kenburns": 1.3,
+     "credit": "Henry Ford, 1888 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1888",
+     "x": 40,
+     "y": 50,
+     "from": 0.3,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 3.53,
+   "end": 6.62,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/first-and-ten-millionth-ford.jpg",
+     "focus": [
+      0.62,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Model T thứ 10 triệu và Quadricycle, 4/6/1924 · Detroit Publishing Co. · PD"
+    },
+    {
+     "type": "chip",
+     "text": "4/6/1924",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 15,
+     "prefix": "HƠN ",
+     "suffix": " TRIỆU",
+     "label": "Chiếc Model T, 1908–1927",
+     "from": 0.5,
+     "dur": 1.4,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 6.62,
+   "end": 10.58,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/detroit-automobile-company-delivery-truck-1900.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.15,
+     "credit": "Xe giao hàng Detroit Automobile Co., 1900 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "8/1899",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "start": 10.58,
+   "end": 15.06,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "carGrid",
+     "x": 65,
+     "y": 140,
+     "params": {
+      "n": 20,
+      "cols": 5,
+      "dx": 190,
+      "dy": 160,
+      "size": 0.42
+     },
+     "ptrack": [
+      {
+       "t": 0.2,
+       "shown": 0
+      },
+      {
+       "t": 2.4,
+       "shown": 20
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "stampText",
+     "x": 540,
+     "y": 520,
+     "params": {
+      "text": "GIẢI THỂ",
+      "size": 96
+     },
+     "ptrack": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 2.6,
+       "progress": 0
+      },
+      {
+       "t": 2.95,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "counter",
+     "value": 20,
+     "prefix": "≈ ",
+     "suffix": " CHIẾC",
+     "label": "Detroit Automobile Company, 1899–1901",
+     "from": 0.2,
+     "dur": 2.2,
+     "size": 110
+    },
+    {
+     "type": "chip",
+     "text": "1/1901",
+     "x": 40,
+     "y": 50,
+     "from": 2.6,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 15.06,
+   "end": 19.12,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-1902-full-cropped.jpg",
+     "focus": [
+      0.5,
+      0.12
+     ],
+     "kenburns": 1.15,
+     "credit": "Henry Ford, 1902 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "11/1901",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "HENRY FORD COMPANY",
+      "size": 48
+     }
+    }
+   ]
+  },
+  {
+   "start": 19.12,
+   "end": 22.56,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-and-barney-oldfield-with-old-999-1902.jpg",
+     "focus": [
+      0.72,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Ford (đứng) và Barney Oldfield, xe đua 999, 1902 · PD"
+    },
+    {
+     "type": "chip",
+     "text": "3/1902",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 1,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 22.56,
+   "end": 24.93,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/1903-cadillac-model-a-01.jpg",
+     "focus": [
+      0.3,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Cadillac Model A 1903 (ảnh bảo tàng 2014) · James Case · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Cadillac · 1902",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 24.93,
+   "end": 29.84,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 300,
+     "params": {
+      "text": "DETROIT AUTOMOBILE CO.",
+      "size": 46
+     },
+     "ptrack": [
+      {
+       "t": 0.3,
+       "strike": 0
+      },
+      {
+       "t": 0.8,
+       "strike": 1
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 520,
+     "params": {
+      "text": "HENRY FORD COMPANY",
+      "size": 46
+     },
+     "ptrack": [
+      {
+       "t": 0.9,
+       "strike": 0
+      },
+      {
+       "t": 1.4,
+       "strike": 1
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 780,
+     "from": 1.7,
+     "enter": "pop",
+     "params": {
+      "text": "FORD MOTOR COMPANY",
+      "size": 56,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Lần thứ 3 · 39 tuổi",
+     "x": 540,
+     "y": 900,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
+    },
+    {
+     "type": "chip",
+     "text": "16/6/1903",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 2,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "start": 29.84,
+   "end": 32.8,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-model-a-10hp-1903.jpg",
+     "focus": [
+      0.45,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Ford Model A 1903 (ảnh 2013) · Charles01 · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Ford Model A · 1903",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 28000,
+     "suffix": " USD",
+     "label": "Vốn tiền mặt ban đầu, 1903",
+     "from": 0.4,
+     "dur": 1.6,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 32.8,
+   "end": 35.48,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-model-t-advertisement.jpg",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "kenburns": 1.1,
+     "credit": "Quảng cáo Model T, tạp chí Life 10/1908 · The Henry Ford · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1/10/1908",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 3,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "start": 35.48,
+   "end": 39.54,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/assembly-line-at-the-ford-motor-company-s-highland-park-plan.jpg",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Nhà máy Highland Park, 1913 · Library of Congress · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Highland Park · 1913",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 39.54,
+   "end": 43.71,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-assembly-line-1913.jpg",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Dây chuyền lắp magneto, 1913 · NARA · PD",
+     "h": 540
+    },
+    {
+     "type": "prop",
+     "name": "box",
+     "x": 540,
+     "y": 540
+    },
+    {
+     "type": "prop",
+     "name": "conveyor",
+     "x": 540,
+     "y": 960,
+     "params": {
+      "w": 1000,
+      "speed": 260,
+      "gap": 380
+     }
+    },
+    {
+     "type": "prop",
+     "name": "clock",
+     "x": 900,
+     "y": 730,
+     "params": {
+      "r": 82,
+      "turns": 12
+     },
+     "ptrack": [
+      {
+       "t": 0,
+       "progress": 0
+      },
+      {
+       "t": 3.6,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "Hơn 12 giờ → 93 phút",
+     "x": 40,
+     "y": 568,
+     "from": 0.1,
+     "bg": "gold",
+     "size": 26
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 568,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "start": 720,
+     "value": 93,
+     "suffix": " PHÚT",
+     "label": "Lắp một chiếc xe · 1913–1914",
+     "from": 0.3,
+     "dur": 2.8,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 43.71,
+   "end": 48.6,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "money",
+     "x": 290,
+     "y": 760,
+     "params": {
+      "n": 4,
+      "w": 220
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 290,
+     "y": 860,
+     "params": {
+      "text": "2,34 USD · 9 GIỜ",
+      "size": 34
+     }
+    },
+    {
+     "type": "prop",
+     "name": "money",
+     "x": 790,
+     "y": 760,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "n": 10,
+      "w": 250
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 790,
+     "y": 860,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "5 USD · 8 GIỜ",
+      "size": 34,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Trước",
+     "x": 290,
+     "y": 200,
+     "align": "center",
+     "bg": "dark",
+     "size": 30,
+     "from": 0.2
+    },
+    {
+     "type": "chip",
+     "text": "Từ 5/1/1914",
+     "x": 790,
+     "y": 200,
+     "align": "center",
+     "bg": "gold",
+     "size": 30,
+     "from": 1.0
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 5,
+     "suffix": " USD / NGÀY",
+     "label": "Hơn gấp đôi mức cũ",
+     "from": 1.2,
+     "dur": 1.0,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "start": 48.6,
+   "end": 53.11,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 300,
+     "params": {
+      "text": "MODEL T RUNABOUT",
+      "size": 50
+     }
+    },
+    {
+     "type": "prop",
+     "name": "oldCar",
+     "x": 540,
+     "y": 900,
+     "params": {
+      "size": 1.45,
+      "spin": 7,
+      "color": "#1E2328"
+     },
+     "track": [
+      {
+       "t": 0,
+       "x": -360,
+       "y": 900
+      },
+      {
+       "t": 1.6,
+       "x": 540,
+       "y": 900,
+       "ease": "out"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "1925",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 260,
+     "suffix": " USD",
+     "label": "Giá Model T Runabout, 1925",
+     "from": 0.8,
+     "dur": 1.4,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 53.11,
+   "end": 55.71,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-1919.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.2,
+     "credit": "Henry Ford, khoảng 1919 · Fred Hartsook · PD"
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 3,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "start": 55.71,
+   "end": 57.71,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-1919.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.3,
+     "credit": "Henry Ford, khoảng 1919 · Fred Hartsook · PD"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "enter": "pop",
+     "params": {
+      "text": "DÁM THỬ LẦN THỨ BA",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1899,
+      1902,
+      1903,
+      1908
+     ],
+     "labels": [
+      "giải thể",
+      "rời đi",
+      "Ford Motor Co.",
+      "Model T"
+     ],
+     "at": 3,
+     "dur": 0.01
+    }
+   ]
+  }
+ ]
+}
