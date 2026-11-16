@@ -389,13 +389,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/the-triumph-of-an-idea-ford-s-first-car.jpg",
+     "path": "photos/1896-ford-quadricycle-runabout-14454150721.jpg",
      "focus": [
-      0.5,
-      0.55
+      0.4,
+      0.6
      ],
-     "kenburns": 1.15,
-     "credit": "Ford và chiếc xe đầu tiên (sách 1934) · R. H. Graves · PD"
+     "kenburns": 1.2,
+     "credit": "Chiếc Quadricycle 1896 (ảnh bảo tàng 2014) · Sicnag · CC BY 2.0"
     },
     {
      "type": "chip",
@@ -644,7 +644,7 @@
      "type": "chip",
      "text": "39 tuổi",
      "x": 540,
-     "y": 1030,
+     "y": 830,
      "align": "center",
      "bg": "dark",
      "size": 28,
@@ -871,10 +871,10 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/ford-industries-river-rouge-mich-62380.jpg",
+     "path": "photos/river-rouge-postcard-crop.jpg",
      "focus": [
       0.5,
-      0.8
+      0.5
      ],
      "kenburns": 1.15,
      "credit": "Bưu thiếp River Rouge, khoảng 1930–1945 · Tichnor Brothers · PD"
@@ -1072,10 +1072,10 @@
        "credit": "Ford Model A 1928 (ảnh 2018) · Vauxford · CC BY-SA 4.0"
       },
       {
-       "path": "photos/ford-industries-river-rouge-mich-62380.jpg",
+       "path": "photos/river-rouge-postcard-crop.jpg",
        "focus": [
         0.5,
-        0.8
+        0.5
        ],
        "credit": "Bưu thiếp River Rouge, khoảng 1930–1945 · Tichnor Brothers · PD"
       }

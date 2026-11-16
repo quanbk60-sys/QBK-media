@@ -49,7 +49,7 @@ CR = {
     'youth': 'Henry Ford thời trẻ (sách 1934) · R. H. Graves · PD',
     'y1888': 'Henry Ford, 1888 · khuyết danh · PD',
     'edsel': 'Edsel Ford, 1921 · Frank Moore Studio (LOC) · PD',
-    'first': 'Ford và chiếc xe đầu tiên (sách 1934) · R. H. Graves · PD',
+    'quadm6': 'Chiếc Quadricycle 1896 (ảnh bảo tàng 2014) · Sicnag · CC BY 2.0',
     'quad': 'Henry Ford trên Quadricycle (ảnh khoảng 1910) · Spooner & Wells · PD',
     'dac': 'Xe giao hàng Detroit Automobile Co., 1900 · khuyết danh · PD',
     'y1902': 'Henry Ford, 1902 · khuyết danh · PD',
@@ -112,7 +112,7 @@ shots = [
      {'type': 'chip', 'text': 'Kỹ sư trưởng', 'x': 1040, 'y': 50, 'align': 'right', 'bg': 'dark', 'size': 30, 'from': 0.3},
      LABEL('EDSEL FORD (1893–1943)', y=940, frm=2.0, size=42)],
     # 6 tự chế xe sau nhà, phố Bagley
-    [photo('first', 'the-triumph-of-an-idea-ford-s-first-car.jpg', [0.5, 0.55], 1.15), DATE('58 Bagley Avenue', size=28)],
+    [photo('quadm6', '1896-ford-quadricycle-runabout-14454150721.jpg', [0.4, 0.6], 1.2), DATE('58 Bagley Avenue', size=28)],
     # 7 Quadricycle 4/6/1896
     [photo('quad', 'fordquadricycle.jpg', [0.45, 0.55], 1.15), DATE('4/6/1896'), TL(1)],
     # 8 Detroit Automobile Company 8/1899
@@ -128,7 +128,7 @@ shots = [
     [photo('cadillac', '1903-cadillac-model-a-01.jpg', [0.3, 0.6], 1.12), DATE('Cadillac · 1902')],
     # 12 Ford Motor Company 16/6/1903
     [photo('modela', 'ford-model-a-10hp-1903.jpg', [0.45, 0.6], 1.12), DATE('16/6/1903'),
-     LABEL('FORD MOTOR COMPANY', size=52, **GOLDBOX), {'type': 'chip', 'text': '39 tuổi', 'x': 540, 'y': 1030, 'align': 'center', 'bg': 'dark', 'size': 28, 'from': 1.2}, TL(2)],
+     LABEL('FORD MOTOR COMPANY', size=52, **GOLDBOX), {'type': 'chip', 'text': '39 tuổi', 'x': 540, 'y': 830, 'align': 'center', 'bg': 'dark', 'size': 28, 'from': 1.2}, TL(2)],
     # 13 Model T 1/10/1908
     [photo('ad', 'ford-model-t-advertisement.jpg', [0.5, 0.22], 1.1), DATE('1/10/1908'), TL(3)],
     # 14 Highland Park 1910
@@ -142,7 +142,7 @@ shots = [
     [photo('shift', 'change-of-work-shift-at-ford-motor-company.jpg', [0.5, 0.55], 1.12), DATE('5/1/1914'),
      {'type': 'counter', 'value': 5, 'suffix': ' USD / NGÀY', 'label': 'Hơn gấp đôi mức cũ (2,34 USD)', 'from': 1.0, 'dur': 1.0, 'size': 104}],
     # 18 River Rouge khởi công 1917
-    [photo('rouge', 'ford-industries-river-rouge-mich-62380.jpg', [0.5, 0.8], 1.15), DATE('Khởi công 1917', size=28)],
+    [photo('rouge', 'river-rouge-postcard-crop.jpg', [0.5, 0.5], 1.15), DATE('Khởi công 1917', size=28)],
     # 19 1919 Edsel chủ tịch, mua lại cổ phần
     [pair(('y1919', 'henry-ford-1919.jpg', [0.5, 0.3]), ('edsel', 'edsel-bryant-ford.jpg', [0.5, 0.3])), DATE('1919'),
      LABEL('EDSEL LÀM CHỦ TỊCH', y=900, frm=0.6, size=44), {'type': 'chip', 'text': 'Gia đình Ford nắm toàn bộ cổ phần', 'x': 540, 'y': 1010, 'align': 'center', 'bg': 'dark', 'size': 28, 'from': 2.4}],
@@ -155,7 +155,7 @@ shots = [
     [photo('t15m', 'ford-model-t-serial-no-15-000-000-built-may-1927.jpg', [0.5, 0.55], 1.12), DATE('5/1927'),
      {'type': 'counter', 'value': 15, 'suffix': ' TRIỆU', 'label': 'Chiếc Model T, 1908–1927', 'from': 0.6, 'dur': 1.4, 'size': 110}],
     # 23 Model A 12/1927, River Rouge xong 1928
-    [pair(('a1928', '1928-ford-model-a-tudor-55-a.jpg', [0.5, 0.55]), ('rouge', 'ford-industries-river-rouge-mich-62380.jpg', [0.5, 0.8]), split='v'),
+    [pair(('a1928', '1928-ford-model-a-tudor-55-a.jpg', [0.5, 0.55]), ('rouge', 'river-rouge-postcard-crop.jpg', [0.5, 0.5]), split='v'),
      DATE('12/1927'), {'type': 'chip', 'text': 'River Rouge · 1928', 'x': 40, 'y': 590, 'from': 3.0, 'bg': 'gold', 'size': 28}, TL(5)],
     # 24 1937 Battle of the Overpass
     [photo('overpass', 'labor-strike-ford-motor-company-walter-reuther-fifth-from-th.jpg', [0.5, 0.5], 1.1), DATE('26/5/1937')],

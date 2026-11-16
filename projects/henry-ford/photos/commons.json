@@ -135,12 +135,13 @@
  "File:Ford Industries, River Rouge, Mich (62380).jpg": {
   "file": "File:Ford Industries, River Rouge, Mich (62380).jpg",
   "page": "https://commons.wikimedia.org/wiki/File:Ford_Industries,_River_Rouge,_Mich_(62380).jpg",
-  "path": "ford-industries-river-rouge-mich-62380.jpg",
+  "path": "river-rouge-postcard-crop.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Ford_Industries%2C_River_Rouge%2C_Mich_%2862380%29.jpg/1280px-Ford_Industries%2C_River_Rouge%2C_Mich_%2862380%29.jpg",
   "author": "Tichnor Brothers (Boston Public Library #62380)",
   "license": "PD-US-no notice",
   "date": "khoảng 1930–1945",
-  "description": "Bưu thiếp khu River Rouge"
+  "description": "Bưu thiếp khu River Rouge",
+  "note": "Cắt bỏ dấu \"OFFICE FILE\" và lề trên bưu thiếp (ffmpeg crop=1220:490:30:300)"
  },
  "File:Dearborn independent 1927 06 11 a.jpg": {
   "file": "File:Dearborn independent 1927 06 11 a.jpg",
@@ -249,15 +250,6 @@
   "license": "PD-US-no-renewal",
   "date": "1934 (sách)",
   "description": "Henry Ford thời trẻ"
- },
- "File:The Triumph of an Idea - Ford's First Car.jpg": {
-  "file": "File:The Triumph of an Idea - Ford's First Car.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_an_Idea_-_Ford's_First_Car.jpg",
-  "path": "the-triumph-of-an-idea-ford-s-first-car.jpg",
-  "author": "Ralph Henry Graves (sách The Triumph of an Idea, 1934)",
-  "license": "PD-US-no-renewal",
-  "date": "1934 (sách)",
-  "description": "Ford và chiếc xe đầu tiên (Quadricycle)"
  },
  "File:Ford Motor Company, Detroit, Michigan.jpg": {
   "file": "File:Ford Motor Company, Detroit, Michigan.jpg",
