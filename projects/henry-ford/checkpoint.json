@@ -2,7 +2,7 @@
  "slug": "henry-ford",
  "request": "henry-ford",
  "style": "ty-phu",
- "stage": "Dựng xong",
+ "stage": "Phát hành",
  "aspect": "9:16",
  "voice": "Bodi",
  "tts": {
@@ -14,5 +14,30 @@
  "length": 58,
  "output": "output/final.mp4",
  "thumbnail": "output/thumb.jpg",
- "duration": 57.71
+ "duration": 57.8,
+ "title": "Henry Ford thất bại 2 lần trước khi lập Ford Motor Company",
+ "downloads": [
+  {
+   "label": "Cao",
+   "res": "1080p",
+   "mb": 6.0,
+   "file": "output/renditions/final-1080.mp4"
+  },
+  {
+   "label": "Vừa",
+   "res": "720p",
+   "mb": 3.5,
+   "file": "output/renditions/final-720.mp4"
+  },
+  {
+   "label": "Nhẹ",
+   "res": "480p",
+   "mb": 2.1,
+   "file": "output/renditions/final-480.mp4"
+  }
+ ],
+ "qa": "ĐẠT",
+ "publish": "publish.json",
+ "report": "Video 57,8 s phong cách Tỉ phú · ảnh thật kể Henry Ford: Detroit Automobile Company (1899) giải thể đầu 1901, Henry Ford Company (11/1901) ông rời đi 3/1902 và nó thành Cadillac. Ngày 16/6/1903, ở tuổi 39, ông lập Ford Motor Company; Model T 1/10/1908, dây chuyền di động 1913 (hơn 12 giờ còn 93 phút), lương 5 USD/ngày 5/1/1914, Runabout 260 USD năm 1925. 11 ảnh Commons PD/CC có ghi nguồn dưới ảnh, cảnh vẽ bằng code gắn chip Minh họa, giọng Bodi 1,2x, nhạc cinematic tự sáng tác, không sfx.",
+ "scriptCheck": "15 câu, mọi năm và con số đều có trong sources.md (13 dòng nguồn), chỗ nguồn lệch dùng \"khoảng/hơn\", không câu trích giai thoại, không nêu tài sản."
 }
