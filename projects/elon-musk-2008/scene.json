@@ -1,0 +1,908 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 58.86,
+ "textFollowsCamera": true,
+ "headline": "MUỐN *BỎ CUỘC*?\nNHỚ *NĂM 2008* CỦA ELON MUSK",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.25,
+    "end": 3.28,
+    "text": "Muốn *bỏ* cuộc, hãy nhớ năm 2008 của Elon Musk."
+   },
+   {
+    "start": 3.28,
+    "end": 10.03,
+    "text": "Theo Forbes, ngày 1 tháng 11 năm 2026, ông có khoảng *tám* trăm sáu mươi chín tỷ đô la."
+   },
+   {
+    "start": 10.03,
+    "end": 15.09,
+    "text": "Nhưng ngày 24 tháng 3 năm 2006, Falcon 1 bốc *cháy* và rơi."
+   },
+   {
+    "start": 15.09,
+    "end": 19.65,
+    "text": "Ngày 21 tháng 3 năm 2007, lần hai không vào được *quỹ* đạo."
+   },
+   {
+    "start": 19.65,
+    "end": 25.14,
+    "text": "Ngày 3 tháng 8 năm 2008, lần ba, hai tầng *va* vào nhau."
+   },
+   {
+    "start": 25.14,
+    "end": 26.53,
+    "text": "Cuối năm, Tesla cũng gần *cạn* tiền."
+   },
+   {
+    "start": 26.53,
+    "end": 30.83,
+    "text": "Musk kể, dồn hết cho một công ty thì công ty kia chắc chắn *chết*."
+   },
+   {
+    "start": 30.83,
+    "end": 33.42,
+    "text": "Ông *chia* số tiền còn lại cho cả hai."
+   },
+   {
+    "start": 33.42,
+    "end": 37.52,
+    "text": "Chưa đầy hai tháng sau, SpaceX phóng lần *bốn*."
+   },
+   {
+    "start": 37.52,
+    "end": 41.33,
+    "text": "Ngày 28 tháng 9 năm 2008, Falcon 1 vào *quỹ* đạo."
+   },
+   {
+    "start": 41.33,
+    "end": 44.33,
+    "text": "Tên lửa nhiên liệu lỏng tư nhân *đầu* tiên làm được."
+   },
+   {
+    "start": 44.33,
+    "end": 50.57,
+    "text": "Ngày 23 tháng 12, NASA ký hợp đồng một phẩy sáu tỷ đô la, *cứu* SpaceX."
+   },
+   {
+    "start": 50.57,
+    "end": 52.55,
+    "text": "Đêm Giáng sinh, Tesla gọi được *vốn*."
+   },
+   {
+    "start": 52.55,
+    "end": 56.76,
+    "text": "Ba lần thất bại chưa phải là hết, nếu còn dám *thử*."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.48,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-musk-2779423491.jpg",
+     "focus": [
+      0.47,
+      0.3
+     ],
+     "kenburns": 1.3,
+     "credit": "Elon Musk, 16/8/2008 · Chris Radcliff · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.3,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 3.48,
+   "end": 10.23,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-musk-3017880199.jpg",
+     "focus": [
+      0.62,
+      0.3
+     ],
+     "kenburns": 1.12,
+     "credit": "Elon Musk, 7/11/2008 · JD Lasica · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "ảnh năm 2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 869,
+     "prefix": "≈ ",
+     "suffix": " TỶ USD",
+     "label": "Theo Forbes, 1/11/2026",
+     "from": 1.4,
+     "dur": 1.6,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 10.23,
+   "end": 15.29,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-1-prelaunch-67235805.jpg",
+     "focus": [
+      0.5,
+      0.28
+     ],
+     "kenburns": 1.1,
+     "credit": "Falcon 1 trên bệ, 26/11/2005 (lần bị hoãn) · Steve Jurvetson · CC BY 2.0",
+     "h": 540
+    },
+    {
+     "type": "prop",
+     "name": "box",
+     "x": 540,
+     "y": 540
+    },
+    {
+     "type": "prop",
+     "name": "rocket",
+     "x": 470,
+     "y": 1050,
+     "scale": 0.8,
+     "params": {
+      "flame": 1
+     },
+     "track": [
+      {
+       "t": 0,
+       "x": 470,
+       "y": 1050,
+       "rotate": 0
+      },
+      {
+       "t": 1.4,
+       "x": 470,
+       "y": 930,
+       "rotate": 0.05,
+       "ease": "out"
+      },
+      {
+       "t": 2.6,
+       "x": 380,
+       "y": 1030,
+       "rotate": 1.45,
+       "ease": "ease"
+      }
+     ],
+     "ptrack": [
+      {
+       "t": 0,
+       "flame": 1
+      },
+      {
+       "t": 1.5,
+       "flame": 0.6
+      },
+      {
+       "t": 2.4,
+       "flame": 0
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "fireball",
+     "x": 520,
+     "y": 760,
+     "from": 1.0,
+     "to": 1.9,
+     "params": {
+      "size": 0.22
+     },
+     "ptrack": [
+      {
+       "t": 1.0,
+       "progress": 0
+      },
+      {
+       "t": 1.6,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "fireball",
+     "x": 640,
+     "y": 930,
+     "from": 2.5,
+     "params": {
+      "size": 0.62
+     },
+     "ptrack": [
+      {
+       "t": 2.5,
+       "progress": 0
+      },
+      {
+       "t": 3.1,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "24/3/2006",
+     "x": 40,
+     "y": 568,
+     "from": 0.1,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 568,
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      "?"
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "lần 4"
+     ],
+     "at": 0,
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "start": 15.29,
+   "end": 19.85,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "orbitTry",
+     "x": 540,
+     "y": 600,
+     "params": {
+      "fail": true
+     },
+     "ptrack": [
+      {
+       "t": 0.2,
+       "progress": 0
+      },
+      {
+       "t": 3.6,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "21/3/2007",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      "?"
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "lần 4"
+     ],
+     "at": 1,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 19.85,
+   "end": 25.34,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/spacex-ad-astra-2725865469.jpg",
+     "focus": [
+      0.3,
+      0.78
+     ],
+     "kenburns": 1.1,
+     "credit": "Omelek, 29/7/2008 (trước lần 3) · Steve Jurvetson · CC BY 2.0",
+     "h": 540
+    },
+    {
+     "type": "prop",
+     "name": "box",
+     "x": 540,
+     "y": 540
+    },
+    {
+     "type": "prop",
+     "name": "stages",
+     "x": 540,
+     "y": 985,
+     "params": {
+      "size": 0.62
+     },
+     "ptrack": [
+      {
+       "t": 0.3,
+       "sep": 0
+      },
+      {
+       "t": 4.2,
+       "sep": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "3/8/2008",
+     "x": 40,
+     "y": 568,
+     "from": 0.1,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 568,
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      "?"
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "lần 4"
+     ],
+     "at": 2,
+     "dur": 1.0
+    }
+   ]
+  },
+  {
+   "start": 25.34,
+   "end": 26.73,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 290,
+     "params": {
+      "text": "TESLA",
+      "size": 64
+     }
+    },
+    {
+     "type": "prop",
+     "name": "cashChart",
+     "x": 140,
+     "y": 930,
+     "params": {
+      "mode": "down",
+      "w": 800,
+      "h": 400,
+      "label": "TIỀN MẶT"
+     },
+     "ptrack": [
+      {
+       "t": 0,
+       "progress": 0.1
+      },
+      {
+       "t": 1.1,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "cuối 2008",
+     "x": 40,
+     "y": 50,
+     "from": 0,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 26.73,
+   "end": 31.03,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-musk-3017880307.jpg",
+     "focus": [
+      0.55,
+      0.3
+     ],
+     "kenburns": 1.15,
+     "credit": "Elon Musk, 7/11/2008 · JD Lasica · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Musk kể, phỏng vấn 6/2022",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 31.03,
+   "end": 33.62,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "rocket",
+     "x": 220,
+     "y": 1010,
+     "scale": 0.72
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 830,
+     "y": 930,
+     "params": {
+      "text": "TESLA",
+      "size": 56
+     }
+    },
+    {
+     "type": "prop",
+     "name": "money",
+     "x": 540,
+     "y": 560,
+     "to": 0.7,
+     "params": {
+      "n": 8,
+      "w": 260
+     }
+    },
+    {
+     "type": "prop",
+     "name": "money",
+     "x": 540,
+     "y": 560,
+     "from": 0.7,
+     "params": {
+      "n": 4,
+      "w": 220
+     },
+     "track": [
+      {
+       "t": 0.7,
+       "x": 520,
+       "y": 560
+      },
+      {
+       "t": 1.6,
+       "x": 400,
+       "y": 1010,
+       "ease": "ease"
+      }
+     ]
+    },
+    {
+     "type": "prop",
+     "name": "money",
+     "x": 540,
+     "y": 560,
+     "from": 0.7,
+     "params": {
+      "n": 4,
+      "w": 220
+     },
+     "track": [
+      {
+       "t": 0.7,
+       "x": 560,
+       "y": 560
+      },
+      {
+       "t": 1.6,
+       "x": 830,
+       "y": 860,
+       "ease": "ease"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "SpaceX",
+     "x": 220,
+     "y": 300,
+     "align": "center",
+     "bg": "dark",
+     "size": 30,
+     "from": 0.2
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 33.62,
+   "end": 37.72,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/zubrin-introduces-elon-musk-2780278670.jpg",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Mars Society, 16/8/2008 · Chris Radcliff · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "16/8/2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 56,
+     "suffix": " NGÀY",
+     "label": "Từ 3/8 đến 28/9/2008",
+     "from": 0.6,
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "start": 37.72,
+   "end": 41.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-1-flight-4-launch.jpg",
+     "focus": [
+      0.47,
+      0.25
+     ],
+     "kenburns": 1.25,
+     "credit": "Falcon 1 lần 4, 28/9/2008 · SpaceX · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "28/9/2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.1,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      2008
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "28/9 · quỹ đạo"
+     ],
+     "at": 3,
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "start": 41.53,
+   "end": 44.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-1-flight-4-liftoff.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.15,
+     "credit": "Falcon 1 lần 4, 28/9/2008 · SpaceX · GFDL"
+    },
+    {
+     "type": "chip",
+     "text": "Tư nhân · nhiên liệu lỏng · đầu tiên",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 1,
+     "prefix": "SỐ ",
+     "label": "Tên lửa nhiên liệu lỏng tư nhân vào quỹ đạo",
+     "from": 0.3,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "start": 44.53,
+   "end": 50.77,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/spacex-factory-musk-heat-shield.jpg",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Nhà máy SpaceX, 15/10/2008 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "NASA · 23/12/2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.3,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 1.6,
+     "decimals": 1,
+     "suffix": " TỶ USD",
+     "label": "Hợp đồng NASA · 12 chuyến chở hàng",
+     "from": 1.6,
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "start": 50.77,
+   "end": 52.75,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 290,
+     "params": {
+      "text": "TESLA",
+      "size": 64
+     }
+    },
+    {
+     "type": "prop",
+     "name": "cashChart",
+     "x": 140,
+     "y": 930,
+     "params": {
+      "mode": "up",
+      "w": 800,
+      "h": 400,
+      "label": "TIỀN MẶT"
+     },
+     "ptrack": [
+      {
+       "t": 0,
+       "progress": 0.35
+      },
+      {
+       "t": 1.5,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "24/12/2008",
+     "x": 40,
+     "y": 50,
+     "from": 0,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 52.75,
+   "end": 56.96,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-1-flight-4-launch.jpg",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "kenburns": 1.5,
+     "credit": "Falcon 1 lần 4, 28/9/2008 · SpaceX · CC0"
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      2008
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "28/9 · quỹ đạo"
+     ],
+     "at": 3,
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "start": 56.96,
+   "end": 58.86,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-musk-2779423491.jpg",
+     "focus": [
+      0.47,
+      0.3
+     ],
+     "kenburns": 1.35,
+     "credit": "Elon Musk, 16/8/2008 · Chris Radcliff · CC BY-SA 2.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "enter": "pop",
+     "params": {
+      "text": "DÁM THỬ THÊM MỘT LẦN",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2006,
+      2007,
+      2008,
+      2008
+     ],
+     "labels": [
+      "24/3 · rơi",
+      "21/3 · hỏng",
+      "3/8 · va chạm",
+      "28/9 · quỹ đạo"
+     ],
+     "at": 3,
+     "dur": 0.01
+    }
+   ]
+  }
+ ]
+}

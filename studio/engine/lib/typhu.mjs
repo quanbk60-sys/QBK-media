@@ -146,13 +146,13 @@ export function paintTyPhuBg(ctx, W, H) {
   ctx.beginPath(); ctx.moveTo(cx + 0.72 * R - 28, cy - 0.5 * R + 2); ctx.lineTo(cx + 0.72 * R, cy - 0.5 * R); ctx.lineTo(cx + 0.72 * R - 4, cy - 0.5 * R + 28); ctx.stroke();
   ctx.restore();
 }
-// headline: chuỗi, từ khóa viết *như thế này* tô vàng; tự xuống tối đa 2–3 dòng, in hoa. Cấp scene: "headline" hoặc {text, y, size}
+// headline: chuỗi, từ khóa viết *như thế này* tô vàng; tự xuống tối đa 2–3 dòng, in hoa; "\n" ép xuống dòng. Cấp scene: "headline" hoặc {text, y, size}
 export function paintHeadline(ctx, s, hl) {
   const o = typeof hl === 'string' ? {text: hl} : hl, size0 = o.size ?? 54, maxW = s.width - 110, y0 = o.y ?? PANEL_H + 60;
-  const toks = []; let hot = false; for (const raw of o.text.toUpperCase().split(' ')) { const st = raw.startsWith('*'), en = /\*[.,!?:;…]*$/.test(raw); if (st) hot = true; toks.push({w: raw.replace(/\*/g, ''), hot}); if (en) hot = false; }
+  const toks = []; let hot = false; for (const raw of o.text.toUpperCase().replace(/\n/g, ' \n ').split(' ').filter(Boolean)) { if (raw === '\n') { toks.push({br: true}); continue; } const st = raw.startsWith('*'), en = /\*[.,!?:;…]*$/.test(raw); if (st) hot = true; toks.push({w: raw.replace(/\*/g, ''), hot}); if (en) hot = false; }
   let size = size0, lines;
   for (; size > 30; size -= 2) { ctx.font = `${size}px ${F.black}`; const sp = ctx.measureText(' ').width; lines = [[]]; let lw = 0;
-    for (const tk of toks) { const w = ctx.measureText(tk.w).width; if (lw && lw + sp + w > maxW) { lines.push([]); lw = 0; } lines.at(-1).push({...tk, width: w}); lw += (lw ? sp : 0) + w; }
+    for (const tk of toks) { if (tk.br) { if (lw) { lines.push([]); lw = 0; } continue; } const w = ctx.measureText(tk.w).width; if (lw && lw + sp + w > maxW) { lines.push([]); lw = 0; } lines.at(-1).push({...tk, width: w}); lw += (lw ? sp : 0) + w; }
     if (lines.length <= (o.maxLines ?? 2)) break; }
   ctx.save(); ctx.font = `${size}px ${F.black}`; ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left'; const sp = ctx.measureText(' ').width;
   ctx.shadowColor = 'rgba(0,0,0,.45)'; ctx.shadowBlur = 10; ctx.shadowOffsetY = 3;

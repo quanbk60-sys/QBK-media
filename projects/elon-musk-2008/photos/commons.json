@@ -5,32 +5,38 @@
   "path": "falcon-1-prelaunch-67235805.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Falcon_1_Prelaunch_%2867235805%29.jpg/1280px-Falcon_1_Prelaunch_%2867235805%29.jpg",
   "author": "Steve Jurvetson",
-  "license": "CC-BY-2.0",
-  "date": "{{Taken on"
+  "license": "CC BY 2.0",
+  "date": "2005-11-26",
+  "note": "lần phóng bị hoãn, Omelek"
  },
  "File:SpaceX – Ad Astra! (2725865469).jpg": {
   "file": "File:SpaceX – Ad Astra! (2725865469).jpg",
   "page": "https://commons.wikimedia.org/wiki/SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg",
   "path": "spacex-ad-astra-2725865469.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg/1280px-SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg",
-  "author": "Steve Jurvetson from Menlo Park, USA",
-  "license": "CC BY 2.0"
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "date": "2008-07-29",
+  "note": "Omelek, trước lần phóng thứ ba"
  },
  "File:Elon Musk (3017880307).jpg": {
   "file": "File:Elon Musk (3017880307).jpg",
   "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%283017880307%29.jpg",
   "path": "elon-musk-3017880307.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Elon_Musk_%283017880307%29.jpg/1280px-Elon_Musk_%283017880307%29.jpg",
-  "author": "JD Lasica from Pleasanton, CA, US",
-  "license": "CC BY 2.0"
+  "author": "JD Lasica",
+  "license": "CC BY 2.0",
+  "date": "2008-11-07"
  },
  "File:Zubrin introduces Elon Musk (2780278670).jpg": {
   "file": "File:Zubrin introduces Elon Musk (2780278670).jpg",
   "page": "https://commons.wikimedia.org/wiki/Zubrin_introduces_Elon_Musk_%282780278670%29.jpg",
   "path": "zubrin-introduces-elon-musk-2780278670.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Zubrin_introduces_Elon_Musk_%282780278670%29.jpg/1280px-Zubrin_introduces_Elon_Musk_%282780278670%29.jpg",
-  "author": "Chris Radcliff from San Diego, CA, USA",
-  "license": "CC BY-SA 2.0"
+  "author": "Chris Radcliff",
+  "license": "CC BY-SA 2.0",
+  "date": "2008-08-16",
+  "description": "Mars Society Convention 2008"
  },
  "File:Falcon 1 Flight 4 liftoff.jpg": {
   "file": "File:Falcon 1 Flight 4 liftoff.jpg",
@@ -38,7 +44,44 @@
   "path": "falcon-1-flight-4-liftoff.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Falcon_1_Flight_4_liftoff.jpg",
   "author": "SpaceX",
-  "license": "GFDL",
-  "date": "2008-09-29"
+  "license": "GFDL (migration=relicense)",
+  "date": "2008-09-28 UTC (trang ghi 2008-09-29 giờ địa phương)"
+ },
+ "File:Falcon 1 Flight 4 launch.jpg": {
+  "file": "File:Falcon 1 Flight 4 launch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Falcon_1_Flight_4_launch.jpg",
+  "path": "falcon-1-flight-4-launch.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Falcon_1_Flight_4_launch.jpg/1280px-Falcon_1_Flight_4_launch.jpg",
+  "author": "SpaceX",
+  "license": "CC0",
+  "date": "2008-09-28"
+ },
+ "File:Elon Musk (2779423491).jpg": {
+  "file": "File:Elon Musk (2779423491).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%282779423491%29.jpg",
+  "path": "elon-musk-2779423491.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Elon_Musk_%282779423491%29.jpg/1280px-Elon_Musk_%282779423491%29.jpg",
+  "author": "Chris Radcliff",
+  "license": "CC BY-SA 2.0",
+  "date": "2008-08-16",
+  "description": "Elon Musk at Mars Society Convention 2008"
+ },
+ "File:Elon Musk (3017880199).jpg": {
+  "file": "File:Elon Musk (3017880199).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%283017880199%29.jpg",
+  "path": "elon-musk-3017880199.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Elon_Musk_%283017880199%29.jpg/1280px-Elon_Musk_%283017880199%29.jpg",
+  "author": "JD Lasica",
+  "license": "CC BY 2.0",
+  "date": "2008-11-07"
+ },
+ "File:SpaceX factory Musk heat shield.jpg": {
+  "file": "File:SpaceX factory Musk heat shield.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_factory_Musk_heat_shield.jpg",
+  "path": "spacex-factory-musk-heat-shield.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/SpaceX_factory_Musk_heat_shield.jpg/960px-SpaceX_factory_Musk_heat_shield.jpg",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0",
+  "date": "2008-10-15"
  }
 }
