@@ -1,0 +1,5 @@
+# Ảnh Commons tải lại được bằng photos/commons.json + studio/tools/commons.py; video render và bản tải về không đưa vào git (như mẫu elon-musk-2008)
+photos/*.jpg
+output/*.mp4
+output/renditions/
+audio/

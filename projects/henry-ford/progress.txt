@@ -1,3 +1,4 @@
 2026-11-16T17:47:01Z | Kịch bản | Nhận việc video Henry Ford (ty-phu), đã đọc mẫu elon-musk-2008, bắt đầu tra nguồn.
 2026-11-16T17:57:25Z | Kịch bản | Xong brief, kịch bản 15 câu 5 nhịp, nguồn 13 dữ kiện và danh sách 11 ảnh Commons.
 2026-11-16T17:57:25Z | Giọng | Giọng Bodi xong (66,8 s gốc, tăng 1,2 lần còn 55,7 s), đã căn 15 câu phụ đề.
+2026-11-16T17:59:55Z | Dựng | Đã tải 11 ảnh Commons (PD, CC BY, CC BY-SA), ghi tác giả, giấy phép vào photos/commons.json.
