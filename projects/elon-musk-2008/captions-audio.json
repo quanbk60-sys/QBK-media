@@ -1,72 +1,147 @@
 [
  {
-  "start": 0.25,
-  "end": 3.28,
+  "start": 0.22,
+  "end": 3.38,
   "text": "Muốn bỏ cuộc, hãy nhớ năm 2008 của Elon Musk."
  },
  {
-  "start": 3.28,
-  "end": 10.03,
+  "start": 3.38,
+  "end": 9.14,
   "text": "Theo Forbes, ngày 1 tháng 11 năm 2026, ông có khoảng tám trăm sáu mươi chín tỷ đô la."
  },
  {
-  "start": 10.03,
-  "end": 15.09,
+  "start": 9.14,
+  "end": 13.6,
   "text": "Nhưng ngày 24 tháng 3 năm 2006, Falcon 1 bốc cháy và rơi."
  },
  {
-  "start": 15.09,
-  "end": 19.65,
+  "start": 13.6,
+  "end": 17.71,
   "text": "Ngày 21 tháng 3 năm 2007, lần hai không vào được quỹ đạo."
  },
  {
-  "start": 19.65,
-  "end": 25.14,
+  "start": 17.71,
+  "end": 23.27,
   "text": "Ngày 3 tháng 8 năm 2008, lần ba, hai tầng va vào nhau."
  },
  {
-  "start": 25.14,
-  "end": 26.53,
+  "start": 23.27,
+  "end": 24.52,
   "text": "Cuối năm, Tesla cũng gần cạn tiền."
  },
  {
-  "start": 26.53,
-  "end": 30.83,
+  "start": 24.52,
+  "end": 28.74,
   "text": "Musk kể, dồn hết cho một công ty thì công ty kia chắc chắn chết."
  },
  {
-  "start": 30.83,
-  "end": 33.42,
+  "start": 28.74,
+  "end": 30.93,
   "text": "Ông chia số tiền còn lại cho cả hai."
  },
  {
-  "start": 33.42,
-  "end": 37.52,
+  "start": 30.93,
+  "end": 33.47,
   "text": "Chưa đầy hai tháng sau, SpaceX phóng lần bốn."
  },
  {
-  "start": 37.52,
-  "end": 41.33,
+  "start": 33.47,
+  "end": 37.77,
   "text": "Ngày 28 tháng 9 năm 2008, Falcon 1 vào quỹ đạo."
  },
  {
-  "start": 41.33,
-  "end": 44.33,
+  "start": 37.77,
+  "end": 40.78,
   "text": "Tên lửa nhiên liệu lỏng tư nhân đầu tiên làm được."
  },
  {
-  "start": 44.33,
-  "end": 50.57,
+  "start": 40.78,
+  "end": 46.5,
   "text": "Ngày 23 tháng 12, NASA ký hợp đồng một phẩy sáu tỷ đô la, cứu SpaceX."
  },
  {
-  "start": 50.57,
-  "end": 52.55,
+  "start": 46.5,
+  "end": 47.62,
   "text": "Đêm Giáng sinh, Tesla gọi được vốn."
  },
  {
-  "start": 52.55,
-  "end": 56.76,
+  "start": 47.62,
+  "end": 49.79,
+  "text": "Và đó mới chỉ là khởi đầu."
+ },
+ {
+  "start": 49.79,
+  "end": 53.95,
+  "text": "Ngày 4 tháng 6 năm 2010, tên lửa lớn hơn, Falcon 9, bay lần đầu."
+ },
+ {
+  "start": 53.95,
+  "end": 58.94,
+  "text": "Ngày 8 tháng 12, tàu Dragon bay hai vòng quanh Trái Đất rồi trở về an toàn."
+ },
+ {
+  "start": 58.94,
+  "end": 64.72,
+  "text": "Ngày 25 tháng 5 năm 2012, Dragon cập Trạm Vũ trụ Quốc tế, tàu tư nhân đầu tiên làm được."
+ },
+ {
+  "start": 64.72,
+  "end": 69.91,
+  "text": "Ngày 21 tháng 12 năm 2015, tầng một Falcon 9 lần đầu bay về, hạ cánh thẳng đứng."
+ },
+ {
+  "start": 69.91,
+  "end": 74.38,
+  "text": "Ngày 30 tháng 3 năm 2017, lần đầu một tầng tên lửa đã qua sử dụng được phóng lại."
+ },
+ {
+  "start": 74.38,
+  "end": 80.48,
+  "text": "Ngày 6 tháng 2 năm 2018, Falcon Heavy bay lần đầu, chở theo chiếc xe Tesla của Musk."
+ },
+ {
+  "start": 80.48,
+  "end": 83.28,
+  "text": "Hai tầng đẩy bên hông quay về, hạ cánh gần như cùng lúc."
+ },
+ {
+  "start": 83.28,
+  "end": 88.15,
+  "text": "Ngày 30 tháng 5 năm 2020, Crew Dragon chở hai phi hành gia NASA lên quỹ đạo."
+ },
+ {
+  "start": 88.15,
+  "end": 92.11,
+  "text": "Lần đầu tiên, tàu của một công ty tư nhân đưa người lên quỹ đạo."
+ },
+ {
+  "start": 92.11,
+  "end": 93.8,
+  "text": "Nhưng thất bại chưa bao giờ biến mất."
+ },
+ {
+  "start": 93.8,
+  "end": 98.24,
+  "text": "Tháng 12 năm 2020, Starship SN8 nổ tung khi hạ cánh."
+ },
+ {
+  "start": 98.24,
+  "end": 103.79,
+  "text": "Ngày 20 tháng 4 năm 2023, Starship bay thử lần đầu, rồi nổ sau chưa đầy bốn phút."
+ },
+ {
+  "start": 103.79,
+  "end": 109.81,
+  "text": "Ngày 13 tháng 10 năm 2024, tháp phóng dùng hai cánh tay bắt gọn tầng đẩy khổng lồ."
+ },
+ {
+  "start": 109.81,
+  "end": 116.83,
+  "text": "Ngày 28 tháng 9 năm 2026, đúng mười tám năm sau Falcon 1, Starship cũng lần đầu vào quỹ đạo."
+ },
+ {
+  "start": 116.83,
+  "end": 120.08,
   "text": "Ba lần thất bại chưa phải là hết, nếu còn dám thử."
  }
 ]
