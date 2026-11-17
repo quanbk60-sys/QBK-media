@@ -1,0 +1,7 @@
+# Ghi chú dựng (đạo diễn, 17/11/2026)
+- Kịch bản 29 câu theo trình tự thời gian; bản đầu 32 câu ra 216,8 s giọng gốc (≈181 s ở 1,2x, dài hơn gợi ý 120–170 s) nên cắt câu Noda (2012), gộp câu bỏ học và câu "hôm nay". Giọng Bodi gốc 197,9 s → atempo 1,2 → 164,9 s. LEAD 0,2 s, khung kết +2,0 s (kéo dài cảnh câu hỏi cuối). Tổng 167,1 s.
+- Clip: API Commons và ảnh gốc hay báo 429; clips.py (tải cả file vào RAM) không hợp với video 60 phút. Cách làm: tải bản 480p/360p để soi khung (contact sheet mỗi 60 s, rồi mỗi 3–10 s), sau đó cắt đúng đoạn bằng `ffmpeg -ss … -i <url bản gốc 720p>` (HTTP range, không tải cả file), ghi tay `clips/clips.json` theo cùng định dạng clips.py. clips/ không commit (.gitignore), tạo lại được từ start/dur trong clips.json.
+- Clip GES 2016 là cảnh rộng (Obama trái, Zuckerberg phải): cắt khung vuông 720×720 và lia từ trái sang phải bằng `crop` của ffmpeg để một ô hình có cả hai người.
+- Không dùng `timeline` (người dùng yêu cầu bỏ thang năm). Ngày tháng nằm ở chip vàng góc trên trái.
+- Không sfx. Nhạc: `music.py audio/music.wav --dur 167.11 --mood cinematic --rise 33.7 --seed 7 --bpm 76` (dâng từ câu ra mắt TheFacebook). music.py cần numpy: chạy bằng `/usr/bin/python3` (python3 mặc định /usr/local/bin không có numpy). Trộn bằng `mix.sh` (nhạc ×0,30, sidechain theo giọng, loudnorm 2 lượt đích −14).
+- Render: `node ../../studio/engine/render.mjs scene.json --name raw` rồi `./mix.sh`.

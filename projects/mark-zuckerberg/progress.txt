@@ -1,1 +1,7 @@
 2026-11-17T14:36:33Z | Kịch bản | Nhận việc video Mark Zuckerberg (ty-phu, có clip), đọc mẫu henry-ford, bắt đầu tìm nguồn và clip.
+2026-11-17T14:59:14Z | Kịch bản | Xong kịch bản 32 câu theo cuộc đời (móc lướt Facebook, kết hỏi nhân vật tiếp theo), đang lồng tiếng.
+2026-11-17T15:03:38Z | Giọng | Giọng Bodi xong (197,9 s gốc, tăng 1,2 lần còn 164,9 s), đã căn 29 câu phụ đề.
+2026-11-17T15:03:38Z | Dựng | Đã cắt 5 clip thật phạm vi công cộng (Nhà Trắng 2011, 2016) từ Commons, đang tải ảnh.
+2026-11-17T15:09:47Z | Dựng | Đã tải 20 ảnh Commons (CC0, PD, CC BY, CC BY-SA) và dựng scene 29 cảnh (5 clip, không có thang năm); bắt đầu render.
+2026-11-17T15:10:41Z | Dựng | Render khoảng 25% (ước tính theo thời gian).
+2026-11-17T15:11:31Z | Dựng | Render khoảng 50% (ước tính theo thời gian).
