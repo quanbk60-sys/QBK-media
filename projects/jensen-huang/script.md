@@ -7,8 +7,8 @@ CUỘC ĐỜI *JENSEN HUANG*
 TỪ RỬA BÁT ĐẾN *NVIDIA*
 ```
 
-- Phong cách `ty-phu`, 9:16, khoảng 157,6 giây, giọng Bodi tempo 1,2. Lời đọc: `narration.txt` (32 câu), kể theo dòng thời gian, giọng dí dỏm (câu đùa nằm ở cách kể: "nào ngờ", "thương vụ đầu tiên", "lại là một quán Denny's", "tự tin chưa", "giám đốc kiêm luôn giao hàng"), không chế giễu, không bịa giai thoại.
-- Đoạn cuối (từ chức 12/11/2026, cuộc điều tra) chuyển giọng trung tính, chỉ nêu sự kiện có nguồn, không nhắc đời tư.
+- Phong cách `ty-phu`, 9:16, khoảng 178,9 giây, giọng Bodi tempo 1,2. Lời đọc: `narration.txt` (36 câu; câu 29 tách thành 29a–29e theo góp ý vòng 1), kể theo dòng thời gian, giọng dí dỏm (câu đùa nằm ở cách kể: "nào ngờ", "thương vụ đầu tiên", "lại là một quán Denny's", "tự tin chưa", "giám đốc kiêm luôn giao hàng"), không chế giễu, không bịa giai thoại.
+- Đoạn cuối (29a–29e: tin tình báo, thư xin lỗi 8/11, điều tra độc lập, tin WSJ, từ chức 12/11/2026) chuyển giọng trung tính, không đùa; mỗi ý ghi rõ ai nói/ai đưa tin, điều chưa xác nhận nói "dẫn nguồn tin" và "NVIDIA không xác nhận"; không nêu tên, không dùng ảnh người phụ nữ (góp ý vòng 1, 17/11/2026).
 - Mọi dữ kiện: `sources.md` (dòng # tương ứng số câu). Không câu trích nguyên văn của Jensen. Tài sản chỉ nêu một lần, có ngày: "theo Forbes, cuối ngày 12/11/2026, khoảng 143 tỷ USD".
 - Hình: `build_scene.py` (mỗi câu một hình). 3 clip thật CC BY (câu 24, 26, 27), 4 thẻ chữ Minh họa (câu 2, 5, 7, 19), còn lại ảnh Commons có dòng nguồn.
 
@@ -42,7 +42,11 @@ TỪ RỬA BÁT ĐẾN *NVIDIA*
 | 26 | Tháng 9 năm 2024 ở New York, ông dự cuộc gặp các lãnh đạo công nghệ với Thủ tướng Ấn Độ Narendra Modi. | CLIP thật: Jensen ở New York 22/9/2024 |
 | 27 | Năm 2025, NVIDIA là công ty đầu tiên đạt bốn nghìn tỷ, rồi năm nghìn tỷ đô. | CLIP thật: Jensen tại Computex 5/2025 + 4.000 → 5.000 tỷ USD |
 | 28 | Áo khoác da đen thành đồng phục của ông; năm 2026, một chiếc được bán đấu giá 960 nghìn đô. | Jensen CES 2017 (áo khoác da) + 960.000 USD |
-| 29 | Ngày 12 tháng 11 năm 2026, NVIDIA thông báo ông từ chức sau 33 năm, giữa lúc hội đồng quản trị đang điều tra độc lập. | Jensen 13/5/2024 + "TỪ CHỨC CEO SAU 33 NĂM" |
+| 29a | Đầu tháng 11 năm 2026, báo chí Mỹ đưa tin ông là mục tiêu của một chiến dịch tình báo nước ngoài. | Jensen tại GTC Japan 2016 + "THEO BÁO CHÍ MỸ" |
+| 29b | Ngày 8 tháng 11, Jensen gửi thư cho nhân viên, thừa nhận đã không chung thủy với vợ và xin lỗi. | Jensen CES 2017 (cận mặt) + "8/11 · THƯ GỬI NHÂN VIÊN" |
+| 29c | Cùng ngày, hội đồng quản trị mở cuộc điều tra độc lập, cho biết chưa thấy dấu hiệu bí mật quốc gia hay bí mật của NVIDIA bị lộ. | chân dung Jensen 2014 + "HĐQT ĐIỀU TRA ĐỘC LẬP" |
+| 29d | Ngày 11 tháng 11, báo Wall Street Journal dẫn nguồn tin cho biết ông có hai mối quan hệ ngoài hôn nhân, trong đó một người bị quan chức Mỹ nghi có liên hệ với tình báo Trung Quốc; NVIDIA không xác nhận. | Jensen năm 2006 + "THEO WSJ · NVIDIA KHÔNG XÁC NHẬN" |
+| 29e | Ngày 12 tháng 11, NVIDIA thông báo ông từ chức sau 33 năm, không nêu lý do. | Jensen 13/5/2024 + "TỪ CHỨC SAU 33 NĂM" |
 | 30 | Giám đốc tài chính Colette Kress tạm thời điều hành công ty. | Colette Kress 2017 |
 | 31 | Theo Forbes, cuối ngày hôm đó, tài sản của ông khoảng 143 tỷ đô. | Jensen tại Nhà Trắng 30/4/2025 + ≈143 tỷ USD (Forbes) |
 | 32 | Còn quán Denny's ở San Jose giờ có tấm biển ghi: NVIDIA ra đời ở đây. | quán Denny's San Jose, máy tiến sát + "NƠI NVIDIA RA ĐỜI" |

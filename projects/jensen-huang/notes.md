@@ -25,3 +25,11 @@ Tải bản chuyển mã 720p/480p trên upload.wikimedia.org (`/transcoded/.../
 ## Âm thanh
 - Nhạc: `music.py audio/music.wav --dur 157.7 --mood cinematic --rise 95 --seed 7 --bpm 76` (dâng từ đoạn AI, 2012). Trộn bằng `mix.sh` (nhạc ×0,30, sidechain, loudnorm 2 lượt đích −14).
 - Render: `node studio/engine/render.mjs projects/jensen-huang/scene.json --name raw` rồi `./mix.sh`.
+
+## Vòng 1 (góp ý 17/11/2026, khôi phục từ gói vá không kèm nhị phân)
+- Câu 29 → 29a–29e (feedback.md). Thu lại toàn bộ giọng: `tts.py narration.txt audio/narration-orig.wav --voice Bodi` (211,6 s) → `atempo=1.2` → 176,3 s, `align.py` → 36 câu. LEAD 0,2 + kết 2,6 → 179,0 s.
+- Nhạc: `music.py audio/music.wav --dur 179.0 --mood cinematic --rise 99 --seed 7 --bpm 76`.
+- Ảnh tải lại bằng curl theo commons.json; clip tải lại bản transcoded (Computex 2025 crop `340:340:290:0`).
+- mix.sh: loudnorm linear chỉ ra −15,5 LUFS (trần đỉnh), thêm bước bù gain + alimiter → −14,2 LUFS, đỉnh −0,8.
+- Đoạn mới chỉ dùng ảnh Jensen một mình; bỏ ảnh Nhà Trắng ở câu tin tình báo vì có người khác trong ảnh.
+- Bản tải lên app 1080×1920: `output/final-app.mp4` (x264 2 lượt 480 kbps, 14,0 MB).

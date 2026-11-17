@@ -21,3 +21,9 @@ STEP|Dựng|Dựng xong final.mp4 157,6 s (1080×1920), đã trộn nhạc
 STEP|Kiểm định|Đã ra 3 bản tải về (13,4/10,3/6,4 MB), soi khung hình và dữ kiện
 STEP|Kiểm định|Kiểm định ĐẠT (dữ kiện, nguồn ảnh/clip, chữ, âm lượng −15,2 LUFS), đã viết publish.json/qa.md
 DONE|Video Jensen Huang 157,7 s xong: 23 ảnh Commons + 3 clip thật CC BY, giọng Bodi, −15,2 LUFS, bản tải lên app 13,4 MB
+STEP|Dựng|Góp ý vòng 1: thay câu 29 bằng 5 câu 29a–29e, thu lại giọng (176,3 s), bắt đầu dựng 5367 khung (178,9 s)
+STEP|Dựng|Đã dựng xong 5367/5367 khung (mã thoát 0), đang trộn nhạc
+STEP|Kiểm định|Trộn xong (−15,5 LUFS), chỉnh lại để đạt −14 LUFS rồi soi khung
+STEP|Kiểm định|Âm lượng −14,2 LUFS, đỉnh −0,8 dBFS; đang soi khung hình
+STEP|Kiểm định|Soi khung đạt; đã ra bản tải lên app 14,0 MB và 3 bản tải về; đang viết publish/qa
+DONE|Vòng 1 xong: Jensen Huang 179,0 s, 5 câu mới 29a–29e, −14,2 LUFS, bản tải lên app 14,0 MB (1080×1920)

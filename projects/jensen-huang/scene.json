@@ -3,7 +3,7 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration": 157.63,
+ "duration": 178.9,
  "textFollowsCamera": true,
  "headline": "CUỘC ĐỜI *JENSEN HUANG*\nTỪ RỬA BÁT ĐẾN *NVIDIA*",
  "narration": {
@@ -15,162 +15,182 @@
   "items": [
    {
     "start": 0.0,
-    "end": 4.43,
+    "end": 4.66,
     "text": "Ngày 17 tháng 2 năm 1963, Jensen Huang chào đời ở Đài *Loan*."
    },
    {
-    "start": 4.43,
-    "end": 8.87,
+    "start": 4.66,
+    "end": 8.97,
     "text": "Năm tuổi, cả nhà sang Thái Lan; chín tuổi, cậu cùng anh trai được gửi sang *Mỹ*."
    },
    {
-    "start": 8.87,
-    "end": 13.98,
+    "start": 8.97,
+    "end": 13.4,
     "text": "Họ hàng tưởng chọn được trường nội trú xịn ở Kentucky, nào ngờ đó là trường cho thiếu niên *cá* biệt."
    },
    {
-    "start": 13.98,
-    "end": 18.56,
+    "start": 13.4,
+    "end": 18.53,
     "text": "Việc đầu tiên của cậu ở Mỹ: *cọ* nhà vệ sinh mỗi ngày, bù lại học được bóng bàn."
    },
    {
-    "start": 18.56,
-    "end": 23.16,
+    "start": 18.53,
+    "end": 24.27,
     "text": "Cậu dạy bạn cùng phòng đọc chữ, đổi lại được dạy tập tạ. Thương vụ đầu tiên, quá *sòng* phẳng."
    },
    {
-    "start": 23.16,
-    "end": 28.71,
+    "start": 24.27,
+    "end": 28.91,
     "text": "Cả nhà đoàn tụ ở Oregon; mười lăm tuổi, cậu đi làm ở quán *Denny's*: rửa bát, dọn bàn, chạy bàn."
    },
    {
-    "start": 28.71,
-    "end": 34.18,
+    "start": 28.91,
+    "end": 33.74,
     "text": "Năm 1978, cậu giành hạng *ba* đôi trẻ ở giải bóng bàn Mỹ Mở rộng."
    },
    {
-    "start": 34.18,
-    "end": 37.07,
+    "start": 33.74,
+    "end": 36.4,
     "text": "Học vượt, cậu tốt nghiệp trung học năm mười *sáu* tuổi."
    },
    {
-    "start": 37.07,
-    "end": 41.68,
+    "start": 36.4,
+    "end": 40.35,
     "text": "Ở Đại học bang Oregon, bạn cùng nhóm thí nghiệm Lori Mills sau này thành *vợ* ông."
    },
    {
-    "start": 41.68,
-    "end": 45.9,
+    "start": 40.35,
+    "end": 45.35,
     "text": "Năm 1984 ra trường, ông thiết kế *chip* cho AMD, rồi LSI Logic."
    },
    {
-    "start": 45.9,
-    "end": 51.04,
+    "start": 45.35,
+    "end": 49.99,
     "text": "Vừa làm vừa học buổi tối, năm 1992 ông lấy bằng thạc sĩ ở *Stanford*."
    },
    {
-    "start": 51.04,
-    "end": 57.5,
+    "start": 49.99,
+    "end": 56.84,
     "text": "Năm 1993, ông cùng hai kỹ sư Chris Malachowsky và Curtis Priem bàn chuyện lập công ty ở đâu? Lại là một quán *Denny's*."
    },
    {
-    "start": 57.5,
-    "end": 63.54,
+    "start": 56.84,
+    "end": 61.87,
     "text": "Ngày 5 tháng 4 năm 1993, *NVIDIA* ra đời; Jensen ba mươi tuổi, làm giám đốc điều hành."
    },
    {
-    "start": 63.54,
-    "end": 66.77,
+    "start": 61.87,
+    "end": 65.71,
     "text": "Tên công ty lấy từ chữ Latin invidia, nghĩa là *ghen* tị. Tự tin chưa!"
    },
    {
-    "start": 66.77,
-    "end": 71.9,
+    "start": 65.71,
+    "end": 69.98,
     "text": "Năm 1995, chip đầu tay NV1 đi khác số đông, và bán *ế*."
    },
    {
-    "start": 71.9,
-    "end": 76.29,
+    "start": 69.98,
+    "end": 74.19,
     "text": "Công ty cắt giảm mạnh, có lúc chỉ còn tiền trả lương khoảng một *tháng*."
    },
    {
-    "start": 76.29,
-    "end": 80.61,
+    "start": 74.19,
+    "end": 79.55,
     "text": "Dù hợp đồng chip cho máy chơi game đổ bể, *Sega* vẫn đầu tư năm triệu đô để NVIDIA sống tiếp."
    },
    {
-    "start": 80.61,
-    "end": 85.43,
+    "start": 79.55,
+    "end": 83.46,
     "text": "Năm 1997, RIVA 128 bán khoảng một *triệu* chiếc trong bốn tháng."
    },
    {
-    "start": 85.43,
-    "end": 90.43,
+    "start": 83.46,
+    "end": 87.41,
     "text": "Tháng 1 năm 1999, NVIDIA lên *sàn* với giá mười hai đô một cổ phiếu."
    },
    {
-    "start": 90.43,
-    "end": 94.42,
+    "start": 87.41,
+    "end": 93.28,
     "text": "Tháng 10, GeForce 256 ra mắt, được quảng bá là *GPU* đầu tiên trên thế giới."
    },
    {
-    "start": 94.42,
-    "end": 101.19,
+    "start": 93.28,
+    "end": 99.5,
     "text": "Năm 2006, NVIDIA công bố *CUDA*, để GPU không chỉ vẽ game mà còn làm toán cho nhà khoa học."
    },
    {
-    "start": 101.19,
-    "end": 108.36,
+    "start": 99.5,
+    "end": 105.62,
     "text": "Năm 2012, mạng nơ-ron *AlexNet* chạy trên hai card GTX 580 thắng lớn ở cuộc thi nhận dạng ảnh ImageNet."
    },
    {
-    "start": 108.36,
-    "end": 113.66,
+    "start": 105.62,
+    "end": 109.8,
     "text": "Năm 2016, Jensen tự tay mang chiếc DGX-1 đầu tiên đến OpenAI. Giám đốc kiêm luôn *giao* hàng."
    },
    {
-    "start": 113.66,
-    "end": 119.44,
+    "start": 109.8,
+    "end": 114.73,
     "text": "Ngày 30 tháng 5 năm 2023, giá trị NVIDIA lần đầu chạm một *nghìn* tỷ đô."
    },
    {
-    "start": 119.44,
-    "end": 123.32,
+    "start": 114.73,
+    "end": 119.63,
     "text": "Năm 2024, ông ra mắt chip *Blackwell*, nối tiếp H100."
    },
    {
-    "start": 123.32,
-    "end": 128.72,
+    "start": 119.63,
+    "end": 125.34,
     "text": "Tháng 9 năm 2024 ở New York, ông dự cuộc gặp các lãnh đạo công nghệ với Thủ tướng Ấn Độ Narendra *Modi*."
    },
    {
-    "start": 128.72,
-    "end": 133.52,
+    "start": 125.34,
+    "end": 130.41,
     "text": "Năm 2025, NVIDIA là công ty đầu tiên đạt bốn nghìn tỷ, rồi *năm* nghìn tỷ đô."
    },
    {
-    "start": 133.52,
-    "end": 139.02,
+    "start": 130.41,
+    "end": 136.19,
     "text": "Áo khoác da đen thành đồng phục của ông; năm 2026, một chiếc được bán *đấu* giá 960 nghìn đô."
    },
    {
-    "start": 139.02,
-    "end": 145.42,
-    "text": "Ngày 12 tháng 11 năm 2026, NVIDIA thông báo ông *từ* chức sau 33 năm, giữa lúc hội đồng quản trị đang điều tra độc lập."
+    "start": 136.19,
+    "end": 141.26,
+    "text": "Đầu tháng 11 năm 2026, báo chí Mỹ đưa tin ông là mục tiêu của một chiến dịch *tình* báo nước ngoài."
    },
    {
-    "start": 145.42,
-    "end": 148.03,
+    "start": 141.26,
+    "end": 145.87,
+    "text": "Ngày 8 tháng 11, Jensen gửi *thư* cho nhân viên, thừa nhận đã không chung thủy với vợ và xin lỗi."
+   },
+   {
+    "start": 145.87,
+    "end": 151.93,
+    "text": "Cùng ngày, hội đồng quản trị mở cuộc *điều* tra độc lập, cho biết chưa thấy dấu hiệu bí mật quốc gia hay bí mật của NVIDIA bị lộ."
+   },
+   {
+    "start": 151.93,
+    "end": 161.33,
+    "text": "Ngày 11 tháng 11, báo Wall Street Journal dẫn *nguồn* tin cho biết ông có hai mối quan hệ ngoài hôn nhân, trong đó một người bị quan chức Mỹ nghi có liên hệ với tình báo Trung Quốc; NVIDIA không xác nhận."
+   },
+   {
+    "start": 161.33,
+    "end": 165.29,
+    "text": "Ngày 12 tháng 11, NVIDIA thông báo ông *từ* chức sau 33 năm, không nêu lý do."
+   },
+   {
+    "start": 165.29,
+    "end": 168.15,
     "text": "Giám đốc tài chính Colette *Kress* tạm thời điều hành công ty."
    },
    {
-    "start": 148.03,
-    "end": 151.53,
+    "start": 168.15,
+    "end": 172.05,
     "text": "Theo *Forbes*, cuối ngày hôm đó, tài sản của ông khoảng 143 tỷ đô."
    },
    {
-    "start": 151.53,
-    "end": 154.83,
+    "start": 172.05,
+    "end": 176.1,
     "text": "Còn quán Denny's ở San Jose giờ có tấm *biển* ghi: NVIDIA ra đời ở đây."
    }
   ]
@@ -178,7 +198,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 4.63,
+   "end": 4.86,
    "elements": [
     {
      "type": "panel",
@@ -225,8 +245,8 @@
    ]
   },
   {
-   "start": 4.63,
-   "end": 9.07,
+   "start": 4.86,
+   "end": 9.17,
    "elements": [
     {
      "type": "panel",
@@ -283,8 +303,8 @@
    ]
   },
   {
-   "start": 9.07,
-   "end": 14.18,
+   "start": 9.17,
+   "end": 13.6,
    "elements": [
     {
      "type": "panel",
@@ -320,8 +340,8 @@
    ]
   },
   {
-   "start": 14.18,
-   "end": 18.76,
+   "start": 13.6,
+   "end": 18.73,
    "elements": [
     {
      "type": "panel",
@@ -361,8 +381,8 @@
    ]
   },
   {
-   "start": 18.76,
-   "end": 23.36,
+   "start": 18.73,
+   "end": 24.47,
    "elements": [
     {
      "type": "panel",
@@ -429,8 +449,8 @@
    ]
   },
   {
-   "start": 23.36,
-   "end": 28.91,
+   "start": 24.47,
+   "end": 29.11,
    "elements": [
     {
      "type": "panel",
@@ -466,8 +486,8 @@
    ]
   },
   {
-   "start": 28.91,
-   "end": 34.38,
+   "start": 29.11,
+   "end": 33.94,
    "elements": [
     {
      "type": "panel",
@@ -522,8 +542,8 @@
    ]
   },
   {
-   "start": 34.38,
-   "end": 37.27,
+   "start": 33.94,
+   "end": 36.6,
    "elements": [
     {
      "type": "panel",
@@ -547,8 +567,8 @@
    ]
   },
   {
-   "start": 37.27,
-   "end": 41.88,
+   "start": 36.6,
+   "end": 40.55,
    "elements": [
     {
      "type": "panel",
@@ -584,8 +604,8 @@
    ]
   },
   {
-   "start": 41.88,
-   "end": 46.1,
+   "start": 40.55,
+   "end": 45.55,
    "elements": [
     {
      "type": "panel",
@@ -647,8 +667,8 @@
    ]
   },
   {
-   "start": 46.1,
-   "end": 51.24,
+   "start": 45.55,
+   "end": 50.19,
    "elements": [
     {
      "type": "panel",
@@ -672,8 +692,8 @@
    ]
   },
   {
-   "start": 51.24,
-   "end": 57.7,
+   "start": 50.19,
+   "end": 57.04,
    "elements": [
     {
      "type": "panel",
@@ -712,8 +732,8 @@
    ]
   },
   {
-   "start": 57.7,
-   "end": 63.74,
+   "start": 57.04,
+   "end": 62.07,
    "elements": [
     {
      "type": "panel",
@@ -785,8 +805,8 @@
    ]
   },
   {
-   "start": 63.74,
-   "end": 66.97,
+   "start": 62.07,
+   "end": 65.91,
    "elements": [
     {
      "type": "panel",
@@ -816,8 +836,8 @@
    ]
   },
   {
-   "start": 66.97,
-   "end": 72.1,
+   "start": 65.91,
+   "end": 70.18,
    "elements": [
     {
      "type": "panel",
@@ -855,8 +875,8 @@
    ]
   },
   {
-   "start": 72.1,
-   "end": 76.49,
+   "start": 70.18,
+   "end": 74.39,
    "elements": [
     {
      "type": "panel",
@@ -882,8 +902,8 @@
    ]
   },
   {
-   "start": 76.49,
-   "end": 80.81,
+   "start": 74.39,
+   "end": 79.75,
    "elements": [
     {
      "type": "panel",
@@ -916,8 +936,8 @@
    ]
   },
   {
-   "start": 80.81,
-   "end": 85.63,
+   "start": 79.75,
+   "end": 83.66,
    "elements": [
     {
      "type": "panel",
@@ -951,8 +971,8 @@
    ]
   },
   {
-   "start": 85.63,
-   "end": 90.63,
+   "start": 83.66,
+   "end": 87.61,
    "elements": [
     {
      "type": "panel",
@@ -1006,8 +1026,8 @@
    ]
   },
   {
-   "start": 90.63,
-   "end": 94.62,
+   "start": 87.61,
+   "end": 93.48,
    "elements": [
     {
      "type": "panel",
@@ -1069,8 +1089,8 @@
    ]
   },
   {
-   "start": 94.62,
-   "end": 101.39,
+   "start": 93.48,
+   "end": 99.7,
    "elements": [
     {
      "type": "panel",
@@ -1142,8 +1162,8 @@
    ]
   },
   {
-   "start": 101.39,
-   "end": 108.56,
+   "start": 99.7,
+   "end": 105.82,
    "elements": [
     {
      "type": "panel",
@@ -1182,8 +1202,8 @@
    ]
   },
   {
-   "start": 108.56,
-   "end": 113.86,
+   "start": 105.82,
+   "end": 110.0,
    "elements": [
     {
      "type": "panel",
@@ -1255,8 +1275,8 @@
    ]
   },
   {
-   "start": 113.86,
-   "end": 119.64,
+   "start": 110.0,
+   "end": 114.93,
    "elements": [
     {
      "type": "panel",
@@ -1291,8 +1311,8 @@
    ]
   },
   {
-   "start": 119.64,
-   "end": 123.52,
+   "start": 114.93,
+   "end": 119.83,
    "elements": [
     {
      "type": "panel",
@@ -1316,8 +1336,8 @@
    ]
   },
   {
-   "start": 123.52,
-   "end": 128.92,
+   "start": 119.83,
+   "end": 125.54,
    "elements": [
     {
      "type": "panel",
@@ -1343,8 +1363,8 @@
    ]
   },
   {
-   "start": 128.92,
-   "end": 133.72,
+   "start": 125.54,
+   "end": 130.61,
    "elements": [
     {
      "type": "panel",
@@ -1380,8 +1400,8 @@
    ]
   },
   {
-   "start": 133.72,
-   "end": 139.22,
+   "start": 130.61,
+   "end": 136.39,
    "elements": [
     {
      "type": "panel",
@@ -1405,8 +1425,187 @@
    ]
   },
   {
-   "start": 139.22,
-   "end": 145.62,
+   "start": 136.39,
+   "end": 141.46,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jensen-huang-at-gtc-japan-20161005.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang tại GTC Japan, 5/10/2016 · Masaru Kamikura · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Đầu 11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "THEO BÁO CHÍ MỸ",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Mục tiêu của tình báo nước ngoài",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
+    }
+   ]
+  },
+  {
+   "start": 141.46,
+   "end": 146.07,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidia-ceo-jensen-huang-gestikuliert.jpg",
+     "focus": [
+      0.35,
+      0.3
+     ],
+     "kenburns": 1.2,
+     "credit": "Jensen Huang, CES 5/1/2017 · Maurizio Pesce · CC BY 2.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "8/11 · THƯ GỬI NHÂN VIÊN",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Thừa nhận không chung thủy, xin lỗi",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.2
+    }
+   ]
+  },
+  {
+   "start": 146.07,
+   "end": 152.13,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jen-hsun-huang-headshot-15313247387.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang, ảnh 2014 · NVIDIA Corporation · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "8/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "HĐQT ĐIỀU TRA ĐỘC LẬP",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Chưa thấy dấu hiệu lộ bí mật",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 3.0
+    }
+   ]
+  },
+  {
+   "start": 152.13,
+   "end": 161.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidiamobilemediapress-jensenhuang.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang, năm 2006 · Rico Shen · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "11/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "THEO WSJ · NVIDIA KHÔNG XÁC NHẬN",
+      "size": 38
+     }
+    },
+    {
+     "type": "chip",
+     "text": "WSJ dẫn nguồn tin, chưa được xác nhận",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.4
+    }
+   ]
+  },
+  {
+   "start": 161.53,
+   "end": 165.49,
    "elements": [
     {
      "type": "panel",
@@ -1415,7 +1614,7 @@
       0.5,
       0.3
      ],
-     "kenburns": 1.12,
+     "kenburns": 1.08,
      "credit": "Jensen Huang, 13/5/2024 · Peter Dasilva (EU) · CC BY 4.0"
     },
     {
@@ -1431,13 +1630,23 @@
      "type": "prop",
      "name": "labelBox",
      "x": 540,
-     "y": 930,
-     "from": 1.0,
+     "y": 850,
+     "from": 0.6,
      "enter": "pop",
      "params": {
-      "text": "TỪ CHỨC CEO SAU 33 NĂM",
-      "size": 44
+      "text": "TỪ CHỨC SAU 33 NĂM",
+      "size": 46
      }
+    },
+    {
+     "type": "chip",
+     "text": "NVIDIA không nêu lý do",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
     },
     {
      "type": "timeline",
@@ -1465,8 +1674,8 @@
    ]
   },
   {
-   "start": 145.62,
-   "end": 148.23,
+   "start": 165.49,
+   "end": 168.35,
    "elements": [
     {
      "type": "panel",
@@ -1493,8 +1702,8 @@
    ]
   },
   {
-   "start": 148.23,
-   "end": 151.73,
+   "start": 168.35,
+   "end": 172.25,
    "elements": [
     {
      "type": "panel",
@@ -1519,8 +1728,8 @@
    ]
   },
   {
-   "start": 151.73,
-   "end": 155.03,
+   "start": 172.25,
+   "end": 176.3,
    "elements": [
     {
      "type": "panel",
@@ -1560,8 +1769,8 @@
    ]
   },
   {
-   "start": 155.03,
-   "end": 157.63,
+   "start": 176.3,
+   "end": 178.9,
    "elements": [
     {
      "type": "panel",

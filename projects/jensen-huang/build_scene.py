@@ -41,7 +41,11 @@ KEY = ['Ngày 17 tháng 2 năm 1963, Jensen Huang chào đời ở Đài *Loan*.
        'Tháng 9 năm 2024 ở New York, ông dự cuộc gặp các lãnh đạo công nghệ với Thủ tướng Ấn Độ Narendra *Modi*.',
        'Năm 2025, NVIDIA là công ty đầu tiên đạt bốn nghìn tỷ, rồi *năm* nghìn tỷ đô.',
        'Áo khoác da đen thành đồng phục của ông; năm 2026, một chiếc được bán *đấu* giá 960 nghìn đô.',
-       'Ngày 12 tháng 11 năm 2026, NVIDIA thông báo ông *từ* chức sau 33 năm, giữa lúc hội đồng quản trị đang điều tra độc lập.',
+       'Đầu tháng 11 năm 2026, báo chí Mỹ đưa tin ông là mục tiêu của một chiến dịch *tình* báo nước ngoài.',
+       'Ngày 8 tháng 11, Jensen gửi *thư* cho nhân viên, thừa nhận đã không chung thủy với vợ và xin lỗi.',
+       'Cùng ngày, hội đồng quản trị mở cuộc *điều* tra độc lập, cho biết chưa thấy dấu hiệu bí mật quốc gia hay bí mật của NVIDIA bị lộ.',
+       'Ngày 11 tháng 11, báo Wall Street Journal dẫn *nguồn* tin cho biết ông có hai mối quan hệ ngoài hôn nhân, trong đó một người bị quan chức Mỹ nghi có liên hệ với tình báo Trung Quốc; NVIDIA không xác nhận.',
+       'Ngày 12 tháng 11, NVIDIA thông báo ông *từ* chức sau 33 năm, không nêu lý do.',
        'Giám đốc tài chính Colette *Kress* tạm thời điều hành công ty.',
        'Theo *Forbes*, cuối ngày hôm đó, tài sản của ông khoảng 143 tỷ đô.',
        "Còn quán Denny's ở San Jose giờ có tấm *biển* ghi: NVIDIA ra đời ở đây."]
@@ -175,15 +179,24 @@ shots = [
     [clip('cx2025', (0.5, 0.5), seek=0.0, kb=1.06, speed=0.6), DATE('2025'), CNT(5000, ' TỶ USD', '9/7/2025: 4.000 tỷ · 29/10/2025: 5.000 tỷ', start=4000, frm=1.2, dur=2.2)],
     # 27 áo khoác da, đấu giá 960.000 USD
     [photo('ces2017', [0.5, 0.4], 1.15), CNT(960000, ' USD', "Một chiếc áo khoác của ông · Sotheby's, 7/2026", frm=2.6, dur=1.6)],
-    # 28 từ chức 12/11/2026
-    [photo('j2024', [0.5, 0.3], 1.12), DATE('12/11/2026'), LABEL('TỪ CHỨC CEO SAU 33 NĂM', y=930, frm=1.0, size=44), TL(6)],
-    # 29 Colette Kress CEO tạm thời
+    # câu 29a–29e (góp ý vòng 1): giọng trung tính, mỗi ý ghi ai nói/ai đưa tin; chỉ ảnh Jensen một mình (không ảnh Nhà Trắng có người khác), không nêu tên ai khác
+    # 29a đầu 11/2026 báo chí Mỹ đưa tin
+    [photo('j2016', [0.5, 0.4], 1.08), DATE('Đầu 11/2026'), LABEL('THEO BÁO CHÍ MỸ', y=850, frm=0.6, size=44), SUB('Mục tiêu của tình báo nước ngoài', frm=2.0)],
+    # 29b 8/11 thư gửi nhân viên
+    [photo('ces2017', [0.35, 0.3], 1.2), LABEL('8/11 · THƯ GỬI NHÂN VIÊN', y=850, frm=0.4, size=44), SUB('Thừa nhận không chung thủy, xin lỗi', frm=2.2)],
+    # 29c HĐQT điều tra độc lập
+    [photo('head', [0.5, 0.35], 1.08), DATE('8/11/2026'), LABEL('HĐQT ĐIỀU TRA ĐỘC LẬP', y=850, frm=0.6, size=44), SUB('Chưa thấy dấu hiệu lộ bí mật', frm=3.0)],
+    # 29d WSJ dẫn nguồn tin, NVIDIA không xác nhận
+    [photo('j2006', [0.5, 0.35], 1.08), DATE('11/11/2026'), LABEL('THEO WSJ · NVIDIA KHÔNG XÁC NHẬN', y=850, frm=0.6, size=38), SUB('WSJ dẫn nguồn tin, chưa được xác nhận', frm=2.4)],
+    # 29e từ chức 12/11/2026
+    [photo('j2024', [0.5, 0.3], 1.08), DATE('12/11/2026'), LABEL('TỪ CHỨC SAU 33 NĂM', y=850, frm=0.6, size=46), SUB('NVIDIA không nêu lý do', frm=2.0), TL(6)],
+    # 30 Colette Kress CEO tạm thời
     [photo('kress', [0.5, 0.35], 1.1), LABEL('COLETTE KRESS · CEO TẠM THỜI', y=930, frm=0.6, size=40)],
-    # 30 Forbes 143 tỷ USD
+    # 31 Forbes 143 tỷ USD
     [photo('wh2025', [0.45, 0.4], 1.12), CNT(143, ' TỶ USD', 'Theo Forbes, cuối ngày 12/11/2026 (khoảng)', prefix='≈ ', frm=1.0, dur=1.2)],
-    # 31 biển ở quán Denny's
+    # 32 biển ở quán Denny's
     [photo('berryessa', [0.6, 0.55], 1.3), LABEL('NƠI NVIDIA RA ĐỜI', y=860, frm=1.4, size=50, **GOLDBOX), SUB('Biển gắn tháng 9/2023', frm=2.4)],
-    # 32 khung kết
+    # khung kết
     [photo('ktli', [0.5, 0.4], 1.1), LABEL('JENSEN HUANG · NVIDIA 1993–2026', y=930, frm=0.0, size=44, **GOLDBOX), TL(6, 0.01)],
 ]
 assert len(shots) == len(B), (len(shots), len(B))

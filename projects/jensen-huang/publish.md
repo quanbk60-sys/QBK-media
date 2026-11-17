@@ -36,8 +36,13 @@ Tiêu đề, mô tả TikTok, bình luận ghim, giờ đăng: xem `publish.json
 | clips/ny2024.mp4 | [PM Modi is such an incredible student, NVIDIA CEO Jensen Huang.webm](https://commons.wikimedia.org/wiki/File:PM_Modi_is_such_an_incredible_student,_NVIDIA_CEO_Jensen_Huang.webm) | Narendra Modi (YouTube), 23/9/2024 | 20–29 s, không tiếng |
 | clips/computex2025sq.mp4 | [젠슨황이랑 하이파이브하고 왔습니다. (2025-06-07).webm](https://commons.wikimedia.org/wiki/File:%EC%A0%A0%EC%8A%A8%ED%99%A9%EC%9D%B4%EB%9E%91_%ED%95%98%EC%9D%B4%ED%8C%8C%EC%9D%B4%EB%B8%8C%ED%95%98%EA%B3%A0_%EC%99%94%EC%8A%B5%EB%8B%88%EB%8B%A4._(2025-06-07).webm) | 눈쟁이 (Nunjaengi), Computex 5/2025 | 68–71 s, cắt khung, chậm 0,6 lần |
 
-## Bản tải về
-- Gốc: output/final.mp4 (65 MB, 1080p, không tải lên app được vì >15 MB)
-- Cao: output/renditions/final-1080.mp4 (13,4 MB) — bản tải lên app
-- Vừa: output/renditions/final-720.mp4 (10,3 MB)
-- Nhẹ: output/renditions/final-480.mp4 (6,4 MB)
+## Bản tải về (vòng 1, 17/11/2026)
+- Gốc: output/final.mp4 (74 MB, 1080×1920, 179,0 s, −14,2 LUFS; không tải lên app được vì >15 MB)
+- Bản tải lên app: output/final-app.mp4 (14,0 MB, 1080×1920, nén 2 lượt)
+- Cao: output/renditions/final-1080.mp4 (13,6 MB, 608×1080)
+- Vừa: output/renditions/final-720.mp4 (10,7 MB, 406×720)
+- Nhẹ: output/renditions/final-480.mp4 (7,0 MB, 270×480)
+- Ảnh bìa: output/thumb.jpg
+
+## Vòng 1 (góp ý 17/11/2026)
+Câu 29 thay bằng 5 câu 29a–29e (tin tình báo đầu 11/2026, thư xin lỗi 8/11, HĐQT điều tra độc lập, WSJ dẫn nguồn tin 11/11 và NVIDIA không xác nhận, từ chức 12/11 không nêu lý do). Hình chỉ dùng lại ảnh Jensen Commons ở bảng trên (GTC Japan 2016, CES 2017, chân dung 2014, ảnh 2006, ảnh 2024), không ảnh hay tên người phụ nữ. Nguồn: sources.md dòng 29a–29e.
