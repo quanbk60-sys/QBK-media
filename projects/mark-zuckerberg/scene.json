@@ -1228,13 +1228,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/meta-platforms-headquarters-menlo-park-california.jpg",
+     "path": "photos/meta-headquarters-sign.jpg",
      "focus": [
-      0.9,
-      0.72
+      0.3,
+      0.75
      ],
-     "kenburns": 1.4,
-     "credit": "Trụ sở Meta, Menlo Park (ảnh 3/2022) · LPS.1 · CC0"
+     "kenburns": 1.3,
+     "credit": "Biển Meta, 1 Hacker Way (ảnh 5/2022) · Nokia621 · CC BY-SA 4.0"
     },
     {
      "type": "chip",

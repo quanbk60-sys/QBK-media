@@ -42,7 +42,6 @@ CR = {
     'f8_17': 'Zuckerberg tại F8, 18/4/2017 · Anthony Quintano · CC BY 2.0',
     'ca': 'Cambridge Analytica + Facebook (ảnh 12/2018) · Book Catalog · CC BY 2.0',
     'metasign': 'Biển Meta, 1 Hacker Way (ảnh 5/2022) · Nokia621 · CC BY-SA 4.0',
-    'metahq': 'Trụ sở Meta, Menlo Park (ảnh 3/2022) · LPS.1 · CC0',
     'wh26': 'Zuckerberg tại Nhà Trắng, 29/9/2026 · Daniel Torok (Nhà Trắng) · PD',
     'y2025': 'Mark Zuckerberg, 23/9/2025 · Jeff Sainlar (Meta) · CC BY-SA 4.0',
 }
@@ -145,7 +144,7 @@ shots = [
     # 25 đổi tên Meta 28/10/2021
     [photo('metasign', 'meta-headquarters-sign.jpg', [0.5, 0.45], 1.12), DATE('28/10/2021'), LABEL('FACEBOOK → META', y=950, frm=1.6, size=50, **GOLDBOX)],
     # 26 cổ phiếu −26% ngày 3/2/2022
-    [photo('metahq', 'meta-platforms-headquarters-menlo-park-california.jpg', [0.9, 0.72], 1.4), DATE('3/2/2022'),
+    [photo('metasign', 'meta-headquarters-sign.jpg', [0.3, 0.75], 1.3), DATE('3/2/2022'),
      COUNT(26, '%', 'Một phiên · mất hơn 230 tỉ USD giá trị', frm=1.4, dur=1.2, prefix='−', color='red')],
     # 27 hôm nay + tài sản theo Forbes 13/11/2026
     [photo('wh26', 'p20260929dt-1655-55561811540-cropped.jpg', [0.5, 0.3], 1.12), DATE('Forbes · 13/11/2026', size=28),

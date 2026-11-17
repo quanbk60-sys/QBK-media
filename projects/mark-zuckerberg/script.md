@@ -10,7 +10,7 @@ TỪ KÝ TÚC XÁ ĐẾN *META*
 - Phong cách `ty-phu`, 9:16, TikTok, khoảng 167 giây, giọng Bodi tempo 1,2. Lời đọc: `narration.txt` (29 câu). Kể theo trình tự thời gian; mở bằng câu nói với người xem về việc lướt Facebook mỗi ngày, kết bằng câu hỏi nhân vật tiếp theo (đúng yêu cầu).
 - Mọi dữ kiện: `sources.md` (dòng # tương ứng số câu). Không câu trích của Zuckerberg. Vụ ConnectU, Cambridge Analytica, FTC kể trung tính, chỉ nêu sự kiện có nguồn. Tài sản ghi "theo Forbes, ngày 13/11/2026".
 - **Không có thang năm (`timeline`)** ở bất kỳ cảnh nào (người dùng yêu cầu bỏ); ngày tháng chỉ hiện ở chip góc trên trái.
-- Hình: `build_scene.py`. 5 cảnh clip video thật (Nhà Trắng, phạm vi công cộng), 20 ảnh Commons, 4 thẻ chữ Minh họa. Không người que, không ảnh AI.
+- Hình: `build_scene.py`. 5 cảnh clip video thật (Nhà Trắng, phạm vi công cộng), 18 ảnh Commons, 5 thẻ chữ Minh họa. Không người que, không ảnh AI.
 
 | # | Câu | Hình |
 |---|---|---|
@@ -39,7 +39,7 @@ TỪ KÝ TÚC XÁ ĐẾN *META*
 | 23 | Ngày 10 và 11 tháng 4 năm 2018, ông lần đầu ra điều trần trước Quốc hội Mỹ và xin lỗi. | thẻ chữ Minh họa điều trần |
 | 24 | Tháng 7 năm 2019, Ủy ban Thương mại Liên bang Mỹ phạt Facebook 5 tỉ đô la vì vi phạm quyền riêng tư. | thẻ chữ Minh họa FTC + 5 tỉ USD |
 | 25 | Ngày 28 tháng 10 năm 2021, công ty đổi tên thành Meta, đặt cược vào vũ trụ ảo. | ảnh biển Meta 2022 |
-| 26 | Ngày 3 tháng 2 năm 2022, cổ phiếu Meta mất 26% chỉ trong một phiên, xóa hơn 230 tỉ đô la giá trị. | ảnh trụ sở Meta + −26% |
+| 26 | Ngày 3 tháng 2 năm 2022, cổ phiếu Meta mất 26% chỉ trong một phiên, xóa hơn 230 tỉ đô la giá trị. | ảnh biển Meta (khung khác) + −26% |
 | 27 | Hôm nay ông vẫn điều hành Meta; theo Forbes ngày 13 tháng 11 năm 2026, tài sản của ông khoảng 217 tỉ đô la, giàu thứ năm thế giới. | ảnh Nhà Trắng 29/9/2026 + ≈217 tỉ USD (Forbes 13/11/2026) |
 | 28 | Lần tới khi lướt Facebook, hãy nhớ: tất cả bắt đầu từ một phòng ký túc xá năm 2004. | clip hội trường Facebook 2011 |
 | 29 | Bạn muốn video tiếp theo mình làm về nhân vật nào? Để lại dưới bình luận nhé. | ảnh 2025 + "VIDEO TIẾP THEO LÀ AI? ĐỂ LẠI DƯỚI BÌNH LUẬN" |
