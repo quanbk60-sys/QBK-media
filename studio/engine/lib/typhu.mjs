@@ -68,13 +68,15 @@ function cover(ctx, im, x, y, w, h, it, kb) {
   const sc = Math.max(w / im.width, h / im.height) * kb, iw = im.width * sc, ih = im.height * sc, fx = it.focus?.[0] ?? 0.5, fy = it.focus?.[1] ?? 0.5;
   ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip(); ctx.drawImage(im, x + (w - iw) * fx, y + (h - ih) * fy, iw, ih); ctx.restore();
 }
+let CREDIT_PX = 19; // scene.creditSize đổi cỡ chữ dòng nguồn (mặc định 19)
 function creditPill(ctx, text, x, y) {
-  ctx.save(); ctx.font = `19px ${F.bold}`; const w = ctx.measureText(text).width + 22;
-  ctx.fillStyle = 'rgba(0,0,0,.55)'; ctx.beginPath(); ctx.roundRect(x, y - 15, w, 30, 15); ctx.fill();
+  ctx.save(); ctx.font = `${CREDIT_PX}px ${F.bold}`; const w = ctx.measureText(text).width + 22, hh = CREDIT_PX + 12;
+  ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.beginPath(); ctx.roundRect(x, y - hh / 2, w, hh, hh / 2); ctx.fill();
   ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.fillText(text, x + 11, y + 1); ctx.restore();
 }
 // panel: ô hình trên cùng. path (ảnh hoặc video), paths + split ("v" trên–dưới, "h" trái–phải), bg (ô trống cho cảnh vẽ bằng code)
 function panel(ctx, e, t, s) {
+  CREDIT_PX = s.creditSize ?? 19;
   const H = e.h ?? PANEL_H, W = s.width, k = local(e, t), dur = (e.to ?? e._shotDur ?? 4) - (e.from ?? 0), list = items(e);
   ctx.save(); ctx.globalAlpha = fadeIn({...e, enter: e.enter ?? 'none'}, t);
   ctx.fillStyle = e.bg || '#0B111C'; ctx.fillRect(0, 0, W, H);

@@ -3,8 +3,9 @@
  "fps": 30,
  "width": 1080,
  "height": 1920,
- "duration": 58.86,
+ "duration": 122.48,
  "textFollowsCamera": true,
+ "creditSize": 23,
  "headline": "MUỐN *BỎ CUỘC*?\nNHỚ *NĂM 2008* CỦA ELON MUSK",
  "narration": {
   "path": "audio/narration.wav",
@@ -14,73 +15,148 @@
   "lead": 0.2,
   "items": [
    {
-    "start": 0.25,
-    "end": 3.28,
+    "start": 0.22,
+    "end": 3.38,
     "text": "Muốn *bỏ* cuộc, hãy nhớ năm 2008 của Elon Musk."
    },
    {
-    "start": 3.28,
-    "end": 10.03,
+    "start": 3.38,
+    "end": 9.14,
     "text": "Theo Forbes, ngày 1 tháng 11 năm 2026, ông có khoảng *tám* trăm sáu mươi chín tỷ đô la."
    },
    {
-    "start": 10.03,
-    "end": 15.09,
+    "start": 9.14,
+    "end": 13.6,
     "text": "Nhưng ngày 24 tháng 3 năm 2006, Falcon 1 bốc *cháy* và rơi."
    },
    {
-    "start": 15.09,
-    "end": 19.65,
+    "start": 13.6,
+    "end": 17.71,
     "text": "Ngày 21 tháng 3 năm 2007, lần hai không vào được *quỹ* đạo."
    },
    {
-    "start": 19.65,
-    "end": 25.14,
+    "start": 17.71,
+    "end": 23.27,
     "text": "Ngày 3 tháng 8 năm 2008, lần ba, hai tầng *va* vào nhau."
    },
    {
-    "start": 25.14,
-    "end": 26.53,
+    "start": 23.27,
+    "end": 24.52,
     "text": "Cuối năm, Tesla cũng gần *cạn* tiền."
    },
    {
-    "start": 26.53,
-    "end": 30.83,
+    "start": 24.52,
+    "end": 28.74,
     "text": "Musk kể, dồn hết cho một công ty thì công ty kia chắc chắn *chết*."
    },
    {
-    "start": 30.83,
-    "end": 33.42,
+    "start": 28.74,
+    "end": 30.93,
     "text": "Ông *chia* số tiền còn lại cho cả hai."
    },
    {
-    "start": 33.42,
-    "end": 37.52,
+    "start": 30.93,
+    "end": 33.47,
     "text": "Chưa đầy hai tháng sau, SpaceX phóng lần *bốn*."
    },
    {
-    "start": 37.52,
-    "end": 41.33,
+    "start": 33.47,
+    "end": 37.77,
     "text": "Ngày 28 tháng 9 năm 2008, Falcon 1 vào *quỹ* đạo."
    },
    {
-    "start": 41.33,
-    "end": 44.33,
+    "start": 37.77,
+    "end": 40.78,
     "text": "Tên lửa nhiên liệu lỏng tư nhân *đầu* tiên làm được."
    },
    {
-    "start": 44.33,
-    "end": 50.57,
+    "start": 40.78,
+    "end": 46.5,
     "text": "Ngày 23 tháng 12, NASA ký hợp đồng một phẩy sáu tỷ đô la, *cứu* SpaceX."
    },
    {
-    "start": 50.57,
-    "end": 52.55,
+    "start": 46.5,
+    "end": 47.62,
     "text": "Đêm Giáng sinh, Tesla gọi được *vốn*."
    },
    {
-    "start": 52.55,
-    "end": 56.76,
+    "start": 47.62,
+    "end": 49.79,
+    "text": "Và đó mới chỉ là *khởi* đầu."
+   },
+   {
+    "start": 49.79,
+    "end": 53.95,
+    "text": "Ngày 4 tháng 6 năm 2010, tên lửa lớn hơn, *Falcon* 9, bay lần đầu."
+   },
+   {
+    "start": 53.95,
+    "end": 58.94,
+    "text": "Ngày 8 tháng 12, tàu *Dragon* bay hai vòng quanh Trái Đất rồi trở về an toàn."
+   },
+   {
+    "start": 58.94,
+    "end": 64.72,
+    "text": "Ngày 25 tháng 5 năm 2012, Dragon cập Trạm Vũ trụ Quốc tế, tàu tư nhân *đầu* tiên làm được."
+   },
+   {
+    "start": 64.72,
+    "end": 69.91,
+    "text": "Ngày 21 tháng 12 năm 2015, tầng một Falcon 9 lần đầu bay về, hạ cánh *thẳng* đứng."
+   },
+   {
+    "start": 69.91,
+    "end": 74.38,
+    "text": "Ngày 30 tháng 3 năm 2017, lần đầu một tầng tên lửa đã qua sử dụng được phóng *lại*."
+   },
+   {
+    "start": 74.38,
+    "end": 80.48,
+    "text": "Ngày 6 tháng 2 năm 2018, Falcon *Heavy* bay lần đầu, chở theo chiếc xe Tesla của Musk."
+   },
+   {
+    "start": 80.48,
+    "end": 83.28,
+    "text": "Hai tầng đẩy bên hông quay về, hạ cánh gần như *cùng* lúc."
+   },
+   {
+    "start": 83.28,
+    "end": 88.15,
+    "text": "Ngày 30 tháng 5 năm 2020, Crew Dragon chở hai *phi* hành gia NASA lên quỹ đạo."
+   },
+   {
+    "start": 88.15,
+    "end": 92.11,
+    "text": "Lần đầu tiên, tàu của một công ty *tư* nhân đưa người lên quỹ đạo."
+   },
+   {
+    "start": 92.11,
+    "end": 93.8,
+    "text": "Nhưng *thất* bại chưa bao giờ biến mất."
+   },
+   {
+    "start": 93.8,
+    "end": 98.24,
+    "text": "Tháng 12 năm 2020, Starship SN8 *nổ* tung khi hạ cánh."
+   },
+   {
+    "start": 98.24,
+    "end": 103.79,
+    "text": "Ngày 20 tháng 4 năm 2023, Starship bay thử lần đầu, rồi *nổ* sau chưa đầy bốn phút."
+   },
+   {
+    "start": 103.79,
+    "end": 109.81,
+    "text": "Ngày 13 tháng 10 năm 2024, tháp phóng dùng hai cánh tay *bắt* gọn tầng đẩy khổng lồ."
+   },
+   {
+    "start": 109.81,
+    "end": 116.83,
+    "text": "Ngày 28 tháng 9 năm 2026, đúng mười tám năm sau Falcon 1, Starship cũng lần đầu vào *quỹ* đạo."
+   },
+   {
+    "start": 116.83,
+    "end": 120.08,
     "text": "Ba lần thất bại chưa phải là hết, nếu còn dám *thử*."
    }
   ]
@@ -88,7 +164,7 @@
  "shots": [
   {
    "start": 0.0,
-   "end": 3.48,
+   "end": 3.58,
    "elements": [
     {
      "type": "panel",
@@ -112,8 +188,8 @@
    ]
   },
   {
-   "start": 3.48,
-   "end": 10.23,
+   "start": 3.58,
+   "end": 9.34,
    "elements": [
     {
      "type": "panel",
@@ -147,130 +223,27 @@
    ]
   },
   {
-   "start": 10.23,
-   "end": 15.29,
+   "start": 9.34,
+   "end": 13.8,
    "elements": [
     {
      "type": "panel",
-     "path": "photos/falcon-1-prelaunch-67235805.jpg",
+     "path": "photos/spacex-rocks-117363190-webcast.jpg",
      "focus": [
-      0.5,
-      0.28
+      0.55,
+      0.45
      ],
-     "kenburns": 1.1,
-     "credit": "Falcon 1 trên bệ, 26/11/2005 (lần bị hoãn) · Steve Jurvetson · CC BY 2.0",
-     "h": 540
-    },
-    {
-     "type": "prop",
-     "name": "box",
-     "x": 540,
-     "y": 540
-    },
-    {
-     "type": "prop",
-     "name": "rocket",
-     "x": 470,
-     "y": 1050,
-     "scale": 0.8,
-     "params": {
-      "flame": 1
-     },
-     "track": [
-      {
-       "t": 0,
-       "x": 470,
-       "y": 1050,
-       "rotate": 0
-      },
-      {
-       "t": 1.4,
-       "x": 470,
-       "y": 930,
-       "rotate": 0.05,
-       "ease": "out"
-      },
-      {
-       "t": 2.6,
-       "x": 380,
-       "y": 1030,
-       "rotate": 1.45,
-       "ease": "ease"
-      }
-     ],
-     "ptrack": [
-      {
-       "t": 0,
-       "flame": 1
-      },
-      {
-       "t": 1.5,
-       "flame": 0.6
-      },
-      {
-       "t": 2.4,
-       "flame": 0
-      }
-     ]
-    },
-    {
-     "type": "prop",
-     "name": "fireball",
-     "x": 520,
-     "y": 760,
-     "from": 1.0,
-     "to": 1.9,
-     "params": {
-      "size": 0.22
-     },
-     "ptrack": [
-      {
-       "t": 1.0,
-       "progress": 0
-      },
-      {
-       "t": 1.6,
-       "progress": 1
-      }
-     ]
-    },
-    {
-     "type": "prop",
-     "name": "fireball",
-     "x": 640,
-     "y": 930,
-     "from": 2.5,
-     "params": {
-      "size": 0.62
-     },
-     "ptrack": [
-      {
-       "t": 2.5,
-       "progress": 0
-      },
-      {
-       "t": 3.1,
-       "progress": 1
-      }
-     ]
+     "kenburns": 1.18,
+     "credit": "Falcon 1 lần 1 cất cánh, 24/3/2006 (chụp màn hình webcast) · Steve Jurvetson · CC BY 2.0"
     },
     {
      "type": "chip",
-     "text": "24/3/2006",
+     "text": "24/3/2006 · lần 1",
      "x": 40,
-     "y": 568,
+     "y": 50,
      "from": 0.1,
      "bg": "gold",
      "size": 30
-    },
-    {
-     "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
-     "align": "right",
-     "x": 1040,
-     "y": 568,
-     "size": 26
     },
     {
      "type": "timeline",
@@ -292,49 +265,27 @@
    ]
   },
   {
-   "start": 15.29,
-   "end": 19.85,
+   "start": 13.8,
+   "end": 17.91,
    "elements": [
     {
      "type": "panel",
-     "bg": "#0B111C"
-    },
-    {
-     "type": "prop",
-     "name": "orbitTry",
-     "x": 540,
-     "y": 600,
-     "params": {
-      "fail": true
-     },
-     "ptrack": [
-      {
-       "t": 0.2,
-       "progress": 0
-      },
-      {
-       "t": 3.6,
-       "progress": 1
-      }
-     ]
+     "path": "photos/darpa-falcon-1-kwajalein-2-comp.jpg",
+     "focus": [
+      0.5,
+      0.2
+     ],
+     "kenburns": 1.1,
+     "credit": "Falcon 1 trên bệ Kwajalein, ảnh trong kế hoạch DARPA 2007 · DARPA · PD"
     },
     {
      "type": "chip",
-     "text": "21/3/2007",
+     "text": "21/3/2007 · lần 2",
      "x": 40,
      "y": 50,
-     "from": 0.2,
+     "from": 0.1,
      "bg": "gold",
      "size": 30
-    },
-    {
-     "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
-     "align": "right",
-     "x": 1040,
-     "y": 50,
-     "size": 26
     },
     {
      "type": "timeline",
@@ -356,62 +307,27 @@
    ]
   },
   {
-   "start": 19.85,
-   "end": 25.34,
+   "start": 17.91,
+   "end": 23.47,
    "elements": [
     {
      "type": "panel",
      "path": "photos/spacex-ad-astra-2725865469.jpg",
      "focus": [
-      0.3,
-      0.78
+      0.5,
+      0.75
      ],
-     "kenburns": 1.1,
-     "credit": "Omelek, 29/7/2008 (trước lần 3) · Steve Jurvetson · CC BY 2.0",
-     "h": 540
-    },
-    {
-     "type": "prop",
-     "name": "box",
-     "x": 540,
-     "y": 540
-    },
-    {
-     "type": "prop",
-     "name": "stages",
-     "x": 540,
-     "y": 985,
-     "params": {
-      "size": 0.62
-     },
-     "ptrack": [
-      {
-       "t": 0.3,
-       "sep": 0
-      },
-      {
-       "t": 4.2,
-       "sep": 1
-      }
-     ]
+     "kenburns": 1.15,
+     "credit": "Falcon 1 lần 3 trên bệ, Omelek 29/7/2008 · Steve Jurvetson · CC BY 2.0"
     },
     {
      "type": "chip",
-     "text": "3/8/2008",
+     "text": "3/8/2008 · lần 3",
      "x": 40,
-     "y": 568,
+     "y": 50,
      "from": 0.1,
      "bg": "gold",
      "size": 30
-    },
-    {
-     "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
-     "align": "right",
-     "x": 1040,
-     "y": 568,
-     "size": 26
     },
     {
      "type": "timeline",
@@ -433,68 +349,33 @@
    ]
   },
   {
-   "start": 25.34,
-   "end": 26.73,
+   "start": 23.47,
+   "end": 24.72,
    "elements": [
     {
      "type": "panel",
-     "bg": "#0B111C"
-    },
-    {
-     "type": "prop",
-     "name": "labelBox",
-     "x": 540,
-     "y": 290,
-     "params": {
-      "text": "TESLA",
-      "size": 64
-     }
-    },
-    {
-     "type": "prop",
-     "name": "cashChart",
-     "x": 140,
-     "y": 930,
-     "params": {
-      "mode": "down",
-      "w": 800,
-      "h": 400,
-      "label": "TIỀN MẶT"
-     },
-     "ptrack": [
-      {
-       "t": 0,
-       "progress": 0.1
-      },
-      {
-       "t": 1.1,
-       "progress": 1
-      }
-     ]
+     "path": "photos/tesla-roadster-portman-square-2008-11-04.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.1,
+     "credit": "Tesla Roadster, London 4/11/2008 · Mark Hillary · CC BY 2.0"
     },
     {
      "type": "chip",
-     "text": "cuối 2008",
+     "text": "Tesla · cuối 2008",
      "x": 40,
      "y": 50,
      "from": 0,
      "bg": "gold",
      "size": 30
-    },
-    {
-     "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
-     "align": "right",
-     "x": 1040,
-     "y": 50,
-     "size": 26
     }
    ]
   },
   {
-   "start": 26.73,
-   "end": 31.03,
+   "start": 24.72,
+   "end": 28.94,
    "elements": [
     {
      "type": "panel",
@@ -518,113 +399,57 @@
    ]
   },
   {
-   "start": 31.03,
-   "end": 33.62,
+   "start": 28.94,
+   "end": 31.13,
    "elements": [
     {
      "type": "panel",
-     "bg": "#0B111C"
-    },
-    {
-     "type": "prop",
-     "name": "rocket",
-     "x": 220,
-     "y": 1010,
-     "scale": 0.72
-    },
-    {
-     "type": "prop",
-     "name": "labelBox",
-     "x": 830,
-     "y": 930,
-     "params": {
-      "text": "TESLA",
-      "size": 56
-     }
-    },
-    {
-     "type": "prop",
-     "name": "money",
-     "x": 540,
-     "y": 560,
-     "to": 0.7,
-     "params": {
-      "n": 8,
-      "w": 260
-     }
-    },
-    {
-     "type": "prop",
-     "name": "money",
-     "x": 540,
-     "y": 560,
-     "from": 0.7,
-     "params": {
-      "n": 4,
-      "w": 220
-     },
-     "track": [
+     "split": "v",
+     "kenburns": 1.06,
+     "paths": [
       {
-       "t": 0.7,
-       "x": 520,
-       "y": 560
+       "path": "photos/falcon-1-prelaunch-67235805.jpg",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "credit": "Falcon 1 trên bệ Omelek, 26/11/2005 · Steve Jurvetson · CC BY 2.0"
       },
       {
-       "t": 1.6,
-       "x": 400,
-       "y": 1010,
-       "ease": "ease"
-      }
-     ]
-    },
-    {
-     "type": "prop",
-     "name": "money",
-     "x": 540,
-     "y": 560,
-     "from": 0.7,
-     "params": {
-      "n": 4,
-      "w": 220
-     },
-     "track": [
-      {
-       "t": 0.7,
-       "x": 560,
-       "y": 560
-      },
-      {
-       "t": 1.6,
-       "x": 830,
-       "y": 860,
-       "ease": "ease"
+       "path": "photos/2008-tesla-roadster-front.jpg",
+       "focus": [
+        0.5,
+        0.6
+       ],
+       "credit": "Tesla Roadster đời 2008, ảnh 3/4/2009 · Rutger van der Maar · CC BY 2.0"
       }
      ]
     },
     {
      "type": "chip",
      "text": "SpaceX",
-     "x": 220,
-     "y": 300,
-     "align": "center",
-     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 40,
+     "bg": "gold",
      "size": 30,
-     "from": 0.2
+     "from": 0.1
     },
     {
      "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
+     "text": "Tesla",
      "align": "right",
      "x": 1040,
-     "y": 50,
-     "size": 26
+     "y": 583,
+     "bg": "gold",
+     "size": 30,
+     "from": 0.45
     }
    ]
   },
   {
-   "start": 33.62,
-   "end": 37.72,
+   "start": 31.13,
+   "end": 33.67,
    "elements": [
     {
      "type": "panel",
@@ -656,8 +481,8 @@
    ]
   },
   {
-   "start": 37.72,
-   "end": 41.53,
+   "start": 33.67,
+   "end": 37.97,
    "elements": [
     {
      "type": "panel",
@@ -671,7 +496,7 @@
     },
     {
      "type": "chip",
-     "text": "28/9/2008",
+     "text": "28/9/2008 · lần 4",
      "x": 40,
      "y": 50,
      "from": 0.1,
@@ -698,8 +523,8 @@
    ]
   },
   {
-   "start": 41.53,
-   "end": 44.53,
+   "start": 37.97,
+   "end": 40.98,
    "elements": [
     {
      "type": "panel",
@@ -731,8 +556,8 @@
    ]
   },
   {
-   "start": 44.53,
-   "end": 50.77,
+   "start": 40.98,
+   "end": 46.7,
    "elements": [
     {
      "type": "panel",
@@ -742,7 +567,7 @@
       0.5
      ],
      "kenburns": 1.12,
-     "credit": "Nhà máy SpaceX, 15/10/2008 · Steve Jurvetson · CC BY 2.0"
+     "credit": "Musk ở nhà máy SpaceX, 15/10/2008 · Steve Jurvetson · CC BY 2.0"
     },
     {
      "type": "chip",
@@ -765,44 +590,18 @@
    ]
   },
   {
-   "start": 50.77,
-   "end": 52.75,
+   "start": 46.7,
+   "end": 47.82,
    "elements": [
     {
      "type": "panel",
-     "bg": "#0B111C"
-    },
-    {
-     "type": "prop",
-     "name": "labelBox",
-     "x": 540,
-     "y": 290,
-     "params": {
-      "text": "TESLA",
-      "size": 64
-     }
-    },
-    {
-     "type": "prop",
-     "name": "cashChart",
-     "x": 140,
-     "y": 930,
-     "params": {
-      "mode": "up",
-      "w": 800,
-      "h": 400,
-      "label": "TIỀN MẶT"
-     },
-     "ptrack": [
-      {
-       "t": 0,
-       "progress": 0.35
-      },
-      {
-       "t": 1.5,
-       "progress": 1
-      }
-     ]
+     "path": "photos/tesla-roadster-flickr-the-car-spy.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.1,
+     "credit": "Tesla Roadster, ảnh 18/4/2009 · The Car Spy · CC BY 2.0"
     },
     {
      "type": "chip",
@@ -812,21 +611,656 @@
      "from": 0,
      "bg": "gold",
      "size": 30
-    },
-    {
-     "type": "chip",
-     "text": "Minh họa",
-     "bg": "dark",
-     "align": "right",
-     "x": 1040,
-     "y": 50,
-     "size": 26
     }
    ]
   },
   {
-   "start": 52.75,
-   "end": 56.96,
+   "start": 47.82,
+   "end": 49.99,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/spacex-factory-falcon-9-booster-tank.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Thùng nhiên liệu Falcon 9 ở nhà máy, 15/10/2008 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 0,
+     "dur": 0.01,
+     "from": 0.2
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 49.99,
+   "end": 54.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-9-flight-1.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.15,
+     "credit": "Falcon 9 bay lần đầu, 4/6/2010 · SpaceX · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "4/6/2010",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 0,
+     "dur": 0.6
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 54.15,
+   "end": 59.14,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/cots-1-dragon-after-return-from-orbit.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Dragon sau khi về từ quỹ đạo, 8/12/2010 · SpaceX · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "8/12/2010",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 0,
+     "dur": 0.01
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 59.14,
+   "end": 64.92,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/iss-31-spacex-dragon-commercial-cargo-craft-is-grappled-by-c.jpg",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Dragon được tay máy ISS bắt, 25/5/2012 · NASA · PD"
+    },
+    {
+     "type": "chip",
+     "text": "25/5/2012",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Tàu tư nhân đầu tiên cập ISS",
+     "align": "right",
+     "x": 1040,
+     "y": 130,
+     "from": 0.4,
+     "bg": "dark",
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 1,
+     "dur": 0.8
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 64.92,
+   "end": 70.11,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/orbcomm-2-first-stage-landing-23271687254.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Tầng một Falcon 9 hạ cánh, 21/12/2015 · SpaceX · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "21/12/2015",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 2,
+     "dur": 0.8
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 70.11,
+   "end": 74.58,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/spacex-ses-10-launch-32902656904.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Phóng SES-10 bằng tầng đã bay, 30/3/2017 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "30/3/2017",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Tầng tên lửa bay lần 2",
+     "align": "right",
+     "x": 1040,
+     "y": 130,
+     "from": 0.4,
+     "bg": "dark",
+     "size": 26
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 2,
+     "dur": 0.01
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 74.58,
+   "end": 80.68,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "v",
+     "kenburns": 1.06,
+     "paths": [
+      {
+       "path": "photos/spacex-falcon-heavy-blastoff-2-of-7.jpg",
+       "focus": [
+        0.5,
+        0.35
+       ],
+       "credit": "Falcon Heavy cất cánh, 6/2/2018 · Steve Jurvetson · CC BY 2.0"
+      },
+      {
+       "path": "photos/elon-musk-s-tesla-roadster-40110297852.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Xe Tesla Roadster trong không gian, 6/2/2018 · SpaceX · CC0"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "6/2/2018",
+     "x": 40,
+     "y": 50,
+     "from": 0.1,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 3,
+     "dur": 0.8
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 80.68,
+   "end": 83.48,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/falcon-heavy-side-boosters-landing-on-lz1-and-lz2-2018-25254.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Hai tầng đẩy Falcon Heavy hạ cánh, 6/2/2018 · SpaceX · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "6/2/2018",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 3,
+     "dur": 0.01
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 83.48,
+   "end": 88.35,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/liftoff-of-spacex-demo-2.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.12,
+     "credit": "Crew Dragon Demo-2 cất cánh, 30/5/2020 · NASA/Kim Shiflett · PD"
+    },
+    {
+     "type": "chip",
+     "text": "30/5/2020",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 4,
+     "dur": 0.8
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 88.35,
+   "end": 92.31,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/spacex-demo-2-launch-nhq202005300026.jpg",
+     "focus": [
+      0.4,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Musk sau khi phóng Demo-2, 30/5/2020 · NASA/Joel Kowsky · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Lần đầu tiên",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      2010,
+      2012,
+      2015,
+      2018,
+      2020,
+      2026
+     ],
+     "labels": [
+      "Falcon 9",
+      "ISS",
+      "hạ cánh",
+      "Heavy",
+      "chở người",
+      "Starship"
+     ],
+     "at": 4,
+     "dur": 0.01
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 92.31,
+   "end": 94.0,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-the-starship-50710186528.jpg",
+     "focus": [
+      1.0,
+      0.6
+     ],
+     "kenburns": 1.06,
+     "credit": "Musk bên xác Starship SN8, 10/12/2020 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Thất bại vẫn còn",
+     "x": 40,
+     "y": 50,
+     "from": 0.1,
+     "bg": "red",
+     "size": 30
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 94.0,
+   "end": 98.44,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/elon-the-starship-50710186528.jpg",
+     "focus": [
+      0.15,
+      0.35
+     ],
+     "kenburns": 1.25,
+     "credit": "Xác Starship SN8, 10/12/2020 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "9/12/2020 · Starship SN8",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "red",
+     "size": 28
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 98.44,
+   "end": 103.99,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/starshiplaunch-crop-2-3.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.15,
+     "credit": "Starship bay thử lần đầu, 20/4/2023 · Osunpokeh · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "20/4/2023",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "red",
+     "size": 30
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 103.99,
+   "end": 110.01,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/starship-booster-landing-on-mechzilla-54064036815.jpg",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "kenburns": 1.15,
+     "credit": "Tháp bắt tầng đẩy Super Heavy, 13/10/2024 · Steve Jurvetson · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "13/10/2024",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 110.01,
+   "end": 117.03,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/starship-lifted-off-from-starbase-during-flight-test-11.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.2,
+     "credit": "Starship cất cánh chuyến bay 11, 13/10/2025 · Shujianyang · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "28/9/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Ảnh: chuyến bay 11, 2025",
+     "align": "right",
+     "x": 1040,
+     "y": 130,
+     "from": 0.3,
+     "bg": "dark",
+     "size": 24
+    },
+    {
+     "type": "counter",
+     "value": 18,
+     "suffix": " NĂM",
+     "label": "28/9/2008 → 28/9/2026",
+     "from": 2.2,
+     "dur": 1.4
+    }
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
+  },
+  {
+   "start": 117.03,
+   "end": 120.28,
    "elements": [
     {
      "type": "panel",
@@ -855,11 +1289,12 @@
      "at": 3,
      "dur": 1.6
     }
-   ]
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
   },
   {
-   "start": 56.96,
-   "end": 58.86,
+   "start": 120.28,
+   "end": 122.48,
    "elements": [
     {
      "type": "panel",
@@ -902,7 +1337,8 @@
      "at": 3,
      "dur": 0.01
     }
-   ]
+   ],
+   "headline": "TỪ *3 LẦN THẤT BẠI*\nĐẾN *QUỸ ĐẠO* NĂM 2026"
   }
  ]
 }
