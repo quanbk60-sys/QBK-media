@@ -1,0 +1,8 @@
+{"project": {"name": "Vị trí Plus Code 2QPP+WQ (Quán Cóc)", "lat": 10.0373125, "lon": 105.7869375},
+ "pois": [
+  {"name": "Bến Ninh Kiều", "lat": 10.03490, "lon": 105.78903, "cat": "TRUNG TÂM", "icon": "star", "color": "gold"},
+  {"name": "Cầu Ninh Kiều", "lat": 10.040074, "lon": 105.790231, "cat": "KẾT NỐI", "icon": "bridge", "color": "purple"},
+  {"name": "Đại học Cần Thơ", "lat": 10.02989, "lon": 105.76968, "cat": "GIÁO DỤC", "icon": "school", "color": "blue"},
+  {"name": "Cầu Cần Thơ", "lat": 10.0316, "lon": 105.8086, "cat": "KẾT NỐI", "icon": "bridge", "color": "purple"},
+  {"name": "Chợ nổi Cái Răng", "lat": 10.0040, "lon": 105.7468, "cat": "DU LỊCH", "icon": "water", "color": "teal"}
+ ]}
