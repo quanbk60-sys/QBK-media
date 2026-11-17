@@ -1,0 +1,23 @@
+STEP|Kịch bản|Nhận việc, đã đọc mẫu Henry Ford, bắt đầu tra nguồn và tìm ảnh/clip Commons
+STEP|Kịch bản|Xong kịch bản 34 câu theo dòng thời gian, đã tra nguồn; tìm được 3 clip thật CC BY trên Commons
+STEP|Giọng|Giọng Bodi xong (172,2 s gốc, tăng 1,2 lần còn 143,5 s), đã căn 32 câu phụ đề
+STEP|Dựng|Đang tải 27 ảnh Commons (máy chủ báo 429, tải chậm từng ảnh); đã cắt 3 clip thật
+STEP|Dựng|Đã viết build_scene.py, nhạc nền đã sáng tác; đang tải nốt ảnh Commons
+STEP|Dựng|Bắt đầu dựng 4729 khung (157,6 s), 27 ảnh + 3 clip thật
+STEP|Dựng|Đang dựng khoảng 1418/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng khoảng 2837/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng khoảng 4256/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đã dựng xong 4729/4729 khung, đang trộn nhạc
+STEP|Dựng|Soi bản đầu: sửa chữ chồng dòng nguồn, chồng bộ đếm, clip 2025; dựng lại 4729 khung
+STEP|Dựng|Đang dựng lại khoảng 1418/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng lại khoảng 2837/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng lại khoảng 4256/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đã dựng xong 4729/4729 khung, đang trộn nhạc
+STEP|Dựng|Sửa dòng nguồn clip 2025 (font không có chữ Hàn), dựng lại 4729 khung
+STEP|Dựng|Đang dựng lại khoảng 1418/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng lại khoảng 2837/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Đang dựng lại khoảng 4256/4729 khung (ước tính theo thời gian)
+STEP|Dựng|Dựng xong final.mp4 157,6 s (1080×1920), đã trộn nhạc
+STEP|Kiểm định|Đã ra 3 bản tải về (13,4/10,3/6,4 MB), soi khung hình và dữ kiện
+STEP|Kiểm định|Kiểm định ĐẠT (dữ kiện, nguồn ảnh/clip, chữ, âm lượng −15,2 LUFS), đã viết publish.json/qa.md
+DONE|Video Jensen Huang 157,7 s xong: 23 ảnh Commons + 3 clip thật CC BY, giọng Bodi, −15,2 LUFS, bản tải lên app 13,4 MB
