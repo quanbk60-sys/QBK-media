@@ -5,3 +5,7 @@
 03:22 Kịch bản xong: 29 câu, 395 từ. Đang lồng tiếng Bodi
 03:23 Lồng tiếng xong: Bodi, tốc độ 1,05, giọng 120,1 s; đã căn 29 câu
 03:29 Ảnh xong: 30 cảnh, 31 ảnh thật Commons, không còn cảnh Minh họa. Bắt đầu dựng 0/3674 khung
+03:30 Nhạc cinematic xong (dâng từ 33,7 s); đang dựng hình
+03:31 Dựng xong 3674/3674 khung; trộn giọng + nhạc, final.mp4 122,5 s
+03:32 Thumbnail xong; đang làm bản tải về 1080/720/480
+03:35 Kiểm định ĐẠT; bản tải về 1080p 9,2 MB / 720p 5,4 MB / 480p 3,6 MB; viết feedback, publish, notes

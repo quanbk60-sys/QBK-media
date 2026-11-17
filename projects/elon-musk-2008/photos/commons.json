@@ -1,87 +1,238 @@
 {
- "File:Falcon 1 Prelaunch (67235805).jpg": {
-  "file": "File:Falcon 1 Prelaunch (67235805).jpg",
-  "page": "https://commons.wikimedia.org/wiki/Falcon_1_Prelaunch_%2867235805%29.jpg",
-  "path": "falcon-1-prelaunch-67235805.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Falcon_1_Prelaunch_%2867235805%29.jpg/1280px-Falcon_1_Prelaunch_%2867235805%29.jpg",
-  "author": "Steve Jurvetson",
-  "license": "CC BY 2.0",
-  "date": "2005-11-26",
-  "note": "lần phóng bị hoãn, Omelek"
- },
- "File:SpaceX – Ad Astra! (2725865469).jpg": {
-  "file": "File:SpaceX – Ad Astra! (2725865469).jpg",
-  "page": "https://commons.wikimedia.org/wiki/SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg",
-  "path": "spacex-ad-astra-2725865469.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg/1280px-SpaceX_%E2%80%93_Ad_Astra%21_%282725865469%29.jpg",
-  "author": "Steve Jurvetson",
-  "license": "CC BY 2.0",
-  "date": "2008-07-29",
-  "note": "Omelek, trước lần phóng thứ ba"
- },
- "File:Elon Musk (3017880307).jpg": {
-  "file": "File:Elon Musk (3017880307).jpg",
-  "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%283017880307%29.jpg",
-  "path": "elon-musk-3017880307.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Elon_Musk_%283017880307%29.jpg/1280px-Elon_Musk_%283017880307%29.jpg",
-  "author": "JD Lasica",
-  "license": "CC BY 2.0",
-  "date": "2008-11-07"
- },
- "File:Zubrin introduces Elon Musk (2780278670).jpg": {
-  "file": "File:Zubrin introduces Elon Musk (2780278670).jpg",
-  "page": "https://commons.wikimedia.org/wiki/Zubrin_introduces_Elon_Musk_%282780278670%29.jpg",
-  "path": "zubrin-introduces-elon-musk-2780278670.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Zubrin_introduces_Elon_Musk_%282780278670%29.jpg/1280px-Zubrin_introduces_Elon_Musk_%282780278670%29.jpg",
-  "author": "Chris Radcliff",
-  "license": "CC BY-SA 2.0",
-  "date": "2008-08-16",
-  "description": "Mars Society Convention 2008"
- },
- "File:Falcon 1 Flight 4 liftoff.jpg": {
-  "file": "File:Falcon 1 Flight 4 liftoff.jpg",
-  "page": "https://commons.wikimedia.org/wiki/Falcon_1_Flight_4_liftoff.jpg",
-  "path": "falcon-1-flight-4-liftoff.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Falcon_1_Flight_4_liftoff.jpg",
-  "author": "SpaceX",
-  "license": "GFDL (migration=relicense)",
-  "date": "2008-09-28 UTC (trang ghi 2008-09-29 giờ địa phương)"
- },
- "File:Falcon 1 Flight 4 launch.jpg": {
-  "file": "File:Falcon 1 Flight 4 launch.jpg",
-  "page": "https://commons.wikimedia.org/wiki/Falcon_1_Flight_4_launch.jpg",
-  "path": "falcon-1-flight-4-launch.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Falcon_1_Flight_4_launch.jpg/1280px-Falcon_1_Flight_4_launch.jpg",
-  "author": "SpaceX",
-  "license": "CC0",
-  "date": "2008-09-28"
- },
  "File:Elon Musk (2779423491).jpg": {
   "file": "File:Elon Musk (2779423491).jpg",
-  "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%282779423491%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(2779423491).jpg",
   "path": "elon-musk-2779423491.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Elon_Musk_%282779423491%29.jpg/1280px-Elon_Musk_%282779423491%29.jpg",
+  "caption": "Elon Musk, 16/8/2008",
   "author": "Chris Radcliff",
-  "license": "CC BY-SA 2.0",
-  "date": "2008-08-16",
-  "description": "Elon Musk at Mars Society Convention 2008"
+  "license": "CC BY-SA 2.0"
  },
  "File:Elon Musk (3017880199).jpg": {
   "file": "File:Elon Musk (3017880199).jpg",
-  "page": "https://commons.wikimedia.org/wiki/Elon_Musk_%283017880199%29.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(3017880199).jpg",
   "path": "elon-musk-3017880199.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Elon_Musk_%283017880199%29.jpg/1280px-Elon_Musk_%283017880199%29.jpg",
+  "caption": "Elon Musk, 7/11/2008",
   "author": "JD Lasica",
+  "license": "CC BY 2.0"
+ },
+ "File:Elon Musk (3017880307).jpg": {
+  "file": "File:Elon Musk (3017880307).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk_(3017880307).jpg",
+  "path": "elon-musk-3017880307.jpg",
+  "caption": "Elon Musk, 7/11/2008",
+  "author": "JD Lasica",
+  "license": "CC BY 2.0"
+ },
+ "File:SpaceX Rocks!!! (117363190).jpg": {
+  "file": "File:SpaceX Rocks!!! (117363190).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Rocks!!!_(117363190).jpg",
+  "path": "spacex-rocks-117363190-webcast.jpg",
+  "caption": "Falcon 1 lần 1 cất cánh, 24/3/2006 (chụp màn hình webcast)",
+  "author": "Steve Jurvetson",
   "license": "CC BY 2.0",
-  "date": "2008-11-07"
+  "note": "ảnh Jurvetson chụp màn hình webcast SpaceX lúc Falcon 1 lần 1 cất cánh (24/3/2006); dùng bản cắt spacex-rocks-117363190-webcast.jpg"
+ },
+ "File:Falcon Small Launch Vehicle (SpaceX's Falcon I) to be launched from Kwajalein Atoll, Marshall Islands-2.tiff": {
+  "file": "File:Falcon Small Launch Vehicle (SpaceX's Falcon I) to be launched from Kwajalein Atoll, Marshall Islands-2.tiff",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_Small_Launch_Vehicle_(SpaceX's_Falcon_I)_to_be_launched_from_Kwajalein_Atoll,_Marshall_Islands-2.tiff",
+  "path": "darpa-falcon-1-kwajalein-2-comp.jpg",
+  "caption": "Falcon 1 trên bệ Kwajalein, ảnh trong kế hoạch DARPA 2007",
+  "author": "DARPA",
+  "license": "PD",
+  "note": "PD-USGov-Military-DARPA; ảnh in trong DARPA Strategic Plan (2007), không rõ ngày chụp; Commons chỉ cho tải bản 330 px → ghép nền mờ (darpa-falcon-1-kwajalein-2-comp.jpg)"
+ },
+ "File:SpaceX – Ad Astra! (2725865469).jpg": {
+  "file": "File:SpaceX – Ad Astra! (2725865469).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_–_Ad_Astra!_(2725865469).jpg",
+  "path": "spacex-ad-astra-2725865469.jpg",
+  "caption": "Falcon 1 lần 3 trên bệ, Omelek 29/7/2008",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:Tesla Roadster Portman Square 2008-11-04.jpg": {
+  "file": "File:Tesla Roadster Portman Square 2008-11-04.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Roadster_Portman_Square_2008-11-04.jpg",
+  "path": "tesla-roadster-portman-square-2008-11-04.jpg",
+  "caption": "Tesla Roadster, London 4/11/2008",
+  "author": "Mark Hillary",
+  "license": "CC BY 2.0"
+ },
+ "File:Falcon 1 Prelaunch (67235805).jpg": {
+  "file": "File:Falcon 1 Prelaunch (67235805).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_1_Prelaunch_(67235805).jpg",
+  "path": "falcon-1-prelaunch-67235805.jpg",
+  "caption": "Falcon 1 trên bệ Omelek, 26/11/2005",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:2008 Tesla Roadster front.jpg": {
+  "file": "File:2008 Tesla Roadster front.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2008_Tesla_Roadster_front.jpg",
+  "path": "2008-tesla-roadster-front.jpg",
+  "caption": "Tesla Roadster đời 2008, ảnh 3/4/2009",
+  "author": "Rutger van der Maar",
+  "license": "CC BY 2.0"
+ },
+ "File:Zubrin introduces Elon Musk (2780278670).jpg": {
+  "file": "File:Zubrin introduces Elon Musk (2780278670).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Zubrin_introduces_Elon_Musk_(2780278670).jpg",
+  "path": "zubrin-introduces-elon-musk-2780278670.jpg",
+  "caption": "Mars Society, 16/8/2008",
+  "author": "Chris Radcliff",
+  "license": "CC BY-SA 2.0"
+ },
+ "File:Falcon 1 Flight 4 launch.jpg": {
+  "file": "File:Falcon 1 Flight 4 launch.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_launch.jpg",
+  "path": "falcon-1-flight-4-launch.jpg",
+  "caption": "Falcon 1 lần 4, 28/9/2008",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:Falcon 1 Flight 4 liftoff.jpg": {
+  "file": "File:Falcon 1 Flight 4 liftoff.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_liftoff.jpg",
+  "path": "falcon-1-flight-4-liftoff.jpg",
+  "caption": "Falcon 1 lần 4, 28/9/2008",
+  "author": "SpaceX",
+  "license": "GFDL",
+  "note": "GFDL (migration=relicense, OTRS 2008093010000199); bản 640x480"
  },
  "File:SpaceX factory Musk heat shield.jpg": {
   "file": "File:SpaceX factory Musk heat shield.jpg",
   "page": "https://commons.wikimedia.org/wiki/File:SpaceX_factory_Musk_heat_shield.jpg",
   "path": "spacex-factory-musk-heat-shield.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/SpaceX_factory_Musk_heat_shield.jpg/960px-SpaceX_factory_Musk_heat_shield.jpg",
+  "caption": "Musk ở nhà máy SpaceX, 15/10/2008",
   "author": "Steve Jurvetson",
-  "license": "CC BY 2.0",
-  "date": "2008-10-15"
+  "license": "CC BY 2.0"
+ },
+ "File:Tesla Roadster - Flickr - The Car Spy.jpg": {
+  "file": "File:Tesla Roadster - Flickr - The Car Spy.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tesla_Roadster_-_Flickr_-_The_Car_Spy.jpg",
+  "path": "tesla-roadster-flickr-the-car-spy.jpg",
+  "caption": "Tesla Roadster, ảnh 18/4/2009",
+  "author": "The Car Spy",
+  "license": "CC BY 2.0"
+ },
+ "File:SpaceX factory Falcon 9 booster tank.jpg": {
+  "file": "File:SpaceX factory Falcon 9 booster tank.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_factory_Falcon_9_booster_tank.jpg",
+  "path": "spacex-factory-falcon-9-booster-tank.jpg",
+  "caption": "Thùng nhiên liệu Falcon 9 ở nhà máy, 15/10/2008",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:Falcon 9 Flight 1.jpg": {
+  "file": "File:Falcon 9 Flight 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_Flight_1.jpg",
+  "path": "falcon-9-flight-1.jpg",
+  "caption": "Falcon 9 bay lần đầu, 4/6/2010",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:COTS-1 Dragon After Return from Orbit.jpg": {
+  "file": "File:COTS-1 Dragon After Return from Orbit.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:COTS-1_Dragon_After_Return_from_Orbit.jpg",
+  "path": "cots-1-dragon-after-return-from-orbit.jpg",
+  "caption": "Dragon sau khi về từ quỹ đạo, 8/12/2010",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:ISS-31 SpaceX Dragon commercial cargo craft is grappled by Canadarm2.jpg": {
+  "file": "File:ISS-31 SpaceX Dragon commercial cargo craft is grappled by Canadarm2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-31_SpaceX_Dragon_commercial_cargo_craft_is_grappled_by_Canadarm2.jpg",
+  "path": "iss-31-spacex-dragon-commercial-cargo-craft-is-grappled-by-c.jpg",
+  "caption": "Dragon được tay máy ISS bắt, 25/5/2012",
+  "author": "NASA",
+  "license": "PD"
+ },
+ "File:ORBCOMM-2 First-Stage Landing (23271687254).jpg": {
+  "file": "File:ORBCOMM-2 First-Stage Landing (23271687254).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:ORBCOMM-2_First-Stage_Landing_(23271687254).jpg",
+  "path": "orbcomm-2-first-stage-landing-23271687254.jpg",
+  "caption": "Tầng một Falcon 9 hạ cánh, 21/12/2015",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:SpaceX SES-10 Launch !!! (32902656904).jpg": {
+  "file": "File:SpaceX SES-10 Launch !!! (32902656904).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_SES-10_Launch_!!!_(32902656904).jpg",
+  "path": "spacex-ses-10-launch-32902656904.jpg",
+  "caption": "Phóng SES-10 bằng tầng đã bay, 30/3/2017",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:SpaceX Falcon Heavy Blastoff (2 of 7).jpg": {
+  "file": "File:SpaceX Falcon Heavy Blastoff (2 of 7).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Falcon_Heavy_Blastoff_(2_of_7).jpg",
+  "path": "spacex-falcon-heavy-blastoff-2-of-7.jpg",
+  "caption": "Falcon Heavy cất cánh, 6/2/2018",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:Elon Musk's Tesla Roadster (40110297852).jpg": {
+  "file": "File:Elon Musk's Tesla Roadster (40110297852).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_Musk's_Tesla_Roadster_(40110297852).jpg",
+  "path": "elon-musk-s-tesla-roadster-40110297852.jpg",
+  "caption": "Xe Tesla Roadster trong không gian, 6/2/2018",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg": {
+  "file": "File:Falcon Heavy Side Boosters landing on LZ1 and LZ2 - 2018 (25254688767).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_Heavy_Side_Boosters_landing_on_LZ1_and_LZ2_-_2018_(25254688767).jpg",
+  "path": "falcon-heavy-side-boosters-landing-on-lz1-and-lz2-2018-25254.jpg",
+  "caption": "Hai tầng đẩy Falcon Heavy hạ cánh, 6/2/2018",
+  "author": "SpaceX",
+  "license": "CC0"
+ },
+ "File:Liftoff of SpaceX Demo-2.jpg": {
+  "file": "File:Liftoff of SpaceX Demo-2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Liftoff_of_SpaceX_Demo-2.jpg",
+  "path": "liftoff-of-spacex-demo-2.jpg",
+  "caption": "Crew Dragon Demo-2 cất cánh, 30/5/2020",
+  "author": "NASA/Kim Shiflett",
+  "license": "PD"
+ },
+ "File:SpaceX Demo-2 Launch (NHQ202005300026).jpg": {
+  "file": "File:SpaceX Demo-2 Launch (NHQ202005300026).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Demo-2_Launch_(NHQ202005300026).jpg",
+  "path": "spacex-demo-2-launch-nhq202005300026.jpg",
+  "caption": "Musk sau khi phóng Demo-2, 30/5/2020",
+  "author": "NASA/Joel Kowsky",
+  "license": "PD"
+ },
+ "File:Elon & The Starship (50710186528).jpg": {
+  "file": "File:Elon & The Starship (50710186528).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Elon_&_The_Starship_(50710186528).jpg",
+  "path": "elon-the-starship-50710186528.jpg",
+  "caption": "Musk bên xác Starship SN8, 10/12/2020",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:StarshipLaunch (crop 2-3).jpg": {
+  "file": "File:StarshipLaunch (crop 2-3).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:StarshipLaunch_(crop_2-3).jpg",
+  "path": "starshiplaunch-crop-2-3.jpg",
+  "caption": "Starship bay thử lần đầu, 20/4/2023",
+  "author": "Osunpokeh",
+  "license": "CC BY-SA 4.0"
+ },
+ "File:Starship Booster Landing on Mechzilla (54064036815).jpg": {
+  "file": "File:Starship Booster Landing on Mechzilla (54064036815).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Starship_Booster_Landing_on_Mechzilla_(54064036815).jpg",
+  "path": "starship-booster-landing-on-mechzilla-54064036815.jpg",
+  "caption": "Tháp bắt tầng đẩy Super Heavy, 13/10/2024",
+  "author": "Steve Jurvetson",
+  "license": "CC BY 2.0"
+ },
+ "File:Starship lifted off from Starbase during flight test 11.jpg": {
+  "file": "File:Starship lifted off from Starbase during flight test 11.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Starship_lifted_off_from_Starbase_during_flight_test_11.jpg",
+  "path": "starship-lifted-off-from-starbase-during-flight-test-11.jpg",
+  "caption": "Starship cất cánh chuyến bay 11, 13/10/2025",
+  "author": "Shujianyang",
+  "license": "CC BY-SA 4.0",
+  "note": "ảnh chuyến bay thử 11 (13/10/2025), dùng cho câu Starship vào quỹ đạo 28/9/2026 vì chưa có ảnh tự do của chuyến 14; ghi rõ trên hình"
  }
 }
