@@ -32,8 +32,8 @@ P, CL = 'photos/', 'clips/'
 CR = {
     'b92': ('File:Building92microsoft.jpg', 'Tòa 92, trụ sở Microsoft, Redmond (ảnh 2016) · Coolcaesar · CC BY-SA 4.0'),
     'lake70': ('File:Paul Allen and Bill Gates at Lakeside School in 1970.jpg', 'Paul Allen (trái) và Bill Gates ở Lakeside, 1970 · Bruce Burgess · PD'),
-    'lakecamp': ('File:Lakeside School (Seattle) Upper Campus, Red Square.jpg', 'Trường Lakeside, Seattle (ảnh 2020) · Ragesoss · CC BY-SA 4.0'),
-    'tty': ('File:Teletype Model 33 - 48930224272.jpg', 'Máy Teletype Model 33 (ảnh 2019) · stiefkind · CC0'),
+    'lakecamp': ('File:Lakeside School (Seattle) Upper Campus, Red Square.jpg', 'Trường Lakeside (ảnh 2020) · Ragesoss · CC BY-SA 4.0'),
+    'tty': ('File:Teletype Model 33 - 48930224272.jpg', 'Teletype 33 (ảnh 2019) · stiefkind · CC0'),
     'traf': ('File:Traf-O-Data Computer.jpg', 'Máy Traf-O-Data (ảnh 2007) · Michael Holley · PD'),
     'harvard': ('File:2014-04-03-Harvard-Yard-Cambridge-MA.jpg', 'Harvard Yard (ảnh 2014) · Gunnar Klack · CC BY-SA 4.0'),
     'altair': ('File:Altair 8800, Smithsonian Museum.jpg', 'Altair 8800, Bảo tàng Smithsonian (ảnh 2003) · Ed Uthman · CC BY-SA 2.0'),
@@ -46,8 +46,8 @@ CR = {
     'davos09': ('File:Remy Steinegger - World Economic Forum - Melinda French Gates, Bill Gates - World Economic Forum Annual Meeting Davos 2009 (by-sa).jpg', 'Melinda và Bill Gates, Davos (ảnh 30/1/2009) · Remy Steinegger / WEF · CC BY-SA 2.0'),
     'davos97': ('File:Bill Gates - World Economic Forum Annual Meeting Davos 1997.jpg', 'Bill Gates tại Davos, 1997 · World Economic Forum · CC BY-SA 2.0'),
     'usvms': ('File:Bill Gates - United States v. Microsoft.jpg', 'Bill Gates khai trong vụ kiện, 27/8/1998 · Bộ Tư pháp Mỹ · PD'),
-    'g2001': ('File:Bill Gates (cropped).jpg', 'Bill Gates ở Belgrade, 6/8/2001 · Demokratska Stranka · GFDL'),
-    'ballmer': ('File:Ballmer Ponders Windows 7 (3952644038).jpg', 'Steve Ballmer (ảnh 2009) · Steve Jurvetson · CC BY 2.0'),
+    'g2001': ('File:Bill Gates (cropped).jpg', 'Gates, 6/8/2001 · Demokratska Stranka · GFDL'),
+    'ballmer': ('File:Ballmer Ponders Windows 7 (3952644038).jpg', 'Ballmer (ảnh 2009) · S. Jurvetson · CC BY 2.0'),
     'gfvc': ('File:Bill & Melinda Gates Foundation Visitor Center, Seattle, Washington, USA - 20150811-01.JPG', 'Quỹ Gates, Seattle (ảnh 2015) · Jacklee · CC BY-SA 4.0'),
     'davos08': ('File:Bill Gates - World Economic Forum Annual Meeting Davos 2008.jpg', 'Bill Gates tại Davos, 24/1/2008 · Remy Steinegger / WEF · CC BY-SA 2.0'),
     'g2010': ('File:Bill Gates in 2010.jpg', 'Bill Gates, 22/4/2010 · Bộ Tài chính Mỹ · PD'),
@@ -114,7 +114,7 @@ shots = [
     card('28/10/1955', 'Seattle · bang Washington', 'WILLIAM HENRY GATES III'),
     # 5 1968 Lakeside, máy teletype mua bằng tiền hội các bà mẹ bán đồ cũ
     [pair(('lakecamp', [0.5, 0.5]), ('tty', [0.5, 0.5])), DATE('1968'),
-     LABEL('MÁY TELETYPE Ở TRƯỜNG LAKESIDE', y=930, frm=2.0, size=40, **GOLDBOX), CHIP('Gates 13 tuổi', y=1010, frm=4.0, bg='gold')],
+     LABEL('MÁY TELETYPE Ở TRƯỜNG LAKESIDE', y=930, frm=2.0, size=40, **GOLDBOX), CHIP('Gates 13 tuổi', y=835, frm=4.0, bg='gold')],
     # 6 cùng Paul Allen lập nhóm lập trình
     [photo('lake70', [0.5, 0.4], 1.12), DATE('1968 – 1970'), LABEL('PAUL ALLEN & BILL GATES', y=940, frm=0.8, size=44)],
     # 7 Traf-O-Data 1972
@@ -156,7 +156,7 @@ shots = [
     # 21 18/5/1998 Bộ Tư pháp kiện độc quyền
     [photo('usvms', [0.5, 0.4], 1.12), DATE('18/5/1998'), LABEL('MỸ KIỆN MICROSOFT ĐỘC QUYỀN', y=930, frm=1.0, size=42, **REDBOX)],
     # 22 1/2000 nhường ghế CEO cho Steve Ballmer
-    [pair(('g2001', [0.5, 0.3]), ('ballmer', [0.5, 0.35])), DATE('1/2000'), LABEL('CEO MỚI: STEVE BALLMER', y=930, frm=1.6, size=44, **GOLDBOX)],
+    [pair(('g2001', [0.5, 0.3]), ('ballmer', [0.8, 0.7])), DATE('1/2000'), LABEL('CEO MỚI: STEVE BALLMER', y=930, frm=1.6, size=44, **GOLDBOX)],
     # 23 6/2000 lệnh chia đôi, 2001 phúc thẩm hủy, dàn xếp (không có ảnh tự do → thẻ chữ)
     card('LỆNH CHIA ĐÔI MICROSOFT', 'Tòa sơ thẩm · tháng 6/2000', '2001: PHÚC THẨM HỦY LỆNH', box=REDBOX, date='2000 – 2001') +
     [CHIP('Hai bên dàn xếp', y=850, frm=3.8, bg='gold', size=30)],

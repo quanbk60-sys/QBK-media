@@ -354,7 +354,7 @@
         0.5,
         0.5
        ],
-       "credit": "Trường Lakeside, Seattle (ảnh 2020) · Ragesoss · CC BY-SA 4.0"
+       "credit": "Trường Lakeside (ảnh 2020) · Ragesoss · CC BY-SA 4.0"
       },
       {
        "path": "photos/teletype-model-33-48930224272.jpg",
@@ -362,7 +362,7 @@
         0.5,
         0.5
        ],
-       "credit": "Máy Teletype Model 33 (ảnh 2019) · stiefkind · CC0"
+       "credit": "Teletype 33 (ảnh 2019) · stiefkind · CC0"
       }
      ]
     },
@@ -394,7 +394,7 @@
      "type": "chip",
      "text": "Gates 13 tuổi",
      "x": 540,
-     "y": 1010,
+     "y": 835,
      "align": "center",
      "bg": "gold",
      "size": 28,
@@ -1140,15 +1140,15 @@
         0.5,
         0.3
        ],
-       "credit": "Bill Gates ở Belgrade, 6/8/2001 · Demokratska Stranka · GFDL"
+       "credit": "Gates, 6/8/2001 · Demokratska Stranka · GFDL"
       },
       {
        "path": "photos/ballmer-ponders-windows-7-3952644038.jpg",
        "focus": [
-        0.5,
-        0.35
+        0.8,
+        0.7
        ],
-       "credit": "Steve Ballmer (ảnh 2009) · Steve Jurvetson · CC BY 2.0"
+       "credit": "Ballmer (ảnh 2009) · S. Jurvetson · CC BY 2.0"
       }
      ]
     },
