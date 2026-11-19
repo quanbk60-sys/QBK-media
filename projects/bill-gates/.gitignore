@@ -1,0 +1,7 @@
+# Ảnh Commons tải lại được bằng photos/commons.json + studio/tools/commons.py; clip cắt lại được từ clips/clips.json; video render, bản tải về và âm thanh không đưa vào git (như mẫu henry-ford)
+photos/*.jpg
+photos/*.png
+photos/*.JPG
+output/*.mp4
+output/renditions/
+audio/
