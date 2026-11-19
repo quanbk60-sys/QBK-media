@@ -4,81 +4,390 @@
   "page": "https://commons.wikimedia.org/wiki/Paul_Allen_and_Bill_Gates_at_Lakeside_School_in_1970.jpg",
   "path": "paul-allen-and-bill-gates-at-lakeside-school-in-1970.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Paul_Allen_and_Bill_Gates_at_Lakeside_School_in_1970.jpg/1280px-Paul_Allen_and_Bill_Gates_at_Lakeside_School_in_1970.jpg",
-  "author": null,
-  "license": "PD-US-NO"
+  "author": "Bruce Burgess",
+  "license": "PD-US-no notice",
+  "author_raw": "Bruce Burgess",
+  "license_raw": [
+   "PD-US-no"
+  ],
+  "date_raw": "1970",
+  "date": "1970",
+  "credit": "Paul Allen (trái) và Bill Gates ở Lakeside, 1970 · Bruce Burgess · PD",
+  "key": "lake70"
  },
  "File:Lakeside School (Seattle) Upper Campus, Red Square.jpg": {
   "file": "File:Lakeside School (Seattle) Upper Campus, Red Square.jpg",
   "page": "https://commons.wikimedia.org/wiki/Lakeside_School_%28Seattle%29_Upper_Campus%2C_Red_Square.jpg",
   "path": "lakeside-school-seattle-upper-campus-red-square.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Lakeside_School_%28Seattle%29_Upper_Campus%2C_Red_Square.jpg/1280px-Lakeside_School_%28Seattle%29_Upper_Campus%2C_Red_Square.jpg",
-  "author": null,
-  "license": null
+  "author": "Ragesoss",
+  "license": "CC BY-SA 4.0",
+  "author_raw": "[[User:Ragesoss|Ragesoss]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "{{According to Exif data",
+  "date": "2020-07-05",
+  "credit": "Trường Lakeside, Seattle (ảnh 2020) · Ragesoss · CC BY-SA 4.0",
+  "key": "lakecamp"
  },
  "File:Traf-O-Data Computer.jpg": {
   "file": "File:Traf-O-Data Computer.jpg",
   "page": "https://commons.wikimedia.org/wiki/Traf-O-Data_Computer.jpg",
   "path": "traf-o-data-computer.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Traf-O-Data_Computer.jpg/1280px-Traf-O-Data_Computer.jpg",
-  "author": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
-  "license": "Public domain"
+  "author": "Michael Holley (Swtpc6800)",
+  "license": "PD-self",
+  "author_raw": "[[User:Swtpc6800|Swtpc6800]] [[:en:User:Swtpc6800]] Michael Holley",
+  "license_raw": [
+   "PD-self"
+  ],
+  "date_raw": "Photo taken April 2007",
+  "date": "2007-04",
+  "credit": "Máy Traf-O-Data (ảnh 2007) · Michael Holley · PD",
+  "key": "traf"
  },
  "File:Altair Basic Sign.jpg": {
   "file": "File:Altair Basic Sign.jpg",
   "page": "https://commons.wikimedia.org/wiki/Altair_Basic_Sign.jpg",
   "path": "altair-basic-sign.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Altair_Basic_Sign.jpg",
-  "author": "Swtpc6800 en:User:Swtpc6800 Michael Holley",
-  "license": "Public domain"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Altair_Basic_Sign.jpg/1280px-Altair_Basic_Sign.jpg",
+  "author": "Michael Holley (Swtpc6800)",
+  "license": "PD-user",
+  "author_raw": "[[User:Swtpc6800|Swtpc6800]] [[:en:User:Swtpc6800]] Michael Holley",
+  "license_raw": [
+   "PD-user-w"
+  ],
+  "date_raw": "2007-12-22",
+  "date": "2007-12-22",
+  "credit": "Mã nguồn Altair BASIC, 1975 (ảnh 2007) · Michael Holley · PD",
+  "key": "basic"
  },
  "File:86-DOS running assembler and HEX2BIN (screenshot).png": {
   "file": "File:86-DOS running assembler and HEX2BIN (screenshot).png",
   "page": "https://commons.wikimedia.org/wiki/86-DOS_running_assembler_and_HEX2BIN_%28screenshot%29.png",
   "path": "86-dos-running-assembler-and-hex2bin-screenshot.png",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/86-DOS_running_assembler_and_HEX2BIN_%28screenshot%29.png",
-  "author": "[[:en:User:Retron|User:Retron]]",
-  "license": "PD-SIMPLE",
-  "date": "{{Original upload date"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/86-DOS_running_assembler_and_HEX2BIN_%28screenshot%29.png/1280px-86-DOS_running_assembler_and_HEX2BIN_%28screenshot%29.png",
+  "author": "Retron",
+  "license": "PD-simple / PD-text",
+  "date": "2007 (bản 86-DOS 1981)",
+  "author_raw": "[[:en:User:Retron|User:Retron]]",
+  "license_raw": [
+   "PD-simple",
+   "Pd-text"
+  ],
+  "date_raw": "{{Original upload date",
+  "credit": "Màn hình 86-DOS, bản 1981 (chạy giả lập) · Retron · PD",
+  "key": "dos"
  },
  "File:Building92microsoft.jpg": {
   "file": "File:Building92microsoft.jpg",
   "page": "https://commons.wikimedia.org/wiki/Building92microsoft.jpg",
   "path": "building92microsoft.jpg",
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Building92microsoft.jpg/1280px-Building92microsoft.jpg",
-  "author": null,
-  "license": null
+  "author": "Coolcaesar",
+  "license": "CC BY-SA 4.0",
+  "author_raw": "[[User:Coolcaesar|Coolcaesar]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "2016-05-30 10:49:46",
+  "date": "2016-05-30",
+  "credit": "Tòa 92, trụ sở Microsoft, Redmond (ảnh 2016) · Coolcaesar · CC BY-SA 4.0",
+  "key": "b92"
  },
  "File:Bill Gates - World Economic Forum Annual Meeting Davos 1997.jpg": {
   "file": "File:Bill Gates - World Economic Forum Annual Meeting Davos 1997.jpg",
   "page": "https://commons.wikimedia.org/wiki/Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_1997.jpg",
   "path": "bill-gates-world-economic-forum-annual-meeting-davos-1997.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_1997.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_1997.jpg/1280px-Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_1997.jpg",
   "author": "World Economic Forum",
-  "license": "CC BY-SA 2.0"
+  "license": "CC BY-SA 2.0 (WEF)",
+  "author_raw": "[https://www.flickr.com/people/worldeconomicforum/ World Economic Forum]",
+  "license_raw": [
+   "cc-by-sa-2.0"
+  ],
+  "date_raw": "2004-09-27 10:06:54",
+  "date": "1997",
+  "credit": "Bill Gates tại Davos, 1997 · World Economic Forum · CC BY-SA 2.0",
+  "key": "davos97"
  },
  "File:Bill Gates - United States v. Microsoft.jpg": {
   "file": "File:Bill Gates - United States v. Microsoft.jpg",
   "page": "https://commons.wikimedia.org/wiki/Bill_Gates_-_United_States_v._Microsoft.jpg",
   "path": "bill-gates-united-states-v-microsoft.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Bill_Gates_-_United_States_v._Microsoft.jpg",
-  "author": "*United States Department of Justice (DOJ)",
-  "license": "PD-USGOV-DOJ",
-  "date": "1998-08-27"
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Bill_Gates_-_United_States_v._Microsoft.jpg/1280px-Bill_Gates_-_United_States_v._Microsoft.jpg",
+  "author": "Bộ Tư pháp Mỹ",
+  "license": "PD-USGov-DOJ",
+  "date": "1998-08-27",
+  "author_raw": "*United States Department of Justice (DOJ)",
+  "license_raw": [
+   "PD-USGov-DOJ"
+  ],
+  "date_raw": "1998-08-27",
+  "credit": "Bill Gates khai trong vụ kiện, 27/8/1998 · Bộ Tư pháp Mỹ · PD",
+  "key": "usvms"
  },
  "File:Paul G. Allen (cropped).jpg": {
   "file": "File:Paul G. Allen (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/Paul_G._Allen_%28cropped%29.jpg",
   "path": "paul-g-allen-cropped.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Paul_G._Allen_%28cropped%29.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Paul_G._Allen_%28cropped%29.jpg/1280px-Paul_G._Allen_%28cropped%29.jpg",
   "author": "Miles Harris",
-  "license": "CC BY-SA 3.0"
+  "license": "CC BY-SA 3.0",
+  "author_raw": "[[User:Miles H|Miles Harris]]",
+  "license_raw": [
+   "cc-by-sa-3.0"
+  ],
+  "date_raw": "2013-04-02 22:50:56",
+  "date": "(không rõ)",
+  "credit": "Paul Allen · Miles Harris · CC BY-SA 3.0",
+  "key": "allen"
  },
  "File:Bill Gates at the European Commission - 2025 - P067383-987995 (cropped).jpg": {
   "file": "File:Bill Gates at the European Commission - 2025 - P067383-987995 (cropped).jpg",
   "page": "https://commons.wikimedia.org/wiki/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
   "path": "bill-gates-at-the-european-commission-2025-p067383-987995-cr.jpg",
-  "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg/1280px-Bill_Gates_at_the_European_Commission_-_2025_-_P067383-987995_%28cropped%29.jpg",
   "author": "Bogdan Hoyaux / European Union",
-  "license": "CC BY 4.0"
+  "license": "© Liên minh châu Âu, dùng lại có ghi nguồn (EC-Audiovisual Center)",
+  "author_raw": "Bogdan Hoyaux / European Union",
+  "license_raw": [],
+  "date_raw": "2025-06-25",
+  "date": "2025-06-25",
+  "credit": "Bill Gates ở Brussels, 25/6/2025 · Bogdan Hoyaux / © EU (dùng lại, ghi nguồn)",
+  "key": "ec25"
+ },
+ "File:Teletype Model 33 - 48930224272.jpg": {
+  "file": "File:Teletype Model 33 - 48930224272.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Teletype_Model_33_-_48930224272.jpg",
+  "path": "teletype-model-33-48930224272.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Teletype_Model_33_-_48930224272.jpg/1280px-Teletype_Model_33_-_48930224272.jpg",
+  "author_raw": "stiefkind",
+  "license_raw": [
+   "cc-zero"
+  ],
+  "date_raw": "2019-10-12 12:04:56",
+  "author": "stiefkind (Flickr)",
+  "license": "CC0",
+  "date": "2019-10-12",
+  "credit": "Máy Teletype Model 33 (ảnh 2019) · stiefkind · CC0",
+  "key": "tty"
+ },
+ "File:2014-04-03-Harvard-Yard-Cambridge-MA.jpg": {
+  "file": "File:2014-04-03-Harvard-Yard-Cambridge-MA.jpg",
+  "page": "https://commons.wikimedia.org/wiki/2014-04-03-Harvard-Yard-Cambridge-MA.jpg",
+  "path": "2014-04-03-harvard-yard-cambridge-ma.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/2014-04-03-Harvard-Yard-Cambridge-MA.jpg/1280px-2014-04-03-Harvard-Yard-Cambridge-MA.jpg",
+  "author_raw": "[[User:Gunnar Klack|Gunnar Klack]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "2014-04-03",
+  "author": "Gunnar Klack",
+  "license": "CC BY-SA 4.0",
+  "date": "2014-04-03",
+  "credit": "Harvard Yard (ảnh 2014) · Gunnar Klack · CC BY-SA 4.0",
+  "key": "harvard"
+ },
+ "File:Altair 8800, Smithsonian Museum.jpg": {
+  "file": "File:Altair 8800, Smithsonian Museum.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Altair_8800%2C_Smithsonian_Museum.jpg",
+  "path": "altair-8800-smithsonian-museum.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Altair_8800%2C_Smithsonian_Museum.jpg/1280px-Altair_8800%2C_Smithsonian_Museum.jpg",
+  "author_raw": "[https://www.flickr.com/people/78147607@N00 Ed Uthman] from Houston, TX, USA",
+  "license_raw": [
+   "cc-by-sa-2.0"
+  ],
+  "date_raw": "2003-03-28 13:11",
+  "author": "Ed Uthman (Flickr)",
+  "license": "CC BY-SA 2.0",
+  "date": "2003-03-28",
+  "credit": "Altair 8800, Bảo tàng Smithsonian (ảnh 2003) · Ed Uthman · CC BY-SA 2.0",
+  "key": "altair"
+ },
+ "File:Micro-soft Altair BASIC Interpreter Source Tape (1975) - Computer History Museums.jpg": {
+  "file": "File:Micro-soft Altair BASIC Interpreter Source Tape (1975) - Computer History Museums.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Micro-soft_Altair_BASIC_Interpreter_Source_Tape_%281975%29_-_Computer_History_Museums.jpg",
+  "path": "micro-soft-altair-basic-interpreter-source-tape-1975-compute.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Micro-soft_Altair_BASIC_Interpreter_Source_Tape_%281975%29_-_Computer_History_Museums.jpg/1280px-Micro-soft_Altair_BASIC_Interpreter_Source_Tape_%281975%29_-_Computer_History_Museums.jpg",
+  "author_raw": "[https://www.flickr.com/people/28496375@N00 Michael Hicks] from Saint Paul, MN, USA",
+  "license_raw": [
+   "cc-by-2.0"
+  ],
+  "date_raw": "2013-11-03 15:59",
+  "author": "Michael Hicks (Flickr)",
+  "license": "CC BY 2.0",
+  "date": "2013-11-03",
+  "credit": "Băng giấy BASIC của Micro-soft, 1975 (ảnh 2013) · Michael Hicks · CC BY 2.0",
+  "key": "tape"
+ },
+ "File:183 MNACTEC (Terrassa), exposició L'Enigma de l'Ordinador, IBM PC 5150 (1981).jpg": {
+  "file": "File:183 MNACTEC (Terrassa), exposició L'Enigma de l'Ordinador, IBM PC 5150 (1981).jpg",
+  "page": "https://commons.wikimedia.org/wiki/183_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_IBM_PC_5150_%281981%29.jpg",
+  "path": "183-mnactec-terrassa-exposicio-l-enigma-de-l-ordinador-ibm-p.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/183_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_IBM_PC_5150_%281981%29.jpg/1280px-183_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_IBM_PC_5150_%281981%29.jpg",
+  "author_raw": "[[User:Enric|Enric]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "2026-09-20 13:02:58",
+  "author": "Enric",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-09-20",
+  "credit": "IBM PC 5150 (1981), bảo tàng MNACTEC (ảnh 2026) · Enric · CC BY-SA 4.0",
+  "key": "ibmpc"
+ },
+ "File:192 MNACTEC (Terrassa), exposició L'Enigma de l'Ordinador, l'univers IBM-Microsoft.jpg": {
+  "file": "File:192 MNACTEC (Terrassa), exposició L'Enigma de l'Ordinador, l'univers IBM-Microsoft.jpg",
+  "page": "https://commons.wikimedia.org/wiki/192_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_l%27univers_IBM-Microsoft.jpg",
+  "path": "192-mnactec-terrassa-exposicio-l-enigma-de-l-ordinador-l-uni.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/192_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_l%27univers_IBM-Microsoft.jpg/1280px-192_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_L%27Enigma_de_l%27Ordinador%2C_l%27univers_IBM-Microsoft.jpg",
+  "author_raw": "[[User:Enric|Enric]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "2026-09-20 13:05:54",
+  "author": "Enric",
+  "license": "CC BY-SA 4.0",
+  "date": "2026-09-20",
+  "credit": "Máy IBM PC và phần mềm Microsoft, bảo tàng MNACTEC (ảnh 2026) · Enric · CC BY-SA 4.0",
+  "key": "ibmms"
+ },
+ "File:Bill Gates with Tandy 2000 running Windows 1.0 (1984).jpg": {
+  "file": "File:Bill Gates with Tandy 2000 running Windows 1.0 (1984).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Bill_Gates_with_Tandy_2000_running_Windows_1.0_%281984%29.jpg",
+  "path": "bill-gates-with-tandy-2000-running-windows-1-0-1984.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Bill_Gates_with_Tandy_2000_running_Windows_1.0_%281984%29.jpg/1280px-Bill_Gates_with_Tandy_2000_running_Windows_1.0_%281984%29.jpg",
+  "author_raw": "Tandy Corporation",
+  "license_raw": [
+   "PD-scan"
+  ],
+  "date_raw": "1984-11",
+  "author": "Tandy Corporation (Byte 11/1984)",
+  "license": "PD-US-1978-89 (quảng cáo không ghi bản quyền)",
+  "date": "1984-11",
+  "credit": "Bill Gates với bản thử Windows 1.0, 11/1984 · Tandy (quảng cáo Byte) · PD",
+  "key": "tandy"
+ },
+ "File:Remy Steinegger - World Economic Forum - Melinda French Gates, Bill Gates - World Economic Forum Annual Meeting Davos 2009 (by-sa).jpg": {
+  "file": "File:Remy Steinegger - World Economic Forum - Melinda French Gates, Bill Gates - World Economic Forum Annual Meeting Davos 2009 (by-sa).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Remy_Steinegger_-_World_Economic_Forum_-_Melinda_French_Gates%2C_Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2009_%28by-sa%29.jpg",
+  "path": "remy-steinegger-world-economic-forum-melinda-french-gates-bi.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Remy_Steinegger_-_World_Economic_Forum_-_Melinda_French_Gates%2C_Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2009_%28by-sa%29.jpg/1280px-Remy_Steinegger_-_World_Economic_Forum_-_Melinda_French_Gates%2C_Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2009_%28by-sa%29.jpg",
+  "author_raw": "[https://www.flickr.com/people/15237218@N00 World Economic Forum] from Cologny, Switzerland",
+  "license_raw": [],
+  "date_raw": "2009-01-30 10:07",
+  "author": "Remy Steinegger / World Economic Forum",
+  "license": "CC BY-SA 2.0 (WEF)",
+  "date": "2009-01-30",
+  "credit": "Melinda và Bill Gates, Davos (ảnh 30/1/2009) · Remy Steinegger / WEF · CC BY-SA 2.0",
+  "key": "davos09"
+ },
+ "File:Bill Gates (cropped).jpg": {
+  "file": "File:Bill Gates (cropped).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Bill_Gates_%28cropped%29.jpg",
+  "path": "bill-gates-cropped.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Bill_Gates_%28cropped%29.jpg/1280px-Bill_Gates_%28cropped%29.jpg",
+  "author_raw": "Demokratska Stranka",
+  "license_raw": [
+   "GFDL"
+  ],
+  "date_raw": "2001-08-06",
+  "author": "Demokratska Stranka",
+  "license": "GFDL",
+  "date": "2001-08-06",
+  "credit": "Bill Gates ở Belgrade, 6/8/2001 · Demokratska Stranka · GFDL",
+  "key": "g2001"
+ },
+ "File:Ballmer Ponders Windows 7 (3952644038).jpg": {
+  "file": "File:Ballmer Ponders Windows 7 (3952644038).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Ballmer_Ponders_Windows_7_%283952644038%29.jpg",
+  "path": "ballmer-ponders-windows-7-3952644038.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballmer_Ponders_Windows_7_%283952644038%29.jpg/1280px-Ballmer_Ponders_Windows_7_%283952644038%29.jpg",
+  "author_raw": "[https://www.flickr.com/people/44124348109@N01 Steve Jurvetson] from Los Altos, USA",
+  "license_raw": [
+   "cc-by-2.0"
+  ],
+  "date_raw": "2009-09-24 09:20",
+  "author": "Steve Jurvetson (Flickr)",
+  "license": "CC BY 2.0",
+  "date": "2009-09-24",
+  "credit": "Steve Ballmer (ảnh 2009) · Steve Jurvetson · CC BY 2.0",
+  "key": "ballmer"
+ },
+ "File:Bill & Melinda Gates Foundation Visitor Center, Seattle, Washington, USA - 20150811-01.JPG": {
+  "file": "File:Bill & Melinda Gates Foundation Visitor Center, Seattle, Washington, USA - 20150811-01.JPG",
+  "page": "https://commons.wikimedia.org/wiki/Bill_%26_Melinda_Gates_Foundation_Visitor_Center%2C_Seattle%2C_Washington%2C_USA_-_20150811-01.JPG",
+  "path": "bill-melinda-gates-foundation-visitor-center-seattle-washing.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bill_%26_Melinda_Gates_Foundation_Visitor_Center%2C_Seattle%2C_Washington%2C_USA_-_20150811-01.JPG/1280px-Bill_%26_Melinda_Gates_Foundation_Visitor_Center%2C_Seattle%2C_Washington%2C_USA_-_20150811-01.JPG",
+  "author_raw": "[[User:Jacklee|Jacklee]]",
+  "license_raw": [
+   "cc-by-sa-4.0"
+  ],
+  "date_raw": "2015-08-11",
+  "author": "Jacklee",
+  "license": "CC BY-SA 4.0",
+  "date": "2015-08-11",
+  "credit": "Quỹ Gates, Seattle (ảnh 2015) · Jacklee · CC BY-SA 4.0",
+  "key": "gfvc"
+ },
+ "File:Bill Gates - World Economic Forum Annual Meeting Davos 2008.jpg": {
+  "file": "File:Bill Gates - World Economic Forum Annual Meeting Davos 2008.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2008.jpg",
+  "path": "bill-gates-world-economic-forum-annual-meeting-davos-2008.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2008.jpg/1280px-Bill_Gates_-_World_Economic_Forum_Annual_Meeting_Davos_2008.jpg",
+  "author_raw": "[https://www.flickr.com/photos/15237218@N00 World Economic Forum]",
+  "license_raw": [],
+  "date_raw": "2008-01-24",
+  "author": "Remy Steinegger / World Economic Forum",
+  "license": "CC BY-SA 2.0 (WEF)",
+  "date": "2008-01-24",
+  "credit": "Bill Gates tại Davos, 24/1/2008 · Remy Steinegger / WEF · CC BY-SA 2.0",
+  "key": "davos08"
+ },
+ "File:Bill Gates in 2010.jpg": {
+  "file": "File:Bill Gates in 2010.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Bill_Gates_in_2010.jpg",
+  "path": "bill-gates-in-2010.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Bill_Gates_in_2010.jpg/1280px-Bill_Gates_in_2010.jpg",
+  "author_raw": "US Treasury Department",
+  "license_raw": [
+   "PD-USGov-Treasury"
+  ],
+  "date_raw": "2010-04-22",
+  "author": "Bộ Tài chính Mỹ",
+  "license": "PD-USGov-Treasury",
+  "date": "2010-04-22",
+  "credit": "Bill Gates, 22/4/2010 · Bộ Tài chính Mỹ · PD",
+  "key": "g2010"
+ },
+ "File:Bill Gates (2020) 01.jpg": {
+  "file": "File:Bill Gates (2020) 01.jpg",
+  "page": "https://commons.wikimedia.org/wiki/Bill_Gates_%282020%29_01.jpg",
+  "path": "bill-gates-2020-01.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Bill_Gates_%282020%29_01.jpg/1280px-Bill_Gates_%282020%29_01.jpg",
+  "author_raw": "The Times of India",
+  "license_raw": [],
+  "date_raw": "2020-09-14",
+  "author": "The Times of India",
+  "license": "CC BY 3.0 (YouTube CC-BY)",
+  "date": "2020-09-14",
+  "credit": "Bill Gates, 14/9/2020 · The Times of India · CC BY 3.0",
+  "key": "g2020"
+ },
+ "File:Visit of Bill Gates, Chair of the Gates Foundation and Founder of Breakthrough Energy, to the EC (P-070758-00-02).jpg": {
+  "file": "File:Visit of Bill Gates, Chair of the Gates Foundation and Founder of Breakthrough Energy, to the EC (P-070758-00-02).jpg",
+  "page": "https://commons.wikimedia.org/wiki/Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-02%29.jpg",
+  "path": "visit-of-bill-gates-chair-of-the-gates-foundation-and-founde.jpg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-02%29.jpg/1280px-Visit_of_Bill_Gates%2C_Chair_of_the_Gates_Foundation_and_Founder_of_Breakthrough_Energy%2C_to_the_EC_%28P-070758-00-02%29.jpg",
+  "author_raw": "Lukasz Kobus",
+  "license_raw": [],
+  "date_raw": "{{Taken on",
+  "author": "Lukasz Kobus / European Union",
+  "license": "© Liên minh châu Âu, dùng lại có ghi nguồn (EC-Audiovisual Center)",
+  "date": "2026-10-21",
+  "credit": "Bill Gates ở Brussels, 21/10/2026 · Lukasz Kobus / © EU (dùng lại, ghi nguồn)",
+  "key": "ec26"
  }
 }

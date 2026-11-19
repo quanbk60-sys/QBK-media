@@ -5,3 +5,5 @@ photos/*.JPG
 output/*.mp4
 output/renditions/
 audio/
+output/raw*
+output/render.log

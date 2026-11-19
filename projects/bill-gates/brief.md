@@ -17,5 +17,5 @@
 - **Giả định:** giữ bố cục ty-phu như mẫu Zuckerberg (không có thang năm `timeline`, ngày tháng ở chip góc trên trái) vì người dùng đã chê thang năm ở video trước; độ dài khoảng 3 phút cho đủ chi tiết.
 
 ## Tư liệu
-- Clip: `clips/clips.json` (6 đoạn từ 5 video Commons: Lễ trao Huân chương Tự do 22/11/2016 do Nhà Trắng quay (PD, Thư viện Tổng thống Obama); ITU 150 năm 2015 (CC BY 3.0, ITU); đối thoại năng lượng Stanford 2/12/2018 (CC BY, Stanford Precourt Institute); trò chuyện với Thủ tướng Modi 29/3/2024 (CC BY, Narendra Modi); hoạt cảnh khởi động Windows 1.0 (PD-text)). 4 video có Bill Gates thật.
-- Ảnh: `photos/commons.json` (ảnh Commons CC0 / PD / CC BY / CC BY-SA, đã đọc wikitext từng trang File:).
+- Clip: `clips/clips.json` (5 đoạn từ 4 video Commons có Bill Gates thật: Lễ trao Huân chương Tự do 22/11/2016 do Nhà Trắng quay (PD, Thư viện Tổng thống Obama); ITU 150 năm 2015 (CC BY 3.0, ITU, 2 đoạn); đối thoại năng lượng Stanford 2/12/2018 (CC BY 3.0, Stanford Precourt Institute); trò chuyện với Thủ tướng Modi 29/3/2024 (CC BY 3.0, Narendra Modi)). Hoạt cảnh khởi động Windows 1.0 (PD) đã thử nhưng bỏ (chỉ là màn hình xanh, không có logo).
+- Ảnh: `photos/commons.json` (25 ảnh Commons CC0 / PD / GFDL / CC BY / CC BY-SA / ảnh Ủy ban châu Âu dùng lại có ghi nguồn; đã đọc wikitext từng trang File:, trường `license_raw`, `author_raw`).
