@@ -9,7 +9,7 @@ import {loadImage} from '@napi-rs/canvas';
 import {clamp, ease, backOut} from './math.mjs';
 
 export const GOLD = '#F5C842', NAVY = '#1F3150', NAVY_DEEP = '#121D30', PANEL_H = 1080;
-export const TP_TYPES = ['panel', 'counter', 'timeline', 'chip'];
+export const TP_TYPES = ['panel', 'counter', 'timeline', 'chip', 'quote'];
 const F = {black: 'QBKBlack', bold: 'QBKBold', italic: 'QBKItalic'};
 const VIDEO = /\.(mp4|webm|mov|m4v|ogv)$/i;
 const local = (e, t) => t - (e.from ?? 0);
@@ -89,6 +89,7 @@ function panel(ctx, e, t, s) {
     ctx.save(); ctx.globalAlpha *= q; cover(ctx, im, r.x, r.y, r.w, r.h, it, kb); ctx.restore();
     if (it.credit) credits.push([it.credit, r.x + 18, r.y + r.h - 30]);
   });
+  if (e.dim) { ctx.fillStyle = `rgba(11,17,28,${e.dim})`; ctx.fillRect(0, 0, W, H); } // làm tối ảnh nền (thẻ chữ trích dẫn đặt trên ảnh)
   if (n > 1) { ctx.fillStyle = GOLD; if (e.split === 'h') ctx.fillRect(W / 2 - gap / 2, 0, gap, H); else ctx.fillRect(0, H / 2 - gap / 2, W, gap); }
   // viền dưới: dải tối mờ + đường vàng mảnh ngăn với vùng navy
   const g = ctx.createLinearGradient(0, H - 120, 0, H); g.addColorStop(0, 'rgba(18,29,48,0)'); g.addColorStop(1, 'rgba(18,29,48,.55)'); ctx.fillStyle = g; ctx.fillRect(0, H - 120, W, 120);
@@ -133,7 +134,34 @@ function chip(ctx, e, t, s) {
   ctx.fillStyle = (e.bg || 'gold') === 'gold' ? '#111' : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 2);
   ctx.restore();
 }
-const PAINT = {panel, counter, timeline, chip};
+// quote: thẻ chữ trích dẫn trong ô hình. text (từ khóa *vàng*, tự xuống dòng), en (nguyên văn nhỏ, nghiêng), by (dòng tác giả), y (tâm, 520), size (60), maxW (900)
+function wrapTokens(ctx, text, maxW) {
+  const toks = []; let hot = false;
+  for (const raw of text.split(' ').filter(Boolean)) { const st = raw.startsWith('*'), en = /\*[.,!?:;…"”]*$/.test(raw); if (st) hot = true; toks.push({w: raw.replace(/\*/g, ''), hot}); if (en) hot = false; }
+  const sp = ctx.measureText(' ').width, lines = [[]]; let lw = 0;
+  for (const tk of toks) { const w = ctx.measureText(tk.w).width; if (lw && lw + sp + w > maxW) { lines.push([]); lw = 0; } lines.at(-1).push({...tk, width: w}); lw += (lw ? sp : 0) + w; }
+  return {lines, sp};
+}
+function plainWrap(ctx, text, maxW) { const out = [''];
+  for (const w of text.split(' ')) { const t = out.at(-1) ? out.at(-1) + ' ' + w : w; if (ctx.measureText(t).width > maxW && out.at(-1)) out.push(w); else out[out.length - 1] = t; } return out; }
+function quote(ctx, e, t, s) {
+  const k = local(e, t), a = fadeIn({...e, enterDur: e.enterDur ?? 0.5}, t), rise = 24 * (1 - ease(clamp(k / 0.6)));
+  const size = e.size ?? 60, maxW = e.maxW ?? 900, cx = s.width / 2, lh = size * 1.22;
+  ctx.save(); ctx.globalAlpha = a; ctx.translate(0, rise); ctx.textBaseline = 'alphabetic';
+  ctx.font = `${size}px ${F.black}`; const {lines, sp} = wrapTokens(ctx, (e.text || '').toUpperCase(), maxW);
+  const enSize = Math.round(size * 0.46); ctx.font = `${enSize}px ${F.italic}`; const enL = e.en ? plainWrap(ctx, e.en, maxW - 40) : [];
+  const total = lines.length * lh + (enL.length ? 30 + enL.length * enSize * 1.3 : 0) + (e.by ? 60 : 0);
+  let y = (e.y ?? 540) - total / 2 + size * 0.9;
+  ctx.font = `${size * 2.6}px ${F.black}`; ctx.fillStyle = 'rgba(245,200,66,.9)'; ctx.textAlign = 'center'; ctx.fillText('“', cx, y - size * 0.55);
+  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 12; ctx.shadowOffsetY = 3; ctx.font = `${size}px ${F.black}`; ctx.textAlign = 'left';
+  lines.forEach((ln, j) => { const tw = ln.reduce((q, x) => q + x.width, 0) + sp * (ln.length - 1); let x = cx - tw / 2; const yy = y + j * lh;
+    for (const tk of ln) { ctx.fillStyle = tk.hot ? GOLD : '#FFFFFF'; ctx.fillText(tk.w, x, yy); x += tk.width + sp; } });
+  y += (lines.length - 1) * lh; ctx.textAlign = 'center';
+  if (enL.length) { y += 30; ctx.font = `${enSize}px ${F.italic}`; ctx.fillStyle = 'rgba(255,255,255,.72)'; enL.forEach((l, i) => ctx.fillText(l, cx, y + enSize * 1.3 * (i + 1))); y += enL.length * enSize * 1.3; }
+  if (e.by) { y += 62; ctx.font = `${Math.round(size * 0.44)}px ${F.bold}`; ctx.fillStyle = GOLD; ctx.fillText(e.by.toUpperCase(), cx, y); }
+  ctx.restore();
+}
+const PAINT = {panel, counter, timeline, chip, quote};
 export function drawTyPhu(ctx, e, t, s, shotDur) { e._shotDur = shotDur; PAINT[e.type](ctx, e, t, s); }
 
 // ---------- nền và tiêu đề cố định ----------

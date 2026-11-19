@@ -237,12 +237,13 @@ export function makeRenderer(s) {
         // keyword: a word written *like this* in the captions file, otherwise the longest non-filler word
         const STOP = new Set(['ĐƯỢC','THÌ','LÀ','VÀ','CỦA','NHỮNG','MỘT','CÁC','CHO','VỚI','NÀY','ĐÓ','KHI','ĐÃ','SẼ','ĐANG','RỒI','CŨNG','NHƯNG','MÀ','NÊN','VÌ','BẠN','NÓ','TA','RA','VÀO','LÊN','XUỐNG','HẲN','RẤT','CÒN','NHƯ','TỪ','TRONG','TRÊN','DƯỚI','ĐỂ','CÓ']);
         const bare = w => w.replace(/[^\p{L}\p{N}]/gu, '');
-        let key = words.findIndex(w => /^\*.*\*[.,!?:;]*$/.test(w));
+        const keys = new Set(words.map((w, i) => /^\*.*\*[.,!?:;]*$/.test(w) ? i : -1).filter(i => i >= 0)); // nhiều từ *…* liền nhau = cụm từ khóa
+        let key = keys.size ? [...keys][0] : -1;
         if (key < 0) key = words.reduce((k, w, i) => { const sc = x => STOP.has(bare(x)) ? 0 : bare(x).length; return sc(w) > sc(words[k]) ? i : k; }, 0);
         words.forEach((w, i) => { words[i] = w.replace(/\*/g, ''); });
         const ws = words.map(w => ctx.measureText(w).width);
         let x = s.width / 2 - (ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1)) / 2; ctx.textAlign = 'left';
-        words.forEach((w, i) => { ctx.strokeText(w, x, cy); ctx.fillStyle = i === key && words.length > 1 ? ST.captionHighlight : fill; ctx.fillText(w, x, cy); x += ws[i] + sp; });
+        words.forEach((w, i) => { ctx.strokeText(w, x, cy); ctx.fillStyle = (i === key || keys.has(i)) && words.length > 1 ? ST.captionHighlight : fill; ctx.fillText(w, x, cy); x += ws[i] + sp; });
       } else { ctx.strokeText(cue.text, s.width / 2, cy); ctx.fillStyle = fill; ctx.fillText(cue.text, s.width / 2, cy); } }
     return {drawing};
   }

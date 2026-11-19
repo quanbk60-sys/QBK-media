@@ -1,2 +1,4 @@
 2026-11-19T13:06:05Z|Giọng|Nhận việc dựng video (kịch bản đã duyệt), bắt đầu lồng tiếng Bodi và cài engine.
 2026-11-19T13:06:56Z|Giọng|Giọng Bodi xong (135,0 s gốc, tăng 1,2 lần còn 112,5 s), đã căn 93 cụm phụ đề; đang tải ảnh Commons.
+2026-11-19T13:21:36Z|Dựng|Đã tải 18 ảnh Commons có giấy phép tự do (CC0, PD, CC BY, CC BY-SA), ghi tác giả; đang dựng scene 22 cảnh.
+2026-11-19T13:24:49Z|Dựng|Đã dựng scene 22 cảnh (18 ảnh Commons, 6 thẻ trích dẫn Minh họa) và nhạc cinematic tự sáng tác; bắt đầu render.
