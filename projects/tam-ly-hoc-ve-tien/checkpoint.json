@@ -1,0 +1,55 @@
+{
+ "slug": "tam-ly-hoc-ve-tien",
+ "style": "ty-phu",
+ "stage": "Kiểm định",
+ "aspect": "9:16",
+ "platform": "tiktok",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "model": "gemini-3.8-flash-tts",
+  "tempo": 1.2,
+  "duration_s": 112.47,
+  "orig_s": 134.96,
+  "tempo_note": "ffmpeg atempo on narration-orig.wav (pitch preserved)"
+ },
+ "length": 114.5,
+ "duration": 114.5,
+ "output": "output/final.mp4",
+ "thumbnail": "output/thumb.jpg",
+ "app": "output/app.mp4 (8,8 MB)",
+ "title": "Tâm lý học về tiền: 6 câu đáng nhớ nhất trong sách của Morgan Housel",
+ "downloads": [
+  {
+   "label": "Cao",
+   "res": "1080p",
+   "mb": 8.8,
+   "file": "output/renditions/final-1080.mp4"
+  },
+  {
+   "label": "Vừa",
+   "res": "720p",
+   "mb": 5.7,
+   "file": "output/renditions/final-720.mp4"
+  },
+  {
+   "label": "Nhẹ",
+   "res": "480p",
+   "mb": 3.5,
+   "file": "output/renditions/final-480.mp4"
+  }
+ ],
+ "loudness": "-14.8 LUFS, -0.9 dBTP (app.mp4: -14.9 LUFS)",
+ "scenes": 22,
+ "photos": 18,
+ "quotes": 6,
+ "cards": 10,
+ "clips": 0,
+ "sfx": false,
+ "music": "cinematic tự sáng tác (music.py, không tiếng nhiễu)",
+ "qa": "ĐẠT",
+ "publish": "publish.json",
+ "report": "114,5 s giới thiệu Tâm lý học về tiền (Morgan Housel): chuyện Ronald Read mở đầu sách, 3 bài học, 6 câu trích hiện bằng thẻ chữ (bản dịch QBK + nguyên văn) gắn Minh họa, kết hỏi bình luận. 22 cảnh, 18 ảnh Commons có credit, giọng Bodi 1,2x, nhạc cinematic tự sáng tác không tiếng nhiễu, −14,8 LUFS.",
+ "round": 1,
+ "master": "output/final.mp4 (41,9 MB, quá 15 MB: tải lên app bằng output/app.mp4)"
+}

@@ -186,6 +186,7 @@ Bố cục cố định (khung 1920): **ô hình** y 0–1080 (ảnh thật, ả
 | `counter` | số đếm nhảy: `value`, `start` (0), `prefix`, `suffix`, `decimals`, `dur` (1,2), `label` (dòng nhỏ dưới), `size` (120), `color` (vàng; `red`), `x`, `y` (1385) |
 | `timeline` | dòng năm: `years` [2006, 2007, 2008], `labels`, `at` (chỉ số mốc dừng), `dur`, `y` (1350), `x0`, `x1` |
 | `chip` | nhãn nhỏ: `text`, `x`, `y`, `align`, `bg` (`gold`, `dark`, `red`), `size` |
+| `quote` | thẻ chữ trích dẫn trong ô hình (gắn chip "Minh họa"): `text` (từ khóa `*vàng*`, tự xuống dòng), `en` (nguyên văn nhỏ, nghiêng), `by` (dòng tác giả, vàng), `size` (60), `y` (tâm, 540), `maxW` (900). Đặt trên `panel` tối hoặc ảnh có `dim` (0..1, làm tối ảnh). Mẫu: `projects/tam-ly-hoc-ve-tien/` |
 
 Đạo cụ hợp phong cách: `rocket` (`flame` 0..1), `fireball` (`progress` 0..1). Sfx: `boom` (nổ), `rocket` (động cơ gầm, đặt `dur`).
 
