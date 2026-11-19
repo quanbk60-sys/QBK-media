@@ -1,0 +1,2 @@
+2026-11-19T13:06:05Z|Giọng|Nhận việc dựng video (kịch bản đã duyệt), bắt đầu lồng tiếng Bodi và cài engine.
+2026-11-19T13:06:56Z|Giọng|Giọng Bodi xong (135,0 s gốc, tăng 1,2 lần còn 112,5 s), đã căn 93 cụm phụ đề; đang tải ảnh Commons.
