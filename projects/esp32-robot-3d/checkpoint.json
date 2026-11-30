@@ -1,1 +1,18 @@
-{"slug": "esp32-robot-3d", "stage": "kich-ban-xong", "next": "long-tieng (cần key Gemini: chạy ở môi trường QBK-media)", "tts": {"voice": "Bodi", "tempo": 1.2}}
+{
+  "slug": "esp32-robot-3d",
+  "stage": "long-tieng-xong",
+  "next": "dao-dien (dung engine3d)",
+  "tts": {
+    "model": "gemini-3.8-flash-tts",
+    "voice": "Bodi",
+    "tempo": 1.2,
+    "duration_s": 72.27,
+    "duration_raw_s": 86.71,
+    "usage": {
+      "promptTokenCount": 369,
+      "candidatesTokenCount": 2168,
+      "totalTokenCount": 2537
+    },
+    "phrases": 43
+  }
+}

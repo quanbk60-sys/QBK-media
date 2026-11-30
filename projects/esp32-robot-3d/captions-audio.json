@@ -1,0 +1,217 @@
+[
+ {
+  "start": 0.0,
+  "end": 1.88,
+  "text": "Chỉ với một bo mạch ESP32,"
+ },
+ {
+  "start": 1.88,
+  "end": 3.1,
+  "text": "bạn có thể làm bộ não"
+ },
+ {
+  "start": 3.1,
+  "end": 3.63,
+  "text": "cho robot, drone,"
+ },
+ {
+  "start": 3.63,
+  "end": 5.07,
+  "text": "và cả ngôi nhà thông minh."
+ },
+ {
+  "start": 5.07,
+  "end": 6.15,
+  "text": "Cùng mổ xẻ nhé."
+ },
+ {
+  "start": 6.15,
+  "end": 8.75,
+  "text": "Đây là ESP32-S3:"
+ },
+ {
+  "start": 8.75,
+  "end": 10.91,
+  "text": "hai nhân xử lý chạy tới 240 MHz,"
+ },
+ {
+  "start": 10.91,
+  "end": 12.82,
+  "text": "có sẵn WiFi 2,4 GHz"
+ },
+ {
+  "start": 12.82,
+  "end": 13.69,
+  "text": "và Bluetooth 5,"
+ },
+ {
+  "start": 13.69,
+  "end": 15.39,
+  "text": "cùng 45 chân GPIO lập trình được."
+ },
+ {
+  "start": 15.39,
+  "end": 17.84,
+  "text": "Bản N16R8 có thêm"
+ },
+ {
+  "start": 17.84,
+  "end": 20.08,
+  "text": "16 MB flash và 8 MB PSRAM."
+ },
+ {
+  "start": 20.08,
+  "end": 22.76,
+  "text": "Giờ lắp thử robot bánh xích QBK."
+ },
+ {
+  "start": 22.76,
+  "end": 24.46,
+  "text": "Hai động cơ chạy qua mạch cầu H."
+ },
+ {
+  "start": 24.46,
+  "end": 26.68,
+  "text": "Màn TFT 1,8 inch nối chuẩn SPI"
+ },
+ {
+  "start": 26.68,
+  "end": 27.78,
+  "text": "làm khuôn mặt."
+ },
+ {
+  "start": 27.78,
+  "end": 29.49,
+  "text": "Cảm biến khoảng cách và nhiệt ẩm"
+ },
+ {
+  "start": 29.49,
+  "end": 31.01,
+  "text": "nói chuyện qua I2C."
+ },
+ {
+  "start": 31.01,
+  "end": 32.93,
+  "text": "Mic và loa dùng chuẩn I2S."
+ },
+ {
+  "start": 32.93,
+  "end": 34.55,
+  "text": "Nguồn là hai viên pin 18650."
+ },
+ {
+  "start": 34.55,
+  "end": 36.38,
+  "text": "Tính năng thứ nhất: tự hành."
+ },
+ {
+  "start": 36.38,
+  "end": 37.75,
+  "text": "Cảm biến đo khoảng cách,"
+ },
+ {
+  "start": 37.75,
+  "end": 39.84,
+  "text": "gặp vật cản là ESP32 cho robot rẽ."
+ },
+ {
+  "start": 39.84,
+  "end": 42.3,
+  "text": "Thứ hai: điều khiển bằng điện thoại."
+ },
+ {
+  "start": 42.3,
+  "end": 44.33,
+  "text": "ESP32 tự chạy trang web qua WiFi,"
+ },
+ {
+  "start": 44.33,
+  "end": 45.61,
+  "text": "mở trình duyệt là lái được."
+ },
+ {
+  "start": 45.61,
+  "end": 47.44,
+  "text": "Thứ ba: drone."
+ },
+ {
+  "start": 47.44,
+  "end": 49.59,
+  "text": "Espressif có dự án mã nguồn mở"
+ },
+ {
+  "start": 49.59,
+  "end": 50.0,
+  "text": "ESP-Drone,"
+ },
+ {
+  "start": 50.0,
+  "end": 52.71,
+  "text": "bay bằng ứng dụng điện thoại qua WiFi."
+ },
+ {
+  "start": 52.71,
+  "end": 54.78,
+  "text": "Thứ tư: nhà thông minh."
+ },
+ {
+  "start": 54.78,
+  "end": 56.15,
+  "text": "Nạp ESPHome, ESP32 bật tắt đèn"
+ },
+ {
+  "start": 56.15,
+  "end": 56.8,
+  "text": "qua rơ-le"
+ },
+ {
+  "start": 56.8,
+  "end": 58.79,
+  "text": "và gửi nhiệt độ về Home Assistant."
+ },
+ {
+  "start": 58.79,
+  "end": 60.3,
+  "text": "Thứ năm: camera."
+ },
+ {
+  "start": 60.3,
+  "end": 62.66,
+  "text": "ESP32-S3 có cổng camera DVP"
+ },
+ {
+  "start": 62.66,
+  "end": 63.6,
+  "text": "và lệnh vector,"
+ },
+ {
+  "start": 63.6,
+  "end": 64.75,
+  "text": "đủ để chạy nhận diện khuôn mặt."
+ },
+ {
+  "start": 64.75,
+  "end": 66.88,
+  "text": "Cuối cùng là ESP-NOW:"
+ },
+ {
+  "start": 66.88,
+  "end": 68.86,
+  "text": "các bo ESP32 nhắn thẳng cho nhau,"
+ },
+ {
+  "start": 68.86,
+  "end": 70.11,
+  "text": "không cần router."
+ },
+ {
+  "start": 70.11,
+  "end": 71.49,
+  "text": "Bạn muốn xem lắp con nào trước?"
+ },
+ {
+  "start": 71.49,
+  "end": 72.27,
+  "text": "Bình luận cho mình nhé!"
+ }
+]
