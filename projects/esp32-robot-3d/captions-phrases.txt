@@ -1,0 +1,43 @@
+Chỉ với một bo mạch ESP32,
+bạn có thể làm bộ não
+cho robot, drone,
+và cả ngôi nhà thông minh.
+Cùng mổ xẻ nhé.
+Đây là ESP32-S3:
+hai nhân xử lý chạy tới 240 MHz,
+có sẵn WiFi 2,4 GHz
+và Bluetooth 5,
+cùng 45 chân GPIO lập trình được.
+Bản N16R8 có thêm
+16 MB flash và 8 MB PSRAM.
+Giờ lắp thử robot bánh xích QBK.
+Hai động cơ chạy qua mạch cầu H.
+Màn TFT 1,8 inch nối chuẩn SPI
+làm khuôn mặt.
+Cảm biến khoảng cách và nhiệt ẩm
+nói chuyện qua I2C.
+Mic và loa dùng chuẩn I2S.
+Nguồn là hai viên pin 18650.
+Tính năng thứ nhất: tự hành.
+Cảm biến đo khoảng cách,
+gặp vật cản là ESP32 cho robot rẽ.
+Thứ hai: điều khiển bằng điện thoại.
+ESP32 tự chạy trang web qua WiFi,
+mở trình duyệt là lái được.
+Thứ ba: drone.
+Espressif có dự án mã nguồn mở
+ESP-Drone,
+bay bằng ứng dụng điện thoại qua WiFi.
+Thứ tư: nhà thông minh.
+Nạp ESPHome, ESP32 bật tắt đèn
+qua rơ-le
+và gửi nhiệt độ về Home Assistant.
+Thứ năm: camera.
+ESP32-S3 có cổng camera DVP
+và lệnh vector,
+đủ để chạy nhận diện khuôn mặt.
+Cuối cùng là ESP-NOW:
+các bo ESP32 nhắn thẳng cho nhau,
+không cần router.
+Bạn muốn xem lắp con nào trước?
+Bình luận cho mình nhé!
