@@ -4,6 +4,9 @@ import * as THREE from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 
+import {buildRobo} from './robo3d.js';
+import {PROPS} from './props3d.js';
+
 const W = window.__W, H = window.__H;
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setPixelRatio(1); renderer.setSize(W, H);
@@ -167,6 +170,8 @@ const LIB = {
   moon(p) { const m = new THREE.Mesh(new THREE.SphereGeometry(6, 32, 16), new THREE.MeshBasicMaterial({color: '#f4f1e0'})); m.position.set(...(p.at || [-60, 70, -200])); return m; },
 };
 
+Object.assign(LIB, {qbkrobo: p => buildRobo(p)}, PROPS);
+
 // ---------- sky + light per "time" ----------
 const SKY = {day: ['#8fb8de', '#e6eef4', '#fff6e8', 3.2, [8, 12, 6]], dusk: ['#3b4a7a', '#e59a6a', '#ffb07a', 2.0, [10, 4, -4]], night: ['#04070f', '#0b1a33', '#9fb4ff', 0.35, [-6, 10, -8]], studio: ['#d9d5ce', '#f2efea', '#ffffff', 2.6, [5, 10, 7]]};
 let scene, camera, sun, hemi, objs = [], cur = null, S = null;
@@ -190,7 +195,7 @@ function build(shot) {
 // ---------- tracks ----------
 const ease = k => k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
 function sample(keys, t, key) { if (!keys?.length) return undefined; const ks = keys.filter(k => k[key] !== undefined); if (!ks.length) return undefined;
-  if (t <= ks[0].t) return ks[0][key]; for (let i = 1; i < ks.length; i++) if (t < ks[i].t) { const a = ks[i - 1], b = ks[i], u = ks[i].ease === 'linear' ? (t - a.t) / (b.t - a.t) : ease((t - a.t) / (b.t - a.t)), va = a[key], vb = b[key]; return Array.isArray(va) ? va.map((v, j) => v + (vb[j] - v) * u) : va + (vb - va) * u; } return ks.at(-1)[key]; }
+  if (t <= ks[0].t) return ks[0][key]; for (let i = 1; i < ks.length; i++) if (t < ks[i].t) { const a = ks[i - 1], b = ks[i], u = ks[i].ease === 'linear' ? (t - a.t) / (b.t - a.t) : ease((t - a.t) / (b.t - a.t)), va = a[key], vb = b[key]; if (typeof va !== 'number' && !Array.isArray(va)) return t < b.t ? va : vb; return Array.isArray(va) ? va.map((v, j) => v + (vb[j] - v) * u) : va + (vb - va) * u; } return ks.at(-1)[key]; }
 
 // ---------- overlay (captions, titles, labels) ----------
 const ov = document.getElementById('overlay');
@@ -219,7 +224,7 @@ window.__frame = (T) => {
   camera.position.set(...sample(ck, t, 'pos')); camera.lookAt(new THREE.Vector3(...sample(ck, t, 'target'))); const fov = sample(ck, t, 'fov'); if (fov) { camera.fov = fov; camera.updateProjectionMatrix(); }
   for (const m of objs) { const sp = m.userData.spec, tr = sp.track; const q = {};
     if (tr) { const p = sample(tr, t, 'at'); if (p) m.position.set(...p); const r = sample(tr, t, 'rot'); if (r) m.rotation.set(...r.map(d => d * Math.PI / 180)); const s = sample(tr, t, 'scale'); if (s !== undefined) m.scale.setScalar(s);
-      for (const k of ['water', 'level', 'freeze', 'grow', 'on', 'flow']) { const v = sample(tr, t, k); if (v !== undefined) q[k] = v; } const vis = sample(tr, t, 'visible'); if (vis !== undefined) m.visible = vis > 0.5; }
+      for (const k of new Set(tr.flatMap(o => Object.keys(o)))) { if (['t', 'at', 'rot', 'scale', 'visible', 'ease'].includes(k)) continue; const v = sample(tr, t, k); if (v !== undefined) q[k] = v; } const vis = sample(tr, t, 'visible'); if (vis !== undefined) m.visible = vis > 0.5; }
     m.traverse(o => o.userData.update?.(q, T));
   }
   renderer.render(scene, camera); overlay(T, shot, t);

@@ -43,3 +43,21 @@ node render3d.mjs ../../projects/<slug>/scene3d.json                         # b
 
 Thêm đồ vật mới: viết hàm vào `LIB` trong `lib3d.js`. Hàm trả về `THREE.Group`, và có thể gắn `userData.update(q, t)` để tham số chuyển động được.
 Phim mẫu: `projects/lam-da-co-dai/build_scene3d.py`.
+
+### Đồ vật cho video ESP32 (file `robo3d.js`, `props3d.js`)
+Kích thước tham chiếu (scale 1): robot dài 1,0 m, esp32board 0,69 m, drone ~0,95 m, phone cao ~1,0 m, router rộng ~1,3 m, house rộng 2,2 m. Đạo diễn chỉnh bằng `scale`. Mọi tham số số/chuỗi dưới đây đều đặt được trong `track` (chuỗi và boolean đổi theo bậc thang).
+| Đồ vật | Tham số |
+|---|---|
+| `qbkrobo` | mô hình QBK-Robo port từ `qbk-robo/design/mach-noi-3d.html`, trục x = hướng ra trước. `tracks` (bool; mặc định ẩn khi explode > 0,3), `frame` (khung ống đồng), `wires` (bool hoặc 0..1), `face` (normal, vui/happy, ngacnhien/surprised, buon/sad, ngu/sleep, yeu/love, gian/angry, nghi/think, quet/scan), `blink`, `drive` (tốc độ xích, 1 ≈ 1,2 m/s ở scale 1; âm là lùi), `turn` (-1..1), `explode` 0..1, `highlight` (id hoặc mảng, ví dụ `"mx1508"`), `hide`, `only`, `lamps`. Bảng toạ độ module: `projects/esp32-robot-3d/notes.md` |
+| `esp32board` | `cable` (cáp USB-C), `led` 0..1, `rgb` (màu LED). USB-C ở -x, anten ở +x |
+| `drone` | `spin` 0..1 (cánh quay + đĩa mờ), `tilt` [pitch, roll] độ, `lift` (m), `bob`, `led` |
+| `relay` | `on` 0/1 (LED xanh sáng) |
+| `thermo` | `temp`, `humi` (màn hiện số) |
+| `house` | `light` 0..1 (đèn trần phát sáng, phòng sáng/tối), `temp`, `humi` (gắn màn nhiệt độ lên tường), `roof`, `flicker` |
+| `phone` | `screen`: `web` (QBK-Robo + nút mũi tên), `drone`, `ha` (nhà thông minh), `blank`; `press` (up/down/left/right/stop), `speed`, `throttle`, `stick`, `alt`, `battery`, `light`, `temp`, `humi` |
+| `router` | `cross` 0..1 (dấu X đỏ), `waves` 0..1 (sóng WiFi) |
+| `packet` | gói tin bay: `from`, `to` (toạ độ thế giới, đặt đồ vật ở [0,0,0]), `progress` 0..1 hoặc `loop` (giây/chu kỳ), `count`, `arc`, `color`, `size`, `gap` |
+| `wave` | vòng sóng lan từ `from` tới `to`: `progress`/`loop`, `rings`, `r`, `color`, `spread` |
+| `obstacle` | `kind`: box (carton), block (rào sọc), cone, crate; `size` [x,y,z] |
+| `facebox` | `kind`: bust/dummy, `detect` 0..1 (khung xanh thu lại), `scan` 0..1 (vạch quét), `points`, `turn` (độ), `color` |
+Track mở rộng: mọi khoá trong `track` (ngoài t, at, rot, scale, visible, ease) được chuyển cho đồ vật. Cần `npm ci` trong `studio/engine3d`.

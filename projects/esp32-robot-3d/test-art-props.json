@@ -1,0 +1,564 @@
+{
+ "fps": 1,
+ "layout": "full",
+ "captions": {
+  "items": []
+ },
+ "sets": {
+  "studio": [
+   {
+    "type": "ground",
+    "material": "#cfd3d8",
+    "size": 40,
+    "tile": 8
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 1,
+   "time": "studio",
+   "set": "studio",
+   "fov": 34,
+   "objects": [
+    {
+     "type": "esp32board",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "cable": true
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.3,
+      1.4,
+      1.9
+     ],
+     "target": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 1,
+   "end": 2,
+   "time": "studio",
+   "set": "studio",
+   "fov": 38,
+   "objects": [
+    {
+     "type": "esp32board",
+     "at": [
+      0,
+      0,
+      0
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.5,
+      0.55,
+      0.75
+     ],
+     "target": [
+      0.0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 2,
+   "end": 3,
+   "time": "studio",
+   "set": "studio",
+   "fov": 32,
+   "objects": [
+    {
+     "type": "drone",
+     "at": [
+      0,
+      0.2,
+      0
+     ],
+     "spin": 0.0,
+     "tilt": [
+      8,
+      4
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      1.6,
+      2.8
+     ],
+     "target": [
+      0,
+      0.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 3,
+   "end": 4,
+   "time": "studio",
+   "set": "studio",
+   "fov": 32,
+   "objects": [
+    {
+     "type": "drone",
+     "at": [
+      0,
+      0.2,
+      0
+     ],
+     "spin": 1
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      2.2,
+      1.6,
+      2.8
+     ],
+     "target": [
+      0,
+      0.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 5,
+   "time": "studio",
+   "set": "studio",
+   "fov": 34,
+   "objects": [
+    {
+     "type": "house",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "light": 1,
+     "temp": 26.5
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      1.8,
+      3.2,
+      7.5
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 5,
+   "end": 6,
+   "time": "studio",
+   "set": "studio",
+   "fov": 34,
+   "objects": [
+    {
+     "type": "house",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "light": 0,
+     "temp": 26.5
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      1.8,
+      3.2,
+      7.5
+     ],
+     "target": [
+      0,
+      1.0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 6,
+   "end": 7,
+   "time": "studio",
+   "set": "studio",
+   "fov": 34,
+   "objects": [
+    {
+     "type": "relay",
+     "at": [
+      -0.4,
+      0,
+      0
+     ],
+     "on": 1
+    },
+    {
+     "type": "thermo",
+     "at": [
+      0.5,
+      0,
+      0.1
+     ],
+     "temp": 28.3
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.3,
+      1.3,
+      3.4
+     ],
+     "target": [
+      0,
+      0.3,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 7,
+   "end": 8,
+   "time": "studio",
+   "set": "studio",
+   "fov": 30,
+   "objects": [
+    {
+     "type": "phone",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "screen": "web",
+     "press": "up"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.6,
+      1.0,
+      3.4
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 8,
+   "end": 9,
+   "time": "studio",
+   "set": "studio",
+   "fov": 30,
+   "objects": [
+    {
+     "type": "phone",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "screen": "drone"
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.6,
+      1.0,
+      3.4
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 9,
+   "end": 10,
+   "time": "studio",
+   "set": "studio",
+   "fov": 30,
+   "objects": [
+    {
+     "type": "phone",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "screen": "ha",
+     "light": 1
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.6,
+      1.0,
+      3.4
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 10,
+   "end": 11,
+   "time": "studio",
+   "set": "studio",
+   "fov": 32,
+   "objects": [
+    {
+     "type": "router",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "cross": 1
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      1.4,
+      1.8,
+      4.8
+     ],
+     "target": [
+      0,
+      0.6,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 11,
+   "end": 12,
+   "time": "studio",
+   "set": "studio",
+   "fov": 38,
+   "objects": [
+    {
+     "type": "esp32board",
+     "at": [
+      -1,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "esp32board",
+     "at": [
+      1,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "packet",
+     "from": [
+      -0.6,
+      0.15,
+      0
+     ],
+     "to": [
+      0.6,
+      0.15,
+      0
+     ],
+     "progress": 0.55,
+     "arc": 0.3
+    },
+    {
+     "type": "wave",
+     "from": [
+      -0.6,
+      0.15,
+      0
+     ],
+     "to": [
+      0.6,
+      0.15,
+      0
+     ],
+     "progress": 0.6
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0,
+      1.6,
+      3.8
+     ],
+     "target": [
+      0,
+      0.1,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 12,
+   "end": 13,
+   "time": "studio",
+   "set": "studio",
+   "fov": 34,
+   "objects": [
+    {
+     "type": "obstacle",
+     "at": [
+      -0.5,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "obstacle",
+     "kind": "cone",
+     "at": [
+      0.3,
+      0,
+      0.2
+     ]
+    },
+    {
+     "type": "obstacle",
+     "kind": "block",
+     "at": [
+      0.9,
+      0,
+      0
+     ]
+    },
+    {
+     "type": "obstacle",
+     "kind": "crate",
+     "size": [
+      0.4,
+      0.4,
+      0.4
+     ],
+     "at": [
+      -1.1,
+      0,
+      0.3
+     ]
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.3,
+      1.4,
+      3.6
+     ],
+     "target": [
+      0.1,
+      0.2,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "start": 13,
+   "end": 14,
+   "time": "studio",
+   "set": "studio",
+   "fov": 30,
+   "objects": [
+    {
+     "type": "facebox",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "scan": 0.4
+    }
+   ],
+   "camera": [
+    {
+     "t": 0,
+     "pos": [
+      0.5,
+      1.0,
+      2.8
+     ],
+     "target": [
+      0,
+      0.62,
+      0
+     ]
+    }
+   ]
+  }
+ ]
+}
