@@ -267,22 +267,24 @@ PROPS.router = (p = {}) => {
 /* ============================== GÓI TIN / SÓNG ============================== */
 // toạ độ `from`, `to` là toạ độ thế giới (mét); đặt đồ vật tại [0,0,0]. `progress` 0..1 (track được) hoặc `loop` (giây mỗi chu kỳ).
 PROPS.packet = (p = {}) => {
+  // gói tin = phong bì luôn quay mặt về camera (sprite, không bị che) + vệt chấm phía sau
   const g = new THREE.Group(), N = p.count ?? 6, col = new THREE.Color(p.color || '#ffd24a'), sz = p.size ?? 0.09, items = [];
-  const body = new THREE.Group(); const m = new THREE.MeshStandardMaterial({color: col, emissive: col, emissiveIntensity: 1.6, roughness: 0.3}); const env = new THREE.Mesh(new THREE.BoxGeometry(sz * 1.3, sz, sz * 0.9), m); body.add(env);
-  const fl = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({color: '#ffffff'})); void fl; const stripe = new THREE.Mesh(new THREE.BoxGeometry(sz * 1.32, sz * 0.08, sz * 0.92), new THREE.MeshBasicMaterial({color: '#7a5a10'})); stripe.position.y = sz * 0.12; body.add(stripe);
-  for (let i = 0; i < N; i++) { const b = body.clone(true); const gl = glow(col, sz * 3.2, i === 0 ? 0.9 : 0.5 * (1 - i / N)); b.add(gl); b.userData.i = i; b.traverse(o => { if (o.isMesh && o.material === m) o.material = m.clone(); }); g.add(b); items.push(b); }
-  const pts = (p.via || []); root_update();
-  function root_update() { }
-  g.userData.update = (q, t) => { let pr = q.progress ?? p.progress; if (pr === undefined) pr = p.loop ? (t / p.loop) % 1 : 0; const A = new THREE.Vector3(...(q.from ?? p.from ?? [0, 0, 0])), B = new THREE.Vector3(...(q.to ?? p.to ?? [1, 0, 0])), arc = p.arc ?? 0.25, vis = q.visible ?? 1;
-    items.forEach((b, i) => { const k = pr - i * (p.gap ?? 0.04), on = k > 0 && k < 1 && vis; b.visible = !!on; if (!on) return; const e = k; const pos = A.clone().lerp(B, e); pos.y += Math.sin(e * Math.PI) * arc * A.distanceTo(B); b.position.copy(pos);
-      const nx = A.clone().lerp(B, Math.min(1, e + 0.01)); nx.y += Math.sin(Math.min(1, e + 0.01) * Math.PI) * arc * A.distanceTo(B); b.rotation.set(0.35, t * 1.5, 0); const s = (1 - i / N * 0.6) * Math.min(1, k * 8, (1 - k) * 8); b.scale.setScalar(Math.max(0.01, s)); b.rotation.z += t * 2 * (i ? 0 : 0); }); };
+  const hex = '#' + col.getHexString();
+  const env = cv(160, 120), ex = env.getContext('2d'); ex.fillStyle = 'rgba(0,0,0,.35)'; rrPath(ex, 8, 12, 148, 104, 18); ex.fill(); ex.fillStyle = hex; rrPath(ex, 4, 6, 148, 104, 18); ex.fill();
+  ex.strokeStyle = '#ffffff'; ex.lineWidth = 9; ex.lineJoin = 'round'; ex.beginPath(); ex.moveTo(18, 22); ex.lineTo(78, 66); ex.lineTo(138, 22); ex.stroke(); ex.lineWidth = 5; ex.strokeStyle = 'rgba(255,255,255,.75)'; rrPath(ex, 4, 6, 148, 104, 18); ex.stroke();
+  const envTex = tx(env), dot = cv(64, 64), dx = dot.getContext('2d'); dx.fillStyle = hex; dx.beginPath(); dx.arc(32, 32, 24, 0, TAU); dx.fill(); dx.strokeStyle = '#fff'; dx.lineWidth = 6; dx.stroke(); const dotTex = tx(dot);
+  for (let i = 0; i < N; i++) { const lead = i === 0, sp = new THREE.Sprite(new THREE.SpriteMaterial({map: lead ? envTex : dotTex, transparent: true, depthWrite: false, depthTest: false, toneMapped: false}));
+    sp.renderOrder = 997; sp.userData.base = lead ? [sz * 2.4, sz * 1.8] : [sz * 0.75, sz * 0.75]; const b = new THREE.Group(); b.add(sp); b.userData.sp = sp; g.add(b); items.push(b); }
+  g.userData.update = (q, t) => { let pr = q.progress ?? p.progress; if (pr === undefined) pr = p.loop ? (t / p.loop) % 1 : 0; const A = new THREE.Vector3(...(q.from ?? p.from ?? [0, 0, 0])), B = new THREE.Vector3(...(q.to ?? p.to ?? [1, 0, 0])), arc = p.arc ?? 0.25, L = A.distanceTo(B);
+    items.forEach((b, i) => { const k = pr - i * (p.gap ?? 0.05), on = k > 0 && k < 1; b.visible = on; if (!on) return; const pos = A.clone().lerp(B, k); pos.y += Math.sin(k * Math.PI) * arc * L; b.position.copy(pos);
+      const s = Math.min(1, k * 8, (1 - k) * 8) * (i ? (1 - i / N * 0.7) : 1), [w, h] = b.userData.sp.userData.base; b.userData.sp.scale.set(Math.max(0.001, w * s), Math.max(0.001, h * s), 1); b.userData.sp.material.opacity = i ? 0.85 * (1 - i / N) : 1; }); };
   return g;
 };
 PROPS.wave = (p = {}) => {
   const g = new THREE.Group(), N = p.rings ?? 4, col = p.color || '#38e1ff', rings = [];
-  for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.TorusGeometry(1, 0.035, 8, 64), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0, depthWrite: false})); g.add(m); rings.push(m); }
+  for (let i = 0; i < N; i++) { const m = new THREE.Mesh(new THREE.TorusGeometry(1, p.thick ?? 0.07, 10, 64), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0, depthWrite: false, toneMapped: false})); const halo = new THREE.Mesh(new THREE.TorusGeometry(1, (p.thick ?? 0.07) * 2.6, 8, 64), new THREE.MeshBasicMaterial({color: col, transparent: true, opacity: 0, depthWrite: false, toneMapped: false})); m.add(halo); m.userData.halo = halo; g.add(m); rings.push(m); }
   g.userData.update = (q, t) => { let pr = q.progress ?? p.progress; if (pr === undefined) pr = p.loop ? (t / p.loop) % 1 : 0; const A = new THREE.Vector3(...(q.from ?? p.from ?? [0, 0, 0])), B = new THREE.Vector3(...(q.to ?? p.to ?? [1, 0, 0])), dir = B.clone().sub(A), L = dir.length(), r0 = p.r ?? 0.35, vis = q.visible ?? 1;
-    rings.forEach((m, i) => { const k = pr - i * (p.gap ?? 0.12), on = k > 0 && k < 1 && vis; m.visible = !!on; if (!on) return; m.position.copy(A).addScaledVector(dir, k); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), dir.clone().normalize()); const s = r0 * (0.35 + 0.65 * k) * (p.spread ?? 1); m.scale.set(s, s, s); m.material.opacity = Math.min(1, k * 6, (1 - k) * 3) * 0.9; }); void L; };
+    rings.forEach((m, i) => { const k = pr - i * (p.gap ?? 0.12), on = k > 0 && k < 1 && vis; m.visible = !!on; if (!on) return; m.position.copy(A).addScaledVector(dir, k); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 0, 1), dir.clone().normalize()); const s = r0 * (0.35 + 0.65 * k) * (p.spread ?? 1); m.scale.set(s, s, s); m.material.opacity = Math.min(1, k * 6, (1 - k) * 3) * 0.95; m.userData.halo.material.opacity = m.material.opacity * 0.22; }); void L; };
   return g;
 };
 

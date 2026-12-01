@@ -7,7 +7,7 @@ import {mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 import {buildRobo} from './robo3d.js';
 import {PROPS} from './props3d.js';
 
-const W = window.__W, H = window.__H;
+const W = window.__W, H = window.__H, FULL = H > 1000;
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
 renderer.setPixelRatio(1); renderer.setSize(W, H);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -208,12 +208,16 @@ function overlay(T, shot, t) {
   let h = '';
   const cue = S.captionItems.find(c => T >= c.start && T < c.end); if (cue) h += `<div class="cap">${captionHTML(cue.text)}</div>`;
   for (const e of shot.texts || []) { if (t < (e.from ?? 0) || (e.to !== undefined && t >= e.to)) continue; const a = Math.min(1, (t - (e.from ?? 0)) / 0.3) * (e.to !== undefined ? Math.min(1, (e.to - t) / 0.3) : 1);
-    if (e.type === 'label') { const v = new THREE.Vector3(...e.at).project(camera); if (v.z > 1) continue; h += `<div class="lbl" style="left:${(v.x + 1) / 2 * W}px;top:${(1 - v.y) / 2 * H}px;opacity:${a}">${esc(e.text)}</div>`; }
-    else if (e.type === 'title') h += `<div class="ttl" style="opacity:${a};top:${e.y ?? 40}px">${e.kicker ? `<i>${esc(e.kicker)}</i>` : ''}<b>${esc(e.text)}</b></div>`;
+    if (e.type === 'label') { const v = new THREE.Vector3(...e.at).project(camera); if (v.z > 1) continue; const pop = FULL ? `--s:${(0.75 + 0.25 * Math.min(1, (t - (e.from ?? 0)) / 0.18)).toFixed(3)};` : '';
+      h += `<div class="lbl${e.hot ? ' hot' : ''}" style="${pop}left:${(v.x + 1) / 2 * W}px;top:${(1 - v.y) / 2 * H}px;opacity:${a}">${esc(e.text)}</div>`; }
+    else if (e.type === 'title') h += `<div class="ttl" style="opacity:${a};top:${e.y ?? (FULL ? 170 : 40)}px">${e.kicker ? `<i>${esc(e.kicker)}</i>` : ''}<b>${esc(e.text)}</b></div>`;
     else if (e.type === 'note') h += `<div class="note" style="opacity:${a * 0.85}">${esc(e.text)}</div>`;
     else if (e.type === 'credit') h += `<div class="credit">${esc(e.text)}</div>`; }
   if (S.watermark) h += `<div class="wm">${esc(S.watermark)}</div>`;
   ov.innerHTML = h;
+  // layout full: đẩy nhãn vào vùng an toàn 9:16 (lề trái 40px, chừa cột nút bên phải ~16%, không lên dải tiêu đề trên cùng); mũi nhọn vẫn chỉ đúng điểm 3D
+  if (FULL) for (const el of ov.querySelectorAll('.lbl')) { const r = el.getBoundingClientRect(), lo = 40, hi = W * 0.84; let dx = 0;
+    if (r.right > hi) dx = hi - r.right; if (r.left + dx < lo) dx = lo - r.left; if (dx) { el.style.left = (parseFloat(el.style.left) + dx) + 'px'; el.style.setProperty('--ax', Math.max(-r.width / 2 + 14, Math.min(r.width / 2 - 14, -dx)) + 'px'); } }
 }
 
 window.__setup = (scn) => { S = scn; };

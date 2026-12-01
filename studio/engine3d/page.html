@@ -17,8 +17,17 @@ html,body{margin:0;background:#000;overflow:hidden}
 .note{position:absolute;left:2%;bottom:1.5%;font-family:Bld;font-size:calc(var(--h)*0.026);color:#fff;text-shadow:0 1px 3px #000}
 .credit{position:absolute;left:2%;top:2%;font-family:Bld;font-size:calc(var(--h)*0.024);color:rgba(255,255,255,.85);text-shadow:0 1px 3px #000}
 .wm{position:absolute;right:3%;bottom:20%;font-family:Itl;font-size:calc(var(--h)*0.04);color:rgba(255,255,255,.35)}
+/* layout "full" 1080x1920: chữ theo đơn vị --u (không phóng theo chiều cao 1920), phụ đề nâng lên trên vùng giao diện TikTok (15% dưới) */
+html.full .cap{bottom:calc(var(--h)*0.255);font-size:calc(var(--u)*0.072);-webkit-text-stroke:calc(var(--u)*0.013) #000}
+html.full .lbl{font-size:calc(var(--u)*0.046);padding:.3em .6em;border-radius:10px;transform:translate(-50%,-120%) scale(var(--s,1));transform-origin:50% 130%}
+html.full .lbl:after{left:calc(50% + var(--ax,0px))}
+html.full .lbl.hot{background:#FFE14D}
+html.full .ttl{-webkit-text-stroke:calc(var(--u)*0.012) #000}
+html.full .ttl i{font-size:calc(var(--u)*0.05)}
+html.full .ttl b{font-size:calc(var(--u)*0.105)}
+html.full .note{left:5%;bottom:auto;top:calc(var(--h)*0.80);font-size:calc(var(--u)*0.03)}
 </style>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
 </head><body><div id="stage"></div><div id="overlay"></div>
-<script>const q=new URLSearchParams(location.search);window.__W=+q.get('w');window.__H=+q.get('h');document.documentElement.style.setProperty('--w',__W+'px');document.documentElement.style.setProperty('--h',__H+'px');</script>
+<script>const q=new URLSearchParams(location.search);window.__W=+q.get('w');window.__H=+q.get('h');document.documentElement.style.setProperty('--w',__W+'px');document.documentElement.style.setProperty('--h',__H+'px');document.documentElement.style.setProperty('--u',(__H>1000?1100:__H)+'px');if(__H>1000)document.documentElement.classList.add('full');</script>
 <script type="module" src="/lib3d.js"></script></body></html>

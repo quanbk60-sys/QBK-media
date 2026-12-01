@@ -1,7 +1,7 @@
 {
   "slug": "esp32-robot-3d",
-  "stage": "long-tieng-xong",
-  "next": "dao-dien (dung engine3d)",
+  "stage": "dao-dien-dang-do",
+  "next": "dao-dien: chỉnh tiếp scene3d.json (build_scene3d.py) rồi render bản cuối; đã có bản phác sketch và c1–c3 (không commit). Người dùng dừng 01/12/2026.",
   "tts": {
     "model": "gemini-3.8-flash-tts",
     "voice": "Bodi",
