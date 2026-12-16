@@ -4,6 +4,8 @@ import * as THREE from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 import {mergeVertices} from 'three/addons/utils/BufferGeometryUtils.js';
 import {makeActor, evalMove, shake, resolveLook, createPost, makeSky} from './cine3d.js';
+import {promoLib} from './promo.js';
+import {uiHTML, bgHTML} from './ui.js';
 
 const W = window.__W, H = window.__H;
 const renderer = new THREE.WebGLRenderer({antialias: true, preserveDrawingBuffer: true});
@@ -210,36 +212,51 @@ const LIB = {
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3)); return new THREE.Points(g, new THREE.PointsMaterial({color: '#ffffff', size: 1.4, sizeAttenuation: false, transparent: true, opacity: 0.9})); },
   moon(p) { const m = new THREE.Mesh(new THREE.SphereGeometry(6, 32, 16), new THREE.MeshBasicMaterial({color: '#f4f1e0'})); m.position.set(...(p.at || [-60, 70, -200])); return m; },
 };
+const IMGS = new Map(); // ảnh của cảnh (đường dẫn tương đối với scene3d.json), nạp sẵn trong __setup
+Object.assign(LIB, promoLib(THREE, {canvasTex, shadow, image: src => IMGS.get(src)}));
 
 // ---------- sky + light per "time" ----------
-const SKY = {day: ['#8fb8de', '#e6eef4', '#fff6e8', 3.2, [8, 12, 6]], dusk: ['#3b4a7a', '#e59a6a', '#ffb07a', 2.0, [10, 4, -4]], night: ['#04070f', '#0b1a33', '#9fb4ff', 0.35, [-6, 10, -8]], studio: ['#d9d5ce', '#f2efea', '#ffffff', 2.6, [5, 10, 7]]};
+const SKY = {day: ['#8fb8de', '#e6eef4', '#fff6e8', 3.2, [8, 12, 6]], dusk: ['#3b4a7a', '#e59a6a', '#ffb07a', 2.0, [10, 4, -4]], night: ['#04070f', '#0b1a33', '#9fb4ff', 0.35, [-6, 10, -8]], studio: ['#d9d5ce', '#f2efea', '#ffffff', 2.6, [5, 10, 7]], stage: ['#0d0b12', '#17121d', '#fff4e6', 0.7, [4, 10, 8]]};
 let scene, camera, sun, hemi, objs = [], cur = null, S = null, post = null, LOOK = null, frameNo = 0;
 const skyEnv = new Map(); // time -> PMREM env map baked from the physical sky
 function skyTex(top, bottom) { return canvasTex(2, 256, (c, w, h) => { const g = c.createLinearGradient(0, 0, 0, h); g.addColorStop(0, top); g.addColorStop(1, bottom); c.fillStyle = g; c.fillRect(0, 0, w, h); }); }
 function build(shot) {
   scene = new THREE.Scene(); scene.environment = ENV; objs = [];
-  scene.environmentIntensity = {day: 1, dusk: 0.55, night: 0.12, studio: 1}[shot.time || S.time || 'day'];
+  scene.environmentIntensity = {day: 1, dusk: 0.55, night: 0.12, studio: 1, stage: 0.18}[shot.time || S.time || 'day'];
   const time = shot.time || S.time || 'day', [top, bottom, sunCol, sunI, sunPos] = SKY[time];
   scene.background = skyTex(top, bottom); scene.fog = new THREE.Fog(bottom, shot.fogNear ?? 25, shot.fogFar ?? 90);
   // with post-processing a texture background is drawn as a quad that AO/DOF passes mistake for geometry: use a sky dome instead
   if (LOOK && !(LOOK.sky && (time === 'day' || time === 'dusk'))) { scene.background = null; scene.add(new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), new THREE.MeshBasicMaterial({map: skyTex(top, bottom), side: THREE.BackSide, fog: false, depthWrite: false}))); }
-  hemi = new THREE.HemisphereLight(top, '#6b5a44', time === 'night' ? 0.25 : 0.9); scene.add(hemi);
+  hemi = new THREE.HemisphereLight(top, '#6b5a44', time === 'night' ? 0.25 : time === 'stage' ? 0.15 : 0.9); scene.add(hemi);
   sun = new THREE.DirectionalLight(sunCol, sunI); sun.position.set(...sunPos).multiplyScalar(3); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.radius = 4; sun.shadow.bias = -0.0004;
   const sc = sun.shadow.camera; sc.left = sc.bottom = -14; sc.right = sc.top = 14; sc.near = 1; sc.far = 120; scene.add(sun);
-  renderer.toneMappingExposure = {day: 1, dusk: 0.95, night: 0.7, studio: 1.05}[time] * (shot.exposure ?? S.exposure ?? 1);
+  renderer.toneMappingExposure = {day: 1, dusk: 0.95, night: 0.7, studio: 1.05, stage: 1}[time] * (shot.exposure ?? S.exposure ?? 1);
   if (LOOK?.sky && (time === 'day' || time === 'dusk')) { // physical sky + matching reflections
     scene.background = null; scene.add(makeSky(time, sunPos));
     if (!skyEnv.has(time)) { const sc = new THREE.Scene(); sc.add(makeSky(time, sunPos)); skyEnv.set(time, pmrem.fromScene(sc, 0, 1, 2000).texture); }
     scene.environment = skyEnv.get(time); scene.environmentIntensity = time === 'day' ? 0.5 : 0.4; hemi.intensity *= 0.45; sun.intensity *= 0.85;
     renderer.toneMappingExposure *= 0.8;
     scene.fog = new THREE.Fog(time === 'day' ? '#c4d3e0' : '#d9a988', shot.fogNear ?? 30, shot.fogFar ?? 140); }
+  if ((shot.fog ?? S.fog) === false) scene.fog = null;
   camera = new THREE.PerspectiveCamera(shot.fov || 40, W / H, 0.05, LOOK ? 2000 : 600);
   const standIn = shot.standIn || S.standIn;
   for (const o of [...(S.sets?.[shot.set] || []), ...(shot.objects || [])]) {
     const fn = LIB[o.type]; if (!fn) throw new Error('engine3d: không có đồ vật "' + o.type + '"');
     const m = fn(o.type === 'actor' && standIn && !o.keepBody ? {...o, body: standIn} : o); m.userData.spec = o; if (o.at) m.position.set(...o.at); if (o.rot) m.rotation.set(...o.rot.map(d => d * Math.PI / 180)); if (o.scale) m.scale.setScalar(o.scale);
+    m.userData.base = {p: m.position.clone(), r: m.rotation.clone(), s: m.scale.x};
     scene.add(m); objs.push(m);
   }
+}
+// chuyển động chung cho mọi đồ vật: float (nhấp nhô), spin (độ/giây), sway (lắc, độ), pulse (phồng theo phách nhạc), enter (giây bật ra)
+const backOut = k => { const c = 1.70158; k = Math.max(0, Math.min(1, k)) - 1; return 1 + (c + 1) * k * k * k + c * k * k; };
+function beatEnv(T) { const b = S.beat; if (!b) return 0; const spb = 60 / (b.bpm || 120), x = T - (b.offset || 0); return x < 0 ? 0 : Math.exp(-(x % spb) * 9); }
+function motion(m, sp, t, T) {
+  if (sp.float) { const f = typeof sp.float === 'number' ? {amp: sp.float} : sp.float; m.position.y += f.amp * Math.sin(T * (f.speed ?? 1) * Math.PI * 2 * 0.5 + (f.phase ?? 0)); }
+  if (sp.spin) m.rotation.y += sp.spin * t * Math.PI / 180;
+  if (sp.sway) m.rotation.y += sp.sway * Math.sin(T * 0.9) * Math.PI / 180;
+  let k = 1; if (sp.pulse) k *= 1 + sp.pulse * beatEnv(T);
+  if (sp.enter !== undefined) { const e = backOut((t - sp.enter) / 0.45); k *= Math.max(0.0001, e); m.visible = t >= sp.enter; }
+  if (k !== 1) m.scale.multiplyScalar(k);
 }
 // ---------- tracks ----------
 const ease = k => k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
@@ -256,8 +273,10 @@ function captionHTML(text) { const words = text.toUpperCase().split(' '), bare =
 function overlay(T, shot, t) {
   let h = '';
   const cue = S.captionItems.find(c => T >= c.start && T < c.end); if (cue) h += `<div class="cap">${captionHTML(cue.text)}</div>`;
+  const ctx = {W, H, T, esc, beat: beatEnv, talk, src: p => '/scene/' + p.split('/').map(encodeURIComponent).join('/')};
   for (const e of shot.texts || []) { if (t < (e.from ?? 0) || (e.to !== undefined && t >= e.to)) continue; const a = Math.min(1, (t - (e.from ?? 0)) / 0.3) * (e.to !== undefined ? Math.min(1, (e.to - t) / 0.3) : 1);
-    if (e.type === 'label') { const at = e.on ? objPos(e.on, (e.above ?? 0.35) + (objs.find(m => m.userData.spec.id === e.on)?.userData.actor?.h ?? 1)) : e.at; if (!at) continue; const v = new THREE.Vector3(...at).project(camera); if (v.z > 1) continue; h += `<div class="lbl" style="left:${(v.x + 1) / 2 * W}px;top:${(1 - v.y) / 2 * H}px;opacity:${a}">${esc(e.text)}</div>`; }
+    const u = uiHTML(e, t, a, ctx); if (u !== null) { h += u; continue; }
+    if (e.type === 'label') { if (shot.bg) continue; const at = e.on ? objPos(e.on, (e.above ?? 0.35) + (objs.find(m => m.userData.spec.id === e.on)?.userData.actor?.h ?? 1)) : e.at; if (!at) continue; const v = new THREE.Vector3(...at).project(camera); if (v.z > 1) continue; h += `<div class="lbl" style="left:${(v.x + 1) / 2 * W}px;top:${(1 - v.y) / 2 * H}px;opacity:${a}">${esc(e.text)}</div>`; }
     else if (e.type === 'title') h += `<div class="ttl" style="opacity:${a};top:${e.y ?? 40}px">${e.kicker ? `<i>${esc(e.kicker)}</i>` : ''}<b>${esc(e.text)}</b></div>`;
     else if (e.type === 'note') h += `<div class="note" style="opacity:${a * 0.85}">${esc(e.text)}</div>`;
     else if (e.type === 'credit') h += `<div class="credit">${esc(e.text)}</div>`; }
@@ -270,15 +289,33 @@ function objPos(id, dy = 0) { const m = objs.find(o => o.userData.spec.id === id
 // step keys (strings like act): value of the last key with t <= now
 function step(keys, t, key) { let v; for (const k of keys || []) if (k[key] !== undefined && k.t <= t) v = k[key]; return v; }
 
-window.__setup = (scn) => { S = scn; LOOK = resolveLook(S.look); if (LOOK) post = createPost(renderer, W, H, LOOK); };
-window.__frame = (T) => {
+// độ mở miệng của người dẫn chuyện: theo âm lượng giọng đọc (talkEnv do render3d tính), không có thì theo phụ đề
+function talk(T) {
+  const flap = 0.55 + 0.45 * Math.abs(Math.sin(T * 17));
+  if (S.talkEnv) return (S.talkEnv[Math.floor(T * S.fps)] || 0) * flap;
+  return S.captionItems.some(c => T >= c.start && T < c.end) ? 0.85 * flap : 0;
+}
+window.__setup = async (scn) => { S = scn; LOOK = resolveLook(S.look); if (LOOK) post = createPost(renderer, W, H, LOOK);
+  if (S.theme) document.body.classList.add('t-' + S.theme);
+  await Promise.all(['Blk', 'Bld', 'Itl'].map(f => document.fonts.load(`40px ${f}`)));
+  const srcs = new Set(); for (const o of [...Object.values(S.sets || {}).flat(), ...S.shots.flatMap(s => [...(s.objects || []), ...(s.texts || [])])]) if (o.src) srcs.add(o.src);
+  await Promise.all([...srcs].map(src => new Promise((ok, no) => { const im = new Image(); im.onload = () => { IMGS.set(src, im); ok(); }; im.onerror = () => no(new Error('engine3d: không mở được ảnh ' + src)); im.src = '/scene/' + src.split('/').map(encodeURIComponent).join('/'); })));
+};
+const stage = document.getElementById('stage'), bgl = document.getElementById('bgl');
+window.__frame = async (T) => {
   const shot = S.shots.find(s => T >= s.start && T < s.end) || S.shots.at(-1), t = T - shot.start;
+  if (shot.bg) { // cảnh phẳng (chibi dẫn chuyện): nền CSS, không dựng 3D nên rất nhanh
+    stage.style.display = 'none'; bgl.innerHTML = bgHTML(shot.bg, T); overlay(T, shot, t); cur = null;
+    const imgs = ov.querySelectorAll('img'); if (imgs.length) await Promise.all([...imgs].map(i => i.decode().catch(() => {}))); return; }
+  stage.style.display = ''; if (bgl.innerHTML) bgl.innerHTML = '';
   if (cur !== shot) { build(shot); cur = shot; }
-  for (const m of objs) { const sp = m.userData.spec, tr = sp.track; const q = {act: sp.act};
+  for (const m of objs) { const sp = m.userData.spec, tr = sp.track, b = m.userData.base; const q = {act: sp.act};
+    m.position.copy(b.p); m.rotation.copy(b.r); m.scale.setScalar(b.s);
     if (tr) { const p = sample(tr, t, 'at'); if (p) m.position.set(...p); const r = sample(tr, t, 'rot'); if (r) m.rotation.set(...r.map(d => d * Math.PI / 180)); const s = sample(tr, t, 'scale'); if (s !== undefined) m.scale.setScalar(s);
       for (const k of ['water', 'level', 'freeze', 'grow', 'on', 'flow', 'face']) { const v = sample(tr, t, k); if (v !== undefined) q[k] = v; } const vis = sample(tr, t, 'visible'); if (vis !== undefined) m.visible = vis > 0.5;
       const a = step(tr, t, 'act'); if (a !== undefined) q.act = a;
       if (sp.type === 'actor' && p) { const p0 = sample(tr, t - 0.04, 'at'), p1 = sample(tr, t + 0.04, 'at'); q.vx = (p1[0] - p0[0]) / 0.08; q.vz = (p1[2] - p0[2]) / 0.08; q.speed = Math.hypot(q.vx, q.vz); } }
+    motion(m, sp, t, T);
     m.traverse(o => o.userData.update?.(q, T));
   }
   // camera: preset move (shot.move) or keyframes (shot.camera); optional handheld shake
@@ -288,5 +325,6 @@ window.__frame = (T) => {
   const sh = shake(T, shot.shake ?? shot.move?.shake ?? 0); if (sh) { camera.position.x += sh.p[0]; camera.position.y += sh.p[1]; camera.position.z += sh.p[2]; camera.rotateX(sh.r[0] * Math.PI / 180); camera.rotateY(sh.r[1] * Math.PI / 180); camera.rotateZ(sh.r[2] * Math.PI / 180); }
   if (post) { const fd = shot.focus !== undefined ? shot.focus : camera.position.distanceTo(tgt); post.render(scene, camera, frameNo++, fd); } else renderer.render(scene, camera);
   overlay(T, shot, t);
+  const imgs = ov.querySelectorAll('img'); if (imgs.length) await Promise.all([...imgs].map(i => i.decode().catch(() => {})));
 };
 window.__ready = true;

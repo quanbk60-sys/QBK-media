@@ -245,7 +245,7 @@ export function createPost(renderer, W, H, L) {
   let ao = null, dof = null;
   if (L.ao) { ao = new GTAOPass(new THREE.Scene(), new THREE.PerspectiveCamera(), W, H); ao.output = GTAOPass.OUTPUT.Default; ao.blendIntensity = L.aoIntensity ?? 0.85; ao.updateGtaoMaterial({radius: L.aoRadius ?? 0.45, distanceFallOff: 1, thickness: 1, scale: 1}); composer.addPass(ao); }
   if (L.dof) { dof = new BokehPass(new THREE.Scene(), new THREE.PerspectiveCamera(), {focus: 6, aperture: L.aperture, maxblur: L.maxblur}); composer.addPass(dof); }
-  if (L.bloom) composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), L.bloomStrength, 0.5, 0.88));
+  if (L.bloom) composer.addPass(new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), L.bloomStrength, 0.5, L.bloomThreshold ?? 0.88));
   composer.addPass(new OutputPass());
   const grade = new ShaderPass(GradeShader), g = GRADES[L.grade] || GRADES['teal-orange'];
   grade.uniforms.uShadow.value.set(...g.shadow); grade.uniforms.uHigh.value.set(...g.high); grade.uniforms.uSat.value = g.sat; grade.uniforms.uContrast.value = g.contrast;

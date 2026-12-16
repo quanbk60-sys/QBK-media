@@ -93,3 +93,52 @@ node render3d.mjs examples/dien-anh-3d-demo.json                         # bản
 - Tùy chỉnh: `{"preset": "cinematic", "grade": "teal-orange" | "warm" | "cool" | "neutral" | "bleach", "grain": 0.035, "vignette": 0.32, "aperture": 0.0025, "maxblur": 0.008, "ao": true, "dof": true, "bloom": true}`. `exposure` (scene hoặc shot) nhân độ sáng.
 - Vật liệu mới: `asphalt`, `concrete`, `brick`, `marble`, `glass`, `rubber`. Đồ vật mới: `road` (đường nhựa có vạch, vỉa hè), `building` (mặt tiền có cửa sổ, `lit: true` sáng đèn ban đêm), `lamp` (đèn đường có ánh sáng thật, `on`), `bench`, `crate`.
 - Thời gian dựng: khoảng 3 s máy cho mỗi khung 1080×1920 (demo 12 giây mất 16 phút). Video 60 giây (1.800 khung) mất khoảng 80–90 phút, `cinematic-fast` khoảng 40 phút. Nên phác trước bằng `--fps 2`.
+
+## Quảng cáo sản phẩm 2.5D (`"style": "quang-cao-25d"`)
+Sân khấu tối, đèn rọi, sản phẩm nổi giữa màn hình, chữ số khổng lồ phía sau, giao diện giá và voucher, hình nhảy theo phách nhạc. Mặc định: 9:16 toàn màn, `time: "stage"`, không sương mù, `look` cinematic-fast tông ấm, `theme: "promo"` (từ khóa vàng). Thẻ mẫu `studio/references/quang-cao-25d/card.md`, phim mẫu `examples/quang-cao-25d-demo.json`.
+
+Đồ vật (`promo.js`):
+| `type` | Mô tả | Tham số chính |
+|---|---|---|
+| `backdrop` | phông cong liền sàn | `color`, `glossy` |
+| `spot` | đèn rọi + vệt sáng hình nón | `at`, `target`, `color`, `intensity` (140), `angle` (độ), `beam` (độ đậm vệt, `false` để tắt) |
+| `podium` | bục tròn viền vàng | `r`, `h`, `color` |
+| `ring` | vòng neon | `r`, `color`, `glow` |
+| `bottle` / `jar` / `pack` | chai, hũ, hộp có nhãn chữ | `brand`, `label`, `small`, `color`, `cap`, `accent` |
+| `product` | ảnh sản phẩm thật (PNG nền trong, đường dẫn tương đối với scene3d.json) | `src`, `h` |
+| `phone` | điện thoại hiện gian hàng | `screen: {shop, title, price, old, voucher, button, color}` |
+| `text3d` | chữ khổng lồ trong cảnh | `text` (phần sau `|` tô `accent`), `size`, `color`, `outline` |
+| `sparkles` | hạt lấp lánh | `n`, `area`, `color` |
+
+Chuyển động dùng được cho mọi đồ vật: `float` (số mét hoặc `{amp, speed}`), `sway` (độ), `spin` (độ/giây), `enter` (giây bật ra trong cảnh), `pulse` (tỉ lệ phồng mỗi phách nhạc, cần `beat` hoặc `music.synth`).
+
+Thời gian dựng: khoảng 1,3 s máy mỗi khung (demo 12 giây mất 8 phút).
+
+Nhạc: `"music": {"synth": {"bpm": 120, "mood": "hype"}}` tạo nhạc nền không bản quyền (`beat.mjs`, `hype` hoặc `chill`) và đặt luôn `beat` cho hình. Âm lượng mặc định 0,8 khi không có giọng đọc, 0,3 khi có.
+
+## Chibi dẫn chuyện (`"style": "chibi-dan-chuyen"`)
+Cảnh phẳng: ghi `"bg"` trong shot thì engine không dựng 3D, chỉ vẽ nền và lớp giao diện, rất nhanh (12 s video khoảng 30 s máy). Nền: `navy`, `orange`, `cream`, `promo`, `blush`. `theme: "chibi"` (từ khóa cam, phụ đề ở khoảng 52% chiều cao). Thẻ mẫu `studio/references/chibi-dan-chuyen/card.md`, phim mẫu `examples/chibi-dan-chuyen-demo.json`.
+
+Nhân vật Bin (`chibi.js`, SVG vẽ bằng code, nhân vật riêng của QBK): `{"type": "presenter", "x": 0.25, "y": 0.86, "h": 0.27, "outfit": "cam" | "xanh" | "den", "flip": false, "poses": [{"t": 0, "pose": "wave", "expr": "happy"}]}`.
+- `pose`: idle, present, point, wave, think, thumbs, shrug, cheer, surprise.
+- `expr`: happy, smile, surprise, think, wink, worry, proud.
+- Miệng mấp máy theo âm lượng giọng đọc (`narration.path`), không có giọng thì theo phụ đề. `"talk": false` để im.
+
+## Lớp giao diện (`shot.texts`, dùng cho mọi phong cách engine3d)
+Vị trí `x`, `y` tính theo tỉ lệ màn hình (0..1). `from`, `to` (giây trong cảnh) để hiện và ẩn. Trong chữ, `*từ*` tô màu nhấn, `|` xuống dòng.
+| `type` | Dùng cho | Tham số |
+|---|---|---|
+| `headline` | tiêu đề lớn | `text`, `kicker` (nhãn nhỏ phía trên), `sub`, `size` (`sm`, `xl`), `y` |
+| `price` | giá | `old`, `now`, `unit`, `tag`, `y` |
+| `badge` | tem tròn răng cưa | `text`, `x`, `y`, `size`, `color`, `fs` |
+| `vouchers` | thẻ voucher trượt vào | `items: [{value, title, note, button}]`, `every`, `y` |
+| `toggle` | công tắc bật lên | `text`, `at` (giây bật), `color`, `y` |
+| `cta` | nút kêu gọi có sóng chạm, đập theo phách | `text`, `y` |
+| `window` | cửa sổ ứng dụng, các dòng hiện dần có dấu tích | `title`, `items`, `every`, `check`, `y` |
+| `card` | thẻ ảnh | `src` (ảnh tương đối với scene3d.json) hoặc `placeholder`, `caption`, `w`, `ph`, `tilt`, `y` |
+| `chips` | nhãn tính năng | `items`, `every`, `y` |
+| `burst` | chữ nổ kiểu truyện tranh | `text`, `x`, `y`, `size`, `color`, `fs` |
+| `progress` | thanh bước ở đỉnh | `steps`, `current`, `dur` |
+| `presenter` | nhân vật chibi | như trên |
+| `bubble` | bong bóng lời thoại | `text`, `x`, `y`, `tail` (`left`, `right`, `bottom`) |
+| `stepnum` | số bước lớn + nhãn | `n`, `text`, `y` |

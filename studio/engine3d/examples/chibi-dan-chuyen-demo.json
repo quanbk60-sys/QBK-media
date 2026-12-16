@@ -1,0 +1,210 @@
+{
+ "style": "chibi-dan-chuyen",
+ "fps": 30,
+ "captions": {
+  "lead": 0,
+  "items": [
+   {
+    "start": 0.4,
+    "end": 1.9,
+    "text": "Xin chào các bạn"
+   },
+   {
+    "start": 2.0,
+    "end": 3.8,
+    "text": "Mình là *Bin* đây"
+   },
+   {
+    "start": 4.2,
+    "end": 6.2,
+    "text": "Chỉ cần *bốn bước*"
+   },
+   {
+    "start": 6.3,
+    "end": 8.2,
+    "text": "Là có *video* rồi"
+   },
+   {
+    "start": 8.6,
+    "end": 10.2,
+    "text": "Vẽ bằng *code*"
+   },
+   {
+    "start": 10.3,
+    "end": 11.8,
+    "text": "Lại *miễn phí* nữa"
+   }
+  ]
+ },
+ "music": {
+  "synth": {
+   "bpm": 96,
+   "mood": "chill"
+  }
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 4,
+   "bg": "navy",
+   "texts": [
+    {
+     "type": "progress",
+     "steps": 3,
+     "current": 1,
+     "dur": 4
+    },
+    {
+     "type": "headline",
+     "kicker": "Mẹo hay",
+     "text": "Làm video|bằng *code*",
+     "sub": "Không cần quay, không cần vẽ tay",
+     "y": 0.1,
+     "from": 0.2
+    },
+    {
+     "type": "card",
+     "placeholder": "ẢNH MINH HỌA",
+     "y": 0.315,
+     "w": 0.5,
+     "ph": 0.3,
+     "from": 0.6
+    },
+    {
+     "type": "presenter",
+     "x": 0.25,
+     "poses": [
+      {
+       "t": 0,
+       "pose": "wave",
+       "expr": "happy"
+      },
+      {
+       "t": 2.2,
+       "pose": "present",
+       "expr": "smile"
+      }
+     ]
+    },
+    {
+     "type": "bubble",
+     "text": "Chào! Mình là *Bin*",
+     "x": 0.66,
+     "y": 0.67,
+     "from": 0.5,
+     "to": 3.8
+    }
+   ]
+  },
+  {
+   "start": 4,
+   "end": 8.5,
+   "bg": "navy",
+   "texts": [
+    {
+     "type": "progress",
+     "steps": 3,
+     "current": 2,
+     "dur": 4.5
+    },
+    {
+     "type": "window",
+     "title": "ke-hoach-video.txt",
+     "y": 0.12,
+     "every": 0.75,
+     "items": [
+      "Viết *kịch bản*",
+      "Thu *giọng đọc*",
+      "Dựng *hình bằng code*",
+      "Xuất *video 9:16*"
+     ]
+    },
+    {
+     "type": "presenter",
+     "x": 0.25,
+     "enter": false,
+     "poses": [
+      {
+       "t": 0,
+       "pose": "point",
+       "expr": "smile"
+      },
+      {
+       "t": 2.4,
+       "pose": "think",
+       "expr": "think"
+      },
+      {
+       "t": 3.6,
+       "pose": "thumbs",
+       "expr": "wink"
+      }
+     ]
+    },
+    {
+     "type": "toggle",
+     "text": "Tự động phụ đề",
+     "y": 0.43,
+     "from": 3.2,
+     "at": 3.7
+    }
+   ]
+  },
+  {
+   "start": 8.5,
+   "end": 12,
+   "bg": "navy",
+   "texts": [
+    {
+     "type": "progress",
+     "steps": 3,
+     "current": 3,
+     "dur": 3.5
+    },
+    {
+     "type": "stepnum",
+     "n": 3,
+     "text": "Xong rồi,|*đăng thôi!*",
+     "y": 0.12
+    },
+    {
+     "type": "chips",
+     "items": [
+      "Nhanh",
+      "Miễn phí",
+      "Không giới hạn",
+      "Cử động được"
+     ],
+     "y": 0.3,
+     "from": 0.3
+    },
+    {
+     "type": "burst",
+     "text": "Wow!",
+     "x": 0.76,
+     "y": 0.64,
+     "size": 0.34,
+     "from": 1.0,
+     "fs": 0.19
+    },
+    {
+     "type": "presenter",
+     "x": 0.27,
+     "enter": false,
+     "poses": [
+      {
+       "t": 0,
+       "pose": "cheer",
+       "expr": "happy"
+      },
+      {
+       "t": 2,
+       "pose": "present",
+       "expr": "proud"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

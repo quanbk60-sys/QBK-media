@@ -273,7 +273,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       <div class="tiles two"><button class="btn" data-animfb="${esc(v.id)}">Gửi góp ý</button><button class="btn ok" data-animok="${esc(v.id)}">Duyệt, bắt đầu quay</button></div></details>`;
   // Dự toán thời gian: số phút của từng bước STEPS theo phong cách, ước lượng từ các video đã làm (mốc 45 giây).
   // Đoàn phim có thể ghi đè bảng bằng app/stats.etaMinutes[style]; ghi videos/<id>.stageStartedAt (lúc bắt đầu bước hiện tại) và .eta (giờ dự kiến xong, ISO) thì app dùng số đó.
-  const ETA_MIN = { storyboard: [8, 4, 10, 5], "ve-tinh": [8, 4, 20, 5], "thi-nghiem": [8, 4, 25, 5], "dien-anh-3d": [8, 4, 70, 5], _: [8, 4, 15, 5] };
+  const ETA_MIN = { storyboard: [8, 4, 10, 5], "ve-tinh": [8, 4, 20, 5], "thi-nghiem": [8, 4, 25, 5], "dien-anh-3d": [8, 4, 70, 5], "quang-cao-25d": [8, 4, 30, 5], "chibi-dan-chuyen": [8, 4, 5, 5], _: [8, 4, 15, 5] };
   const ETA_SCALE = [0, 0.5, 1, 0]; // bước nào dài ra theo độ dài phim
   const etaTable = (style, len) => { const base = S.stats?.etaMinutes?.[style] || ETA_MIN[style] || ETA_MIN._, k = (+len || 45) / 45;
     return STEPS.map((_, i) => Math.round((base[i] || 0) * (1 + (k - 1) * ETA_SCALE[i]))); };
