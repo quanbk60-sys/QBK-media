@@ -6,6 +6,22 @@
 - Ảnh khung: `contact.png`, `frames/`.
 - Phong cách engine: **`quang-cao-25d`** (engine3d). Phim mẫu `studio/engine3d/examples/quang-cao-25d-demo.json`.
 
+## Trình tự đoạn quảng cáo của mẫu (giây 7 đến 36)
+Đoạn quảng cáo của mẫu có 9 nhịp:
+1. Cận cảnh từng bên tai nghe trên nền đen, vệt sáng xanh lướt ngang.
+2. Hộp đóng nắp dưới đèn rọi, "01.01" khổng lồ xám có chấm đỏ sau hộp, "SIÊU SALE ĐẦU NĂM" gõ dần.
+3. Chớp sang phông sáng xám trắng: tên sản phẩm chữ đen rất to, hộp xoay, nắp mở, tai nghe bay lên, "Hộp sạc không dây".
+4. Cận cảnh có tiền cảnh mờ kèm "Âm thanh / chất lượng cao".
+5. Hình bung linh kiện.
+6. Nền xanh đậm có sóng âm, công tắc "Chống ồn" bật thì sóng tắt.
+7. Nền trắng có mảng hồng và xanh ngọc: điện thoại trang shop phóng to dần vào banner "01.01".
+8. "ƯU ĐÃI 01.01" kèm 3 thẻ ưu đãi.
+9. Màn kết nền tối ánh đỏ: số "01.01", sản phẩm, tên, nhãn shop, nút hồng "SĂN DEAL NGAY".
+
+Không có phụ đề, chỉ nhạc và tiếng chuyển cảnh.
+
+**Bài học:** bản đầu QBK dựng thành sân khấu tông cam và bị người dùng chê "khác bản mẫu quá". Mẫu là kiểu **tối giản sang trọng**: nhiều trắng, xám, đen, chỉ nhấn đỏ hồng, chữ đậm sạch. Bản dựng lại theo đúng trình tự trên: `studio/engine3d/examples/quang-cao-toi-gian.json`.
+
 ## Đã có
 - Sân khấu tối, phông cong liền sàn bóng (`backdrop`), đèn rọi có vệt sáng hình nón (`spot`), bục trưng bày (`podium`), vòng neon (`ring`), hạt lấp lánh (`sparkles`).
 - Sản phẩm 3D vẽ bằng code: chai (`bottle`), hũ (`jar`), hộp (`pack`), điện thoại có màn hình gian hàng (`phone`). Ảnh sản phẩm thật của người dùng (PNG nền trong) dựng thành tấm đứng có bóng đổ (`product`, `src`).

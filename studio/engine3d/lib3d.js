@@ -273,7 +273,7 @@ function captionHTML(text) { const words = text.toUpperCase().split(' '), bare =
 function overlay(T, shot, t) {
   let h = '';
   const cue = S.captionItems.find(c => T >= c.start && T < c.end); if (cue) h += `<div class="cap">${captionHTML(cue.text)}</div>`;
-  const ctx = {W, H, T, esc, beat: beatEnv, talk, src: p => '/scene/' + p.split('/').map(encodeURIComponent).join('/')};
+  const ctx = {W, H, T, esc, beat: beatEnv, talk, img: s => IMGS.get(s), src: p => '/scene/' + p.split('/').map(encodeURIComponent).join('/')};
   for (const e of shot.texts || []) { if (t < (e.from ?? 0) || (e.to !== undefined && t >= e.to)) continue; const a = Math.min(1, (t - (e.from ?? 0)) / 0.3) * (e.to !== undefined ? Math.min(1, (e.to - t) / 0.3) : 1);
     const u = uiHTML(e, t, a, ctx); if (u !== null) { h += u; continue; }
     if (e.type === 'label') { if (shot.bg) continue; const at = e.on ? objPos(e.on, (e.above ?? 0.35) + (objs.find(m => m.userData.spec.id === e.on)?.userData.actor?.h ?? 1)) : e.at; if (!at) continue; const v = new THREE.Vector3(...at).project(camera); if (v.z > 1) continue; h += `<div class="lbl" style="left:${(v.x + 1) / 2 * W}px;top:${(1 - v.y) / 2 * H}px;opacity:${a}">${esc(e.text)}</div>`; }

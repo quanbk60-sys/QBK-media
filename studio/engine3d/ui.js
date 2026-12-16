@@ -2,9 +2,10 @@
 // uiHTML(e, t, a, ctx) -> chuỗi HTML hoặc null nếu không phải loại của file này.
 // e: mục trong shot.texts; t: giây trong cảnh; a: độ hiện (0..1, đã tính mờ vào/ra); ctx: {W, H, T, beat(T), talk(T), esc, src(path)}
 import {chibiSVG} from './chibi.js';
+import {adHTML, adBg, AD_BGS} from './adui.js';
 
 export const UI_TYPES = ['headline', 'cta', 'price', 'badge', 'vouchers', 'toggle', 'window', 'card', 'chips', 'burst', 'progress', 'presenter', 'bubble', 'stepnum'];
-export const BGS = ['navy', 'orange', 'cream', 'promo', 'blush'];
+export const BGS = ['navy', 'orange', 'cream', 'promo', 'blush', ...AD_BGS];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
 const backOut = k => { const c = 1.70158; k = clamp(k) - 1; return 1 + (c + 1) * k * k * k + c * k * k; };
@@ -13,6 +14,7 @@ const easeOut = k => 1 - Math.pow(1 - clamp(k), 3);
 const accent = (s, esc) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>').replace(/\|/g, '<br>');
 
 export function bgHTML(name, T) {
+  if (AD_BGS.includes(name)) return adBg(name, T);
   const drift = Math.sin(T * 0.4) * 4;
   switch (name) {
     case 'orange': return `<div class="bg" style="background:radial-gradient(120% 70% at 50% 35%,#ff9a4a 0%,#ff6a1a 55%,#d9480f 100%)"></div><div class="bg dots"></div>`;
@@ -26,6 +28,7 @@ export function bgHTML(name, T) {
 export function uiHTML(e, t, a, ctx) {
   const {W, H, T, esc} = ctx, from = e.from ?? 0, k = t - from, pop = backOut(k / 0.35), ease = easeOut(k / 0.4);
   const px = (v, d) => (v ?? d) * W, py = (v, d) => (v ?? d) * H;
+  const ad = adHTML(e, t, a, ctx); if (ad !== null) return ad;
   switch (e.type) {
     case 'headline': { // tiêu đề lớn 1-2 dòng + dòng phụ
       const y = py(e.y, 0.09);
@@ -54,7 +57,7 @@ export function uiHTML(e, t, a, ctx) {
     }
     case 'toggle': { // dòng cài đặt có công tắc bật lên ở giây `at`
       const y = py(e.y, 0.5), on = clamp((t - (e.at ?? from + 0.6)) / 0.2);
-      return `<div class="tg" style="top:${y}px;opacity:${a};transform:translateX(-50%) scale(${pop})"><span>${esc(e.text || '')}</span><div class="sw" style="background:${on > 0.5 ? (e.color || '#34C759') : '#3a3f4d'}"><div class="kn" style="transform:translateX(${on * 100}%)"></div></div></div>`;
+      return `<div class="tg ${e.compact ? 'cmp' : ''}" style="top:${y}px;opacity:${a};transform:translateX(-50%) scale(${pop})"><span>${esc(e.text || '')}</span><div class="sw" style="background:${on > 0.5 ? (e.color || '#34C759') : '#3a3f4d'}"><div class="kn" style="transform:translateX(${on * 100}%)"></div></div></div>`;
     }
     case 'window': { // cửa sổ ứng dụng: các dòng hiện dần, có dấu tích
       const y = py(e.y, 0.2), gap = e.every ?? 0.6;

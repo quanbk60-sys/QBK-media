@@ -116,6 +116,35 @@ Thời gian dựng: khoảng 1,3 s máy mỗi khung (demo 12 giây mất 8 phút
 
 Nhạc: `"music": {"synth": {"bpm": 120, "mood": "hype"}}` tạo nhạc nền không bản quyền (`beat.mjs`, `hype` hoặc `chill`) và đặt luôn `beat` cho hình. Âm lượng mặc định 0,8 khi không có giọng đọc, 0,3 khi có.
 
+### Kiểu tối giản sang trọng (đúng như video mẫu)
+Đây là cách dựng chính của `quang-cao-25d`, theo sát video mẫu. Mọi shot là cảnh phẳng (`"bg"`), `"theme": "mini"` (dòng "QUẢNG CÁO MINH HỌA" nhỏ giữa đỉnh). Mẫu: `examples/quang-cao-toi-gian.json`. Mẫu này cần ảnh `product.png` (PNG nền trong) đặt cạnh file json: ảnh sản phẩm không lưu trong repo. Dựng 27 s mất khoảng 1 phút.
+
+Trình tự 10 cảnh của mẫu:
+1. Hai cảnh cận từng bên tai nghe trên nền tối, có vệt sáng lướt.
+2. "01.01" khổng lồ có chấm đỏ, hộp đóng nắp trồi lên, dòng "SIÊU SALE ĐẦU NĂM" gõ dần.
+3. Tên sản phẩm, rồi chớp trắng.
+4. Phông sáng: tên sản phẩm to, hộp xoay vào.
+5. Ảnh đầy đủ kèm "Hộp sạc không dây".
+6. Cận cảnh có tiền cảnh mờ kèm "Âm thanh / chất lượng cao".
+7. Nền xanh đậm có sóng âm, công tắc "Chống ồn" bật thì sóng tắt.
+8. Trang shop nền hồng trên điện thoại, kèm "ƯU ĐÃI 01.01" và 3 thẻ ưu đãi.
+9. Màn kết: nền tối ánh đỏ, "01.01", sản phẩm, tên, nút hồng "SĂN DEAL NGAY".
+
+Nền: `dark`, `light`, `deep`, `pink`, `end`. Khối (`adui.js`), đều nhận `keys` [{t, x, y, s, r, o, blur}] để chuyển động:
+| `type` | Mô tả | Tham số |
+|---|---|---|
+| `photo` | ảnh sản phẩm, phóng cận bằng `focus` [fx, fy] (điểm trong ảnh đặt tại x, y) và `s` (bề ngang ảnh so với màn hình) | `src`, `shadow`, `float`, `blur` |
+| `case` | hộp sạc đóng nắp vẽ SVG, `sx` co ngang để giả xoay | `s`, `sx`, `sk` |
+| `bignum` | số khổng lồ xám ánh kim, `"01|01"` thành 01•01 chấm đỏ | `size`, `y` |
+| `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub` | `size`, `color` |
+| `streak` / `flash` / `waves` | vệt sáng, chớp trắng, sóng âm | `dur`, `h` |
+| `shopphone` | điện thoại trang sản phẩm | `src`, `name`, `shop`, `big`, `banner` |
+| `vstack` | thẻ ưu đãi có ô biểu tượng (`ticket`, `truck`, `tag`) | `items` [{icon, color, title, sub}] |
+| `pill` / `btn` | nhãn shop trắng, nút hồng có dòng phụ | `text`, `sub` |
+| `toggle` + `"compact": true` | công tắc dạng viên thuốc | `at` |
+
+Kiểu sân khấu 3D (đèn rọi, bục, chai vẽ bằng code, `examples/quang-cao-25d-demo.json`) vẫn dùng được khi người dùng không có ảnh sản phẩm.
+
 ## Chibi dẫn chuyện (`"style": "chibi-dan-chuyen"`)
 Cảnh phẳng: ghi `"bg"` trong shot thì engine không dựng 3D, chỉ vẽ nền và lớp giao diện, rất nhanh (12 s video khoảng 30 s máy). Nền: `navy`, `orange`, `cream`, `promo`, `blush`. `theme: "chibi"` (từ khóa cam, phụ đề ở khoảng 52% chiều cao). Thẻ mẫu `studio/references/chibi-dan-chuyen/card.md`, phim mẫu `examples/chibi-dan-chuyen-demo.json`.
 
