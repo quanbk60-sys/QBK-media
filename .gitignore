@@ -20,3 +20,5 @@ projects/*/output/final.mp4
 # Ảnh vệ tinh tải lại được bằng satmap.py / bds_build.py
 projects/*/sat/
 projects/*/clips/
+studio/engine3d/examples/output/sketch*
+studio/engine3d/examples/output/.*

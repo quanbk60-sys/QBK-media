@@ -37,6 +37,8 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 
 ## Phong cách phải khác nhau thật (người dùng, 09/11/2026)
 - "Các phong cách giống hệt nhau, chỉ khác nền" là lỗi. Mỗi phong cách có ngữ pháp riêng (nét, cách tô, cách hiện hình, chuyển cảnh, phụ đề), xem SCENE_FORMAT.md, mục "Ngữ pháp phong cách". Đạo diễn còn phải đổi cả bố cục và nhịp cho hợp phong cách.
+- Học mẫu thì xem **từng khung của đoạn cần học** (trích dày, 2 khung mỗi giây) trước khi dựng, rồi dựng đúng trình tự cảnh, bảng màu và kiểu chữ của mẫu. Bản quảng cáo đầu dựng theo ấn tượng chung (sân khấu tông cam) nên bị chê "khác bản mẫu quá". *(Người dùng, 16/12/2026)*
+- Quảng cáo sản phẩm (`quang-cao-25d`) phải dùng **ảnh sản phẩm thật** người dùng gửi (`product` + `src`), không thay bằng đồ vẽ minh họa khi đã có ảnh. Màu sản phẩm giữ đúng như ảnh: không để đèn màu hay chỉnh màu làm ám (hộp trắng thành vàng là lỗi). *(Người dùng, 16/12/2026)*
 - Học từ mẫu 3D thực tế thì dựng bằng `studio/engine3d/`, không thay bằng nét vẽ trên giấy. Video làm đá bản nét vẽ đã bị người dùng chê "khác hoàn toàn mẫu".
 
 ## Vận hành
