@@ -100,7 +100,9 @@ export function promoLib(THREE, h) {
       const g = new THREE.Group(), img = h.image(p.src), H = p.h || 1.6;
       const asp = img ? img.naturalWidth / img.naturalHeight : 0.7, Wd = H * asp;
       let map = null; if (img) { map = new THREE.Texture(img); map.colorSpace = THREE.SRGBColorSpace; map.anisotropy = 8; map.needsUpdate = true; }
-      const plane = new THREE.Mesh(new THREE.PlaneGeometry(Wd, H), new THREE.MeshStandardMaterial({map, color: map ? '#ffffff' : '#bbbbbb', transparent: true, alphaTest: 0.04, roughness: 0.6, side: THREE.DoubleSide}));
+      // ảnh chụp thật đã có ánh sáng sẵn: mặc định giữ nguyên màu ảnh (không để đèn màu sân khấu làm ám), `lit: true` để đèn chiếu lên
+      const mo = {map, color: map ? (p.lit ? '#ffffff' : '#f4f4f4') : '#bbbbbb', transparent: true, alphaTest: 0.04, side: THREE.DoubleSide};
+      const plane = new THREE.Mesh(new THREE.PlaneGeometry(Wd, H), p.lit ? new THREE.MeshStandardMaterial({...mo, roughness: 0.6}) : new THREE.MeshBasicMaterial({...mo, toneMapped: false}));
       plane.position.y = H / 2; plane.castShadow = true; plane.customDepthMaterial = new THREE.MeshDepthMaterial({depthPacking: THREE.RGBADepthPacking, map, alphaTest: 0.5});
       g.add(plane);
       const blob = canvasTex(128, 128, (c) => { const gr = c.createRadialGradient(64, 64, 0, 64, 64, 64); gr.addColorStop(0, 'rgba(0,0,0,.55)'); gr.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = gr; c.fillRect(0, 0, 128, 128); });

@@ -95,7 +95,7 @@ node render3d.mjs examples/dien-anh-3d-demo.json                         # bản
 - Thời gian dựng: khoảng 3 s máy cho mỗi khung 1080×1920 (demo 12 giây mất 16 phút). Video 60 giây (1.800 khung) mất khoảng 80–90 phút, `cinematic-fast` khoảng 40 phút. Nên phác trước bằng `--fps 2`.
 
 ## Quảng cáo sản phẩm 2.5D (`"style": "quang-cao-25d"`)
-Sân khấu tối, đèn rọi, sản phẩm nổi giữa màn hình, chữ số khổng lồ phía sau, giao diện giá và voucher, hình nhảy theo phách nhạc. Mặc định: 9:16 toàn màn, `time: "stage"`, không sương mù, `look` cinematic-fast tông ấm, `theme: "promo"` (từ khóa vàng). Thẻ mẫu `studio/references/quang-cao-25d/card.md`, phim mẫu `examples/quang-cao-25d-demo.json`.
+Sân khấu tối, đèn rọi, sản phẩm nổi giữa màn hình, chữ số khổng lồ phía sau, giao diện giá và voucher, hình nhảy theo phách nhạc. Mặc định: 9:16 toàn màn, `time: "stage"`, không sương mù, `look` cinematic-fast màu trung tính (giữ đúng màu sản phẩm), `theme: "promo"` (từ khóa vàng). Thẻ mẫu `studio/references/quang-cao-25d/card.md`, phim mẫu `examples/quang-cao-25d-demo.json`.
 
 Đồ vật (`promo.js`):
 | `type` | Mô tả | Tham số chính |
@@ -105,7 +105,7 @@ Sân khấu tối, đèn rọi, sản phẩm nổi giữa màn hình, chữ số
 | `podium` | bục tròn viền vàng | `r`, `h`, `color` |
 | `ring` | vòng neon | `r`, `color`, `glow` |
 | `bottle` / `jar` / `pack` | chai, hũ, hộp có nhãn chữ | `brand`, `label`, `small`, `color`, `cap`, `accent` |
-| `product` | ảnh sản phẩm thật (PNG nền trong, đường dẫn tương đối với scene3d.json) | `src`, `h` |
+| `product` | ảnh sản phẩm thật (PNG nền trong, đường dẫn tương đối với scene3d.json). Mặc định giữ nguyên màu ảnh, không bị đèn màu làm ám | `src`, `h`, `lit` (`true` để đèn sân khấu chiếu lên) |
 | `phone` | điện thoại hiện gian hàng | `screen: {shop, title, price, old, voucher, button, color}` |
 | `text3d` | chữ khổng lồ trong cảnh | `text` (phần sau `|` tô `accent`), `size`, `color`, `outline` |
 | `sparkles` | hạt lấp lánh | `n`, `area`, `color` |

@@ -20,7 +20,7 @@ const file = args.find(a => a.endsWith('.json')); if (!file) { console.error('us
 // Phong cách 3D: giá trị mặc định theo "style" (scene3d.json ghi đè được từng mục)
 const STYLE3D = {'dien-anh-3d': {layout: 'full', look: 'cinematic', captionWords: 4}, 'thi-nghiem': {layout: 'blurband'},
   // quảng cáo sản phẩm 2.5D: sân khấu tối, đèn rọi, sản phẩm nổi, chữ số khổng lồ, nhịp theo nhạc
-  'quang-cao-25d': {layout: 'full', look: {preset: 'cinematic-fast', grade: 'warm', grain: 0.02, vignette: 0.42, bloomStrength: 0.3, bloomThreshold: 0.97}, exposure: 0.85, captionWords: 4, theme: 'promo', time: 'stage', fog: false},
+  'quang-cao-25d': {layout: 'full', look: {preset: 'cinematic-fast', grade: 'neutral', grain: 0.02, vignette: 0.42, bloomStrength: 0.3, bloomThreshold: 0.97}, exposure: 0.85, captionWords: 4, theme: 'promo', time: 'stage', fog: false},
   // chibi dẫn chuyện: cảnh phẳng nền navy, nhân vật chibi dưới màn hình, cửa sổ app, chữ to
   'chibi-dan-chuyen': {layout: 'full', captionWords: 4, theme: 'chibi'}};
 const base = path.dirname(path.resolve(file)), raw = JSON.parse(fs.readFileSync(file, 'utf8'));
