@@ -16,9 +16,12 @@ html,body{margin:0;background:#000;overflow:hidden}
 .ttl b{display:block;font-size:calc(var(--h)*0.1);font-weight:400;text-transform:uppercase}
 .note{position:absolute;left:2%;bottom:1.5%;font-family:Bld;font-size:calc(var(--h)*0.026);color:#fff;text-shadow:0 1px 3px #000}
 .credit{position:absolute;left:2%;top:2%;font-family:Bld;font-size:calc(var(--h)*0.024);color:rgba(255,255,255,.85);text-shadow:0 1px 3px #000}
+body.full .cap{bottom:calc(var(--h)*0.235);padding:0 6%;font-size:calc(var(--h)*0.036);-webkit-text-stroke:calc(var(--h)*0.0055) #000}
+.cap span{white-space:nowrap}
+body.full .ttl i{font-size:calc(var(--h)*0.026)}body.full .ttl b{font-size:calc(var(--h)*0.055)}body.full .lbl{font-size:calc(var(--h)*0.02)}body.full .note{bottom:auto;top:12%;font-size:calc(var(--h)*0.016)}body.full .credit{top:auto;bottom:21%;font-size:calc(var(--h)*0.014)}
 .wm{position:absolute;right:3%;bottom:20%;font-family:Itl;font-size:calc(var(--h)*0.04);color:rgba(255,255,255,.35)}
 </style>
 <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
 </head><body><div id="stage"></div><div id="overlay"></div>
-<script>const q=new URLSearchParams(location.search);window.__W=+q.get('w');window.__H=+q.get('h');document.documentElement.style.setProperty('--w',__W+'px');document.documentElement.style.setProperty('--h',__H+'px');</script>
+<script>const q=new URLSearchParams(location.search);window.__W=+q.get('w');window.__H=+q.get('h');document.documentElement.style.setProperty('--w',__W+'px');document.documentElement.style.setProperty('--h',__H+'px');if(__H>__W)document.body.classList.add('full');</script>
 <script type="module" src="/lib3d.js"></script></body></html>

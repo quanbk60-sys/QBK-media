@@ -43,3 +43,53 @@ node render3d.mjs ../../projects/<slug>/scene3d.json                         # b
 
 Thêm đồ vật mới: viết hàm vào `LIB` trong `lib3d.js`. Hàm trả về `THREE.Group`, và có thể gắn `userData.update(q, t)` để tham số chuyển động được.
 Phim mẫu: `projects/lam-da-co-dai/build_scene3d.py`.
+
+## Điện ảnh 3D (`"style": "dien-anh-3d"`)
+Phong cách 3D chân thật cho chuyện có nhân vật. Mặc định `layout: "full"` (1080×1920 toàn màn, phụ đề ở vùng y ~1420 như engine 2D), `look: "cinematic"` và phụ đề 4 từ một lần (`captionWords`). Mã ở `cine3d.js`. Phim mẫu: `examples/dien-anh-3d-demo.json` (12 giây, đủ 4 loại khối, 4 kiểu camera, ngày, hoàng hôn, đêm).
+
+```bash
+node render3d.mjs examples/dien-anh-3d-demo.json --fps 2 --name sketch   # phác nhanh
+node render3d.mjs examples/dien-anh-3d-demo.json                         # bản cuối, khoảng 3 s máy mỗi khung
+```
+
+### Diễn viên thế vai (`type: "actor"`)
+Ý tưởng "pill clip": nhân vật là một khối đơn giản, cử động bằng code. Đổi `body` là đổi hình dạng, giữ nguyên vị trí, đường đi và động tác.
+
+| Tham số | Giá trị |
+|---|---|
+| `body` | `pill` (viên thuốc có sọc), `pin` (con ki), `block` (khối hộp), `mannequin` (ma-nơ-canh gỗ có khớp), `stickman` (người que 3D), `robot` |
+| `act` | `idle`, `walk`, `run`, `wave`, `point`, `cheer`, `think`, `sit`, `jump`. Bỏ trống thì tự chọn: đứng yên, đi hoặc chạy theo tốc độ di chuyển |
+| `face` | hướng nhìn (độ, 0 = nhìn về +z, 90 = về +x) hoặc `"auto"` (quay theo hướng đi, mặc định) |
+| `id`, `h`, `color`, `stripe`, `eyeColor`, `seed`, `keepBody` | tên để camera và nhãn bám theo; chiều cao (mặc định 1,75 m); màu thân; màu sọc; màu mắt robot; lệch nhịp để đám đông không cử động giống hệt nhau; giữ `body` riêng khi đổi cả phim |
+
+- `track` của actor có thêm `act` (đổi động tác tại thời điểm `t`) và `face`. Đi bộ dùng `at` trong `track`, chân bước theo quãng đường nên không bị trượt.
+- **Đổi khối cả phim**: `"standIn": "mannequin"` ở đầu scene3d.json, hoặc `standIn` riêng từng shot. Actor có `keepBody: true` thì không bị đổi.
+- Nhãn bám nhân vật: `{"type": "label", "text": "AN", "on": "<id>"}`.
+
+### Camera viết bằng code (`shot.move`)
+`{"type": "...", "target": [x, y, z], "dist": 6, "height": 1.6, "angle": 0, "fov": 40, "sweep": 90, "amount": …, "from": 0, "to": <hết shot>, "ease": "linear"}`. `angle` là góc phương vị (0 = camera ở phía +z nhìn về −z). `height` là độ cao tuyệt đối của camera. Có `move` thì bỏ qua `camera` keyframe.
+
+| `type` | Chuyển động | `amount` |
+|---|---|---|
+| `static` | đứng yên | |
+| `push-in` / `pull-out` | đẩy máy vào hoặc lùi ra | tỉ lệ quãng (0,45) |
+| `orbit` | xoay quanh mục tiêu `sweep` độ | |
+| `arc-rise` | vừa xoay vừa nâng | độ nâng (m) |
+| `crane-up` / `crane-down` | cần cẩu nâng hoặc hạ, nhìn mục tiêu | độ nâng (m) |
+| `pedestal-up` | camera và mục tiêu cùng nâng | mét (2) |
+| `truck` | trượt ngang, `parallax` 0..1 | quãng trượt (m) |
+| `dolly-zoom` | hiệu ứng Vertigo: tiến vào, góc nhìn mở ra, chủ thể giữ cỡ | tỉ lệ quãng (0,55) |
+| `top-down` | nhìn thẳng từ trên, xoay chậm, hạ dần | tỉ lệ hạ (0,25) |
+| `fly-through` | bay thấp như drone FPV, nghiêng `bank` độ, `lift`, `past` | |
+| `follow` | bám actor `follow: "<id>"` | |
+| `low-hero` | góc thấp tôn nhân vật | |
+| `reveal` | bắt đầu sát, lùi ra và xoay để lộ toàn cảnh | |
+
+`shot.shake` (0..1, ví dụ 0,5) thêm rung tay máy. `shot.focus` đặt khoảng lấy nét (m); bỏ trống thì nét vào mục tiêu.
+
+### Hình chân thật (`look`)
+- `"cinematic"`: bầu trời vật lý (ngày, hoàng hôn) và phản chiếu khớp bầu trời, bóng che khuất (GTAO), xóa phông (Bokeh), bloom nhẹ, chỉnh màu, viền tối, hạt phim.
+- `"cinematic-fast"`: bỏ AO và xóa phông, nhanh gấp khoảng 2 lần (đo trên demo: 1,3 s so với 3 s mỗi khung). Dùng cho bản phác hoặc video dài.
+- Tùy chỉnh: `{"preset": "cinematic", "grade": "teal-orange" | "warm" | "cool" | "neutral" | "bleach", "grain": 0.035, "vignette": 0.32, "aperture": 0.0025, "maxblur": 0.008, "ao": true, "dof": true, "bloom": true}`. `exposure` (scene hoặc shot) nhân độ sáng.
+- Vật liệu mới: `asphalt`, `concrete`, `brick`, `marble`, `glass`, `rubber`. Đồ vật mới: `road` (đường nhựa có vạch, vỉa hè), `building` (mặt tiền có cửa sổ, `lit: true` sáng đèn ban đêm), `lamp` (đèn đường có ánh sáng thật, `on`), `bench`, `crate`.
+- Thời gian dựng: khoảng 3 s máy cho mỗi khung 1080×1920 (demo 12 giây mất 16 phút). Video 60 giây (1.800 khung) mất khoảng 80–90 phút, `cinematic-fast` khoảng 40 phút. Nên phác trước bằng `--fps 2`.

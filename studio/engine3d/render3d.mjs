@@ -8,18 +8,34 @@ import path from 'node:path';
 import {spawn, spawnSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {mixTrack, writeWav, SR, SFX_KINDS} from '../engine/lib/audio.mjs';
+import {MOVES, BODIES, ACTS} from './cine3d.js';
 const require = createRequire(import.meta.url), {chromium} = require('playwright');
 const ROOT = path.dirname(new URL(import.meta.url).pathname), FONTS = path.join(ROOT, '../engine/fonts');
 
 const args = process.argv.slice(2), opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
 const file = args.find(a => a.endsWith('.json')); if (!file) { console.error('usage: node render3d.mjs scene3d.json [--from S] [--to S]'); process.exit(2); }
-const base = path.dirname(path.resolve(file)), s = JSON.parse(fs.readFileSync(file, 'utf8'));
+// Phong cách 3D: giá trị mặc định theo "style" (scene3d.json ghi đè được từng mục)
+const STYLE3D = {'dien-anh-3d': {layout: 'full', look: 'cinematic', captionWords: 4}, 'thi-nghiem': {layout: 'blurband'}};
+const base = path.dirname(path.resolve(file)), raw = JSON.parse(fs.readFileSync(file, 'utf8'));
+if (raw.style && !STYLE3D[raw.style]) { console.error(`style "${raw.style}" không có trong engine3d. Có: ${Object.keys(STYLE3D).join(', ')}`); process.exit(2); }
+const s = {...STYLE3D[raw.style], ...raw};
 const fps = Number(opt('--fps', s.fps || 30)), full = s.layout === 'full', OW = 1080, OH = 1920, W = 1080, H = full ? 1920 : 608;
-// captions: [{start,end,text}] + lead, split into chunks of <= 3 words (proportional timing)
+// captions: [{start,end,text}] + lead, split into chunks of captionWords words (default 3; dien-anh-3d 4), proportional timing
 const lead = s.captions?.lead ?? s.narration?.lead ?? 0.15;
 const capsRaw = s.captions?.items || (s.captions?.path ? JSON.parse(fs.readFileSync(path.join(base, s.captions.path), 'utf8')) : []);
 s.captionItems = capsRaw.flatMap(c => { const w = c.text.split(' '), parts = []; const N = s.captionWords || 3; for (let i = 0; i < w.length; i += N) parts.push(w.slice(i, i + N).join(' '));
   const tot = parts.reduce((a, p) => a + p.length, 0); let t = c.start + lead; return parts.map(p => { const d = (c.end - c.start) * p.length / tot, r = {start: t, end: t + d, text: p}; t += d; return r; }); });
+// kiểm tra tên phong cách camera / khối thế vai / động tác trước khi dựng (lỗi chính tả thì báo ngay, không dựng sai)
+const bad = (what, v, list) => { console.error(`${what} "${v}" không có. Có: ${list.join(', ')}`); process.exit(2); };
+if (s.standIn && !BODIES.includes(s.standIn)) bad('standIn', s.standIn, BODIES);
+for (const [i, sh] of s.shots.entries()) {
+  if (sh.move && !MOVES.includes(sh.move.type || 'static')) bad(`shot ${i}: move`, sh.move.type, MOVES);
+  if (sh.standIn && !BODIES.includes(sh.standIn)) bad(`shot ${i}: standIn`, sh.standIn, BODIES);
+  for (const o of [...(s.sets?.[sh.set] || []), ...(sh.objects || [])].filter(o => o.type === 'actor')) {
+    if (o.body && !BODIES.includes(o.body)) bad(`shot ${i}: body`, o.body, BODIES);
+    for (const a of [o.act, ...(o.track || []).map(k => k.act)].filter(Boolean)) if (!ACTS.includes(a)) bad(`shot ${i}: act`, a, ACTS);
+  }
+}
 let prev = 0; for (const [i, sh] of s.shots.entries()) { if (Math.abs(sh.start - prev) > 0.001) throw new Error(`shot ${i} starts at ${sh.start}, expected ${prev}`); prev = sh.end; for (const x of sh.sfx || []) if (!SFX_KINDS.includes(x.kind)) throw new Error(`shot ${i}: unknown sfx ${x.kind}`); }
 const dur = s.duration || s.shots.at(-1).end, from = Number(opt('--from', 0)), to = Math.min(Number(opt('--to', dur)), dur);
 const name = opt('--name', from > 0 || to < dur ? 'preview' : 'final'), out = path.join(base, 'output'); fs.mkdirSync(out, {recursive: true});

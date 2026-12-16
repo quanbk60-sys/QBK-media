@@ -7,3 +7,5 @@ projects/*/output/check*
 projects/*/output/.*
 studio/engine/examples/styles/out/
 studio/engine3d/node_modules/
+studio/engine3d/examples/output/sketch*
+studio/engine3d/examples/output/.*

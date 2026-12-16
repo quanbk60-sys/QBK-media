@@ -66,6 +66,7 @@ Người dùng gửi video hoặc ảnh mẫu thì giao `nghien-cuu-mau` (nhiề
 | Hoạt hình vui, meme | `pop` |
 | Bí ẩn, chuyện lạ | `phim-cam` |
 | Khoa học đời thường, cách làm, mẹo dân gian, đồ vật | `thi-nghiem`: **dựng bằng `studio/engine3d/` (3D thực tế; lần đầu chạy `npm ci` trong thư mục đó)**, không dùng người que hay nét vẽ. Xem `studio/engine3d/README.md`, phim mẫu `projects/lam-da-co-dai/` |
+| Chuyện có nhân vật cần cảm giác điện ảnh: kể chuyện, tâm lý, tình huống đời sống, thử thách, "điều gì xảy ra nếu…" | `dien-anh-3d`: **dựng bằng `studio/engine3d/`** với `"style": "dien-anh-3d"` (9:16 toàn màn, hậu kỳ chân thật). Nhân vật là diễn viên thế vai `actor`; yêu cầu từ app có `standIn` thì ghi `"standIn"` ở đầu scene3d.json. Camera dùng `shot.move` (push-in, orbit, dolly-zoom, crane-up, fly-through, follow…). Xem `studio/engine3d/README.md` mục "Điện ảnh 3D", phim mẫu `studio/engine3d/examples/dien-anh-3d-demo.json`, thẻ `studio/references/camera-code/card.md` |
 | Địa lý, chiến trận có địa điểm thật, công trình, dự án (ảnh vệ tinh + ảnh thật, không người que) | `ve-tinh` (cần mạng tới Esri và upload.wikimedia.org; xem `studio/references/ve-tinh-anh-that/card.md`) |
 Đạo diễn được chọn khác nếu hợp chủ đề hơn, nhưng phải ghi lý do vào `notes.md`. Nên xen kẽ phong cách giữa các video liền nhau để kênh không đơn điệu.
 
@@ -75,7 +76,7 @@ App: https://claude.ai/artifact/2J5Sxe49ijwPqjBbP3nccx (mã nguồn `studio/app/
 
 | Collection / doc | Ai ghi | Nội dung |
 |---|---|---|
-| `requests` | App | Chủ đề mới: `topic, genre, style, length, gateScript, voice` (tên giọng Gemini người dùng chọn, mặc định `Bodi`; ghi vào brief.md và truyền `--voice` cho `tts.py`), `status: "moi"`. Khi nhận việc, Nhà sản xuất đổi thành `"da-nhan"` và tạo `videos/<slug>` |
+| `requests` | App | Chủ đề mới: `topic, genre, style, length, gateScript, standIn` (chỉ có khi `style` là `dien-anh-3d`: khối thế vai người dùng chọn, `pill`, `pin`, `block`, `mannequin`, `stickman` hoặc `robot`; ghi vào brief.md và `"standIn"` của scene3d.json), `voice` (tên giọng Gemini người dùng chọn, mặc định `Bodi`; ghi vào brief.md và truyền `--voice` cho `tts.py`), `status: "moi"`. Khi nhận việc, Nhà sản xuất đổi thành `"da-nhan"` và tạo `videos/<slug>` |
 | `videos/<slug>` | Nhà sản xuất, app | `title, genre, style, duration, status` (`dang-lam`, `cho-duyet`, `dang-sua`, `da-duyet`, `da-dang`), `round, stage` (Kịch bản, Giọng, Phân cảnh, Dựng, Kiểm định), `stageNote, video, thumb` (id asset), `report[]`, `publish{titles[], tiktok, youtube, pinned, when}`. App đổi `status` khi người dùng duyệt (`da-duyet`), gửi góp ý (`dang-sua`) hoặc bấm đã đăng (`da-dang`) |
 | `feedback` | App | `video, round, items[{t, at, text}], status: "moi"`. Chuyển từng mục cho đúng agent, xong thì đổi `status` thành `"da-xu-ly"` |
 | `tiktokLinks` | App | Link TikTok người dùng lưu (`status: "moi"`). Đọc bằng `python3 studio/tools/tiktok.py <url>` (hỗ trợ link rút gọn vt.tiktok.com), ghi `title, author` (tên kênh · độ dài · lượt xem), `fullUrl`, `status: "da-doc"` |
