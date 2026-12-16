@@ -1,5 +1,5 @@
 // QBK engine3d: khối giao diện cho quảng cáo sản phẩm kiểu tối giản sang trọng (học từ mẫu quang-cao-25d).
-// Dùng trong cảnh phẳng ("bg"). Mọi khối có thể có `keys` [{t, x, y, s, r, o, blur}] để di chuyển theo thời gian trong cảnh.
+// Dùng trong cảnh phẳng ("bg"). Mọi khối có thể có `keys` [{t, x, y, s, r, o, blur, sx}] để di chuyển theo thời gian trong cảnh.
 // adHTML(e, t, a, ctx) -> HTML hoặc null; adBg(name, T) -> HTML nền.
 export const AD_TYPES = ['photo', 'case', 'bignum', 'txt', 'streak', 'waves', 'flash', 'shopphone', 'vstack', 'pill', 'btn'];
 export const AD_BGS = ['dark', 'light', 'deep', 'pink', 'end'];
@@ -45,12 +45,17 @@ export function adHTML(e, t, a, ctx) {
       const [fx, fy] = e.focus || [0.5, 0.5], w = s * W, img = ctx.img(e.src), h = img ? w * img.naturalHeight / img.naturalWidth : w;
       const left = x * W - fx * w, top = y * H - fy * h + fl;
       const sh = e.shadow ? `<div class="adshadow" style="left:${x * W - w * 0.32}px;top:${top + h * (e.shadowAt ?? 0.95)}px;width:${w * 0.64}px;height:${w * 0.07}px;opacity:${o * (e.dark ? 0.9 : 0.5)}"></div>` : '';
-      return `${sh}<img class="adph" src="${ctx.src(e.src)}" style="left:${left}px;top:${top}px;width:${w}px;transform-origin:${fx * 100}% ${fy * 100}%;transform:rotate(${r}deg);opacity:${o};${filt}">`;
+      const sx = K('sx', 1) * (e.flip ? -1 : 1), tf = `rotate(${r}deg) scaleX(${sx})`;
+      // `reflect`: bóng phản chiếu trên sàn bóng, lật quanh đường y = top + h * reflectAt
+      const ra = e.reflectAt ?? 1, y0 = top + h * ra;
+      const rf = e.reflect ? `<img class="adph adrf" src="${ctx.src(e.src)}" style="left:${left}px;top:${2 * y0 - top - h}px;width:${w}px;transform-origin:50% 50%;transform:scaleY(-1) ${tf};opacity:${o * (e.reflect === true ? 0.22 : e.reflect)};-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 50%,#000 100%)">` : '';
+      return `${sh}${rf}<img class="adph" src="${ctx.src(e.src)}" style="left:${left}px;top:${top}px;width:${w}px;transform-origin:${fx * 100}% ${fy * 100}%;transform:${tf};opacity:${o};${filt}">`;
     }
     case 'case': { // hộp sạc đóng nắp vẽ bằng SVG; `sx` co ngang để giả cảnh hộp xoay
       const w = s * W, hh = w * 0.8, sx = K('sx', 1), sk = K('sk', 0), left = x * W - w / 2, top = y * H - hh / 2 + fl;
       const sh = e.shadow !== false ? `<div class="adshadow" style="left:${x * W - w * 0.4 * sx}px;top:${top + hh * 0.97}px;width:${w * 0.8 * sx}px;height:${w * 0.08}px;opacity:${o * 0.55}"></div>` : '';
-      return `${sh}<div class="adcase" style="left:${left}px;top:${top}px;width:${w}px;height:${hh}px;opacity:${o};transform:rotate(${r}deg) scaleX(${sx}) skewY(${sk}deg);${filt}">
+      const rf = e.reflect ? `<div class="adcase adrf" style="left:${left}px;top:${top + hh * 0.98}px;width:${w}px;height:${hh}px;opacity:${o * 0.18};transform:scaleY(-1) scaleX(${sx});-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 45%,#000 100%)"><svg viewBox="0 0 200 160" preserveAspectRatio="none"><rect x="4" y="4" width="192" height="152" rx="44" fill="#e8e8ec"/></svg></div>` : '';
+      return `${sh}${rf}<div class="adcase" style="left:${left}px;top:${top}px;width:${w}px;height:${hh}px;opacity:${o};transform:rotate(${r}deg) scaleX(${sx}) skewY(${sk}deg);${filt}">
         <svg viewBox="0 0 200 160" preserveAspectRatio="none"><defs>
           <linearGradient id="cb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eeeef1"/><stop offset="1" stop-color="#cfd0d5"/></linearGradient>
           <linearGradient id="cs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".16"/><stop offset=".12" stop-color="#000" stop-opacity="0"/><stop offset=".88" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
@@ -67,7 +72,8 @@ export function adHTML(e, t, a, ctx) {
     }
     case 'txt': { // chữ: `size` (tỉ lệ chiều cao), `color`, `font` (blk|bld), `spaced` (giãn chữ), `cps` (gõ dần), `sub`
       const size = (e.size ?? 0.045) * H, rise = easeOut(k / 0.5);
-      const style = `top:${y * H}px;font-size:${size}px;color:${e.color || '#ffffff'};opacity:${o * (e.cps ? 1 : rise)};transform:translateY(${e.cps ? 0 : (1 - rise) * size * 0.4}px);${e.spaced ? `letter-spacing:${e.spaced}em;` : ''}${filt}`;
+      const al = e.align === 'left' ? `text-align:left;left:${(e.x ?? 0.08) * W}px;right:auto;` : '';
+      const style = `${al}top:${y * H}px;font-size:${size}px;color:${e.color || '#ffffff'};opacity:${o * (e.cps ? 1 : rise)};transform:translateY(${e.cps ? 0 : (1 - rise) * size * 0.4}px);${e.spaced ? `letter-spacing:${e.spaced}em;` : ''}${filt}`;
       const sub = e.sub ? `<s style="color:${e.subColor || e.color || '#fff'};opacity:${clamp((k - (e.subAt ?? 0.4)) / 0.4)}">${esc(e.sub)}</s>` : '';
       const cur = e.cps && k * e.cps < Array.from(String(e.text)).length + 2 ? '<b class="cur"></b>' : '';
       return `<div class="adtxt ${e.font || 'blk'}" style="${style}">${esc(typed(e.text, k, e.cps)).replace(/\|/g, '<br>')}${cur}${sub}</div>`;
@@ -77,11 +83,11 @@ export function adHTML(e, t, a, ctx) {
       return `<div class="adstreak" style="top:${y * H}px;left:${xx * W}px;opacity:${Math.sin(u * Math.PI) * o}"></div>`;
     }
     case 'waves': { // sóng âm xanh lượn sau sản phẩm
-      const n = e.n || 7, hh = (e.h ?? 0.22) * H, paths = [];
+      const n = e.n || 7, hh = (e.h ?? 0.22) * H, sw = e.sw ?? 1.5, paths = [];
       for (let i = 0; i < n; i++) { let d = ''; const amp = hh * (0.18 + 0.32 * (i / n)), f = 1.4 + i * 0.35, ph = T * (2 + i * 0.4) + i;
         for (let px = 0; px <= W; px += 12) { const u = px / W, env = Math.sin(u * Math.PI), yy = hh / 2 + Math.sin(u * f * Math.PI * 2 + ph) * amp * env; d += (px ? 'L' : 'M') + px + ' ' + yy.toFixed(1); }
-        paths.push(`<path d="${d}" stroke="${i % 2 ? '#7fb6ff' : '#3f7dff'}" stroke-opacity="${0.35 + 0.5 * (i / n)}" stroke-width="${1.5 + (i % 3)}" fill="none"/>`); }
-      return `<svg class="adwaves" viewBox="0 0 ${W} ${hh}" style="top:${y * H - hh / 2}px;height:${hh}px;opacity:${o}">${paths.join('')}</svg>`;
+        paths.push(`<path d="${d}" stroke="${i % 2 ? '#7fb6ff' : '#3f7dff'}" stroke-opacity="${0.35 + 0.5 * (i / n)}" stroke-width="${sw * (1 + (i % 3) / 2)}" fill="none"/>`); }
+      return `<svg class="adwaves" viewBox="0 0 ${W} ${hh}" style="top:${y * H - hh / 2}px;height:${hh}px;opacity:${o};${e.glow ? 'filter:drop-shadow(0 0 6px rgba(90,150,255,.9));' : ''}">${paths.join('')}</svg>`;
     }
     case 'flash': { // chớp sáng trắng chuyển cảnh
       const u = clamp(k / (e.dur ?? 0.35)); return `<div class="bg" style="background:${e.color || '#fff'};opacity:${Math.sin(u * Math.PI) * o}"></div>`;
@@ -94,9 +100,9 @@ export function adHTML(e, t, a, ctx) {
         truck: '<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="17" r="1.8" fill="#fff"/><circle cx="17" cy="17" r="1.8" fill="#fff"/>',
         tag: '<path d="M4 12V5h7l9 9-7 7z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="8" cy="9" r="1.5" fill="#fff"/>'};
       const cards = (e.items || []).map((it, i) => { const u = easeOut((k - i * (e.every ?? 0.35)) / 0.45); if (u <= 0) return '';
-        return `<div class="advc" style="top:${i * H * 0.088}px;left:${(i % 2) * W * 0.03}px;opacity:${u};transform:translateX(${(1 - u) * -W * 0.5}px) rotate(${(1 - u) * -6}deg)">
+        return `<div class="advc" style="top:${i * H * (e.gap ?? 0.088)}px;height:${H * 0.07 * (e.k ?? 1)}px;left:${(i % 2) * W * 0.03}px;opacity:${u};transform:translateX(${(1 - u) * -W * 0.5}px) rotate(${(1 - u) * -6}deg)">
           <div class="ic" style="background:${it.color || '#ff3d68'}"><svg viewBox="0 0 24 24">${ICON[it.icon] || ICON.tag}</svg></div><div class="tx"><b>${esc(it.title || '')}</b><s>${esc(it.sub || '')}</s></div></div>`; }).join('');
-      return `<div class="advcs" style="top:${y * H}px;left:${(x - 0.38) * W}px;opacity:${o}">${cards}</div>`;
+      return `<div class="advcs" style="top:${y * H}px;left:${(x - 0.38) * W}px;opacity:${o};--k:${e.k ?? 1}">${cards}</div>`;
     }
     case 'shopphone': { // điện thoại hiện trang sản phẩm của shop (HTML), phóng to bằng `s`
       const pw = W * 0.6 * s, ph = pw * 2.05, left = x * W - pw / 2, top = y * H - ph / 2 + fl;

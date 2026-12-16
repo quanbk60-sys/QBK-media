@@ -22,6 +22,8 @@ Không có phụ đề, chỉ nhạc và tiếng chuyển cảnh.
 
 **Bài học:** bản đầu QBK dựng thành sân khấu tông cam và bị người dùng chê "khác bản mẫu quá". Mẫu là kiểu **tối giản sang trọng**: nhiều trắng, xám, đen, chỉ nhấn đỏ hồng, chữ đậm sạch. Bản dựng lại theo đúng trình tự trên: `studio/engine3d/examples/quang-cao-toi-gian.json`.
 
+Lần sửa thứ hai (người dùng: "vẫn khác nhiều lắm"), đặt từng khung của mẫu cạnh bản QBK, 2 khung mỗi giây, rồi sửa: tai nghe phải **tách riêng từng chiếc** (không cắt ảnh có lẫn hộp), hộp và số "01.01" to hơn, tên trên phông sáng rất to (khoảng 0,09 chiều cao), có bóng phản chiếu sàn ở cảnh tối, sóng âm mảnh và nhiều đường, điện thoại phóng vào banner, thẻ ưu đãi to, màn kết sản phẩm to đè lên "01.01". Kích thước và vị trí đo trên mẫu đã ghi trong `examples/quang-cao-toi-gian.json`.
+
 ## Đã có
 - Sân khấu tối, phông cong liền sàn bóng (`backdrop`), đèn rọi có vệt sáng hình nón (`spot`), bục trưng bày (`podium`), vòng neon (`ring`), hạt lấp lánh (`sparkles`).
 - Sản phẩm 3D vẽ bằng code: chai (`bottle`), hũ (`jar`), hộp (`pack`), điện thoại có màn hình gian hàng (`phone`). Ảnh sản phẩm thật của người dùng (PNG nền trong) dựng thành tấm đứng có bóng đổ (`product`, `src`).

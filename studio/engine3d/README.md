@@ -117,29 +117,39 @@ Thời gian dựng: khoảng 1,3 s máy mỗi khung (demo 12 giây mất 8 phút
 Nhạc: `"music": {"synth": {"bpm": 120, "mood": "hype"}}` tạo nhạc nền không bản quyền (`beat.mjs`, `hype` hoặc `chill`) và đặt luôn `beat` cho hình. Âm lượng mặc định 0,8 khi không có giọng đọc, 0,3 khi có.
 
 ### Kiểu tối giản sang trọng (đúng như video mẫu)
-Đây là cách dựng chính của `quang-cao-25d`, theo sát video mẫu. Mọi shot là cảnh phẳng (`"bg"`), `"theme": "mini"` (dòng "QUẢNG CÁO MINH HỌA" nhỏ giữa đỉnh). Mẫu: `examples/quang-cao-toi-gian.json`. Mẫu này cần ảnh `product.png` (PNG nền trong) đặt cạnh file json: ảnh sản phẩm không lưu trong repo. Dựng 27 s mất khoảng 1 phút.
+Đây là cách dựng chính của `quang-cao-25d`, theo sát video mẫu. Mọi shot là cảnh phẳng (`"bg"`), `"theme": "mini"` (dòng "QUẢNG CÁO MINH HỌA" nhỏ ở đỉnh, cao khoảng 8%). Mẫu: `examples/quang-cao-toi-gian.json`. Dựng 31 s mất khoảng 80 giây.
 
-Trình tự 10 cảnh của mẫu:
-1. Hai cảnh cận từng bên tai nghe trên nền tối, có vệt sáng lướt.
-2. "01.01" khổng lồ có chấm đỏ, hộp đóng nắp trồi lên, dòng "SIÊU SALE ĐẦU NĂM" gõ dần.
-3. Tên sản phẩm, rồi chớp trắng.
-4. Phông sáng: tên sản phẩm to, hộp xoay vào.
-5. Ảnh đầy đủ kèm "Hộp sạc không dây".
-6. Cận cảnh có tiền cảnh mờ kèm "Âm thanh / chất lượng cao".
-7. Nền xanh đậm có sóng âm, công tắc "Chống ồn" bật thì sóng tắt.
-8. Trang shop nền hồng trên điện thoại, kèm "ƯU ĐÃI 01.01" và 3 thẻ ưu đãi.
-9. Màn kết: nền tối ánh đỏ, "01.01", sản phẩm, tên, nút hồng "SĂN DEAL NGAY".
+Mẫu cần 4 ảnh PNG nền trong đặt cạnh file json (ảnh sản phẩm không lưu trong repo):
+- `product.png`: sản phẩm đầy đủ (hộp mở có hai tai nghe);
+- `bud_r.png`, `bud_l.png`: từng chiếc tai nghe tách riêng;
+- `case_open.png`: hộp mở không có tai nghe.
 
-Nền: `dark`, `light`, `deep`, `pink`, `end`. Khối (`adui.js`), đều nhận `keys` [{t, x, y, s, r, o, blur}] để chuyển động:
+Nếu người dùng chỉ gửi một ảnh, tách các phần từ ảnh đó (cắt theo đường viền, lật gương, vá chỗ bị che). Càng nhiều ảnh góc khác nhau thì càng giống mẫu.
+
+Trình tự 14 shot của mẫu (giống nhịp video gốc):
+1. Hai cảnh cận từng chiếc tai nghe tách riêng trên nền tối, có vệt sáng lướt.
+2. "01.01" khổng lồ có chấm đỏ sau hộp đóng nắp (hộp to rồi lùi về, có bóng phản chiếu), "SIÊU SALE ĐẦU NĂM" gõ dần.
+3. Tên sản phẩm nhỏ ở trên, rồi chớp trắng.
+4. Phông sáng: tên sản phẩm rất to, hộp xoay vào.
+5. Hộp mở, hai tai nghe bay lên phía trên, "Hộp sạc không dây" gõ dần.
+6. "Âm thanh / chất lượng cao": tai nghe to mờ ở tiền cảnh, một chiếc rõ nét, hộp ở đáy khung.
+7. Một chiếc tai nghe xoay dưới đèn rọi (thay cho cảnh bung linh kiện của mẫu).
+8. Nền xanh đậm: sóng âm mảnh xuyên qua hai tai nghe, công tắc "Chống ồn" bật thì sóng tắt, tai nghe về hộp.
+9. Nền hồng: tên sản phẩm căn trái và ảnh sản phẩm, rồi điện thoại trang shop phóng vào banner "01.01".
+10. "ƯU ĐÃI 01.01" và 3 thẻ ưu đãi lớn trượt vào.
+11. Nền tối: "01.01", hai tai nghe bay vào hộp.
+12. Màn kết: nhãn shop, "01.01", sản phẩm có bóng phản chiếu, tên, nút hồng "SĂN DEAL NGAY".
+
+Nền: `dark`, `light`, `deep`, `pink`, `end`. Khối (`adui.js`), đều nhận `keys` [{t, x, y, s, r, o, blur, sx}] để chuyển động:
 | `type` | Mô tả | Tham số |
 |---|---|---|
-| `photo` | ảnh sản phẩm, phóng cận bằng `focus` [fx, fy] (điểm trong ảnh đặt tại x, y) và `s` (bề ngang ảnh so với màn hình) | `src`, `shadow`, `float`, `blur` |
-| `case` | hộp sạc đóng nắp vẽ SVG, `sx` co ngang để giả xoay | `s`, `sx`, `sk` |
+| `photo` | ảnh sản phẩm, phóng cận bằng `focus` [fx, fy] (điểm trong ảnh đặt tại x, y) và `s` (bề ngang ảnh so với màn hình) | `src`, `shadow`, `float`, `blur`, `flip` (lật gương), `sx` (co ngang giả xoay), `reflect` (bóng phản chiếu sàn, `true` hoặc độ đậm), `reflectAt` |
+| `case` | hộp sạc đóng nắp vẽ SVG, `sx` co ngang để giả xoay | `s`, `sx`, `sk`, `reflect` |
 | `bignum` | số khổng lồ xám ánh kim, `"01|01"` thành 01•01 chấm đỏ | `size`, `y` |
-| `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub` | `size`, `color` |
-| `streak` / `flash` / `waves` | vệt sáng, chớp trắng, sóng âm | `dur`, `h` |
+| `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub` | `size`, `color`, `align: "left"` với `x` |
+| `streak` / `flash` / `waves` | vệt sáng, chớp trắng, sóng âm | `dur`, `h`; sóng: `n` số đường, `sw` độ dày, `glow` |
 | `shopphone` | điện thoại trang sản phẩm | `src`, `name`, `shop`, `big`, `banner` |
-| `vstack` | thẻ ưu đãi có ô biểu tượng (`ticket`, `truck`, `tag`) | `items` [{icon, color, title, sub}] |
+| `vstack` | thẻ ưu đãi có ô biểu tượng (`ticket`, `truck`, `tag`) | `items` [{icon, color, title, sub}], `k` (phóng thẻ), `gap` (khoảng cách, tỉ lệ chiều cao), `every` |
 | `pill` / `btn` | nhãn shop trắng, nút hồng có dòng phụ | `text`, `sub` |
 | `toggle` + `"compact": true` | công tắc dạng viên thuốc | `at` |
 
