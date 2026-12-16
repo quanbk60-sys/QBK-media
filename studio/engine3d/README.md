@@ -3,7 +3,7 @@
 Dùng cho phong cách **`thi-nghiem`** (mẫu TikTok 3D "làm băng bằng diêm tiêu") và mọi video cần đồ vật như thật: chất liệu gỗ, sắt, đất nung, gạch bùn, nước, băng, lửa, ánh sáng mặt trời và bóng đổ.
 
 ```bash
-cd studio/engine3d && npm ci                       # lần đầu (chỉ cài three)
+cd studio/engine3d && npm ci                       # lần đầu (cài three và three-vrm)
 node render3d.mjs ../../projects/<slug>/scene3d.json --fps 2 --name sketch   # bản phác nhanh để soát bố cục
 node render3d.mjs ../../projects/<slug>/scene3d.json                         # bản cuối (~0,7 s máy cho mỗi khung)
 ```
