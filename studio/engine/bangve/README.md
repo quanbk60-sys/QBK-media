@@ -8,7 +8,7 @@ Họa sĩ vẽ nhân vật và bối cảnh **bằng nét cọ**, giống ngư�
 Giai đoạn 1: có bảng vẽ và bức thử `mau/ngu-phu-thuy-mac.mjs`. Bước ghép nhân vật vẽ tay vào engine để cử động (tách bộ phận, khớp xoay) để dành cho giai đoạn 2.
 
 ## Vẽ theo mẫu (cách họa sĩ vẽ tranh chi tiết)
-Họa sĩ thật nhìn mẫu mà vẽ. `studio/tools/ve_theo_mau.py` cũng vậy: nhìn một ảnh mẫu rồi vẽ lại bằng hàng chục nghìn nét cọ theo 5 bước. Bước đầu phác nét, sau đó tô mảng lớn bằng cọ to, lên khối, thêm chi tiết bằng cọ nhỏ dần (ưu tiên mặt, tay, lá), cuối cùng viền mực. Mỗi nét cọ đi dọc theo vân màu của mẫu. Đây là kỹ thuật vẽ nhiều lớp từ thô đến mịn (Hertzmann 1998).
+Họa sĩ thật nhìn mẫu mà vẽ. `studio/tools/ve_theo_mau.py` cũng vậy: nhìn một ảnh mẫu rồi vẽ lại bằng hàng chục nghìn nét cọ theo 5 bước. Bước đầu phác nét. Bước 2 nheo mắt nhìn mẫu, chỉ thấy vài khối lớn (trời, tán cây, áo...), gộp còn 8 màu theo sắc, tô phẳng rồi đi lại nét phác. Tiếp theo lên khối bằng cọ vừa, chỉ dùng khay 24 màu, rồi thêm chi tiết bằng cọ nhỏ dần (ưu tiên mặt, tay, lá). Cuối cùng viền mực và đi các vệt sáng mảnh như mưa, ánh nước. Mỗi nét cọ đi dọc theo vân màu của mẫu. Đây là kỹ thuật vẽ nhiều lớp từ thô đến mịn (Hertzmann 1998).
 ```
 pip install opencv-python-headless numpy
 python3 studio/tools/ve_theo_mau.py MAU.jpg ra.json --style mau-nuoc --detail 2
@@ -17,10 +17,10 @@ cd studio/engine && node bangve/ve.mjs ra.json --out ve.png --stages buoc/ --tim
 - `--style`: `mau-nuoc` (màu nước viền mực), `son-dau` (cọ sơn phủ kín), `thuy-mac` (chuyển xám, mực loang).
 - `--detail`: số nét ở bước chi tiết. Mặc định 1; dùng 2 khi cần thấy rõ mặt người.
 - Mẫu có thể là ảnh người dùng gửi hoặc ảnh họ tạo bên Gemini. Không vẽ lại tranh có bản quyền của người khác.
-- Ví dụ: `mau/ba-me-giong-mau.jpg` cho ra `mau/out/ba-me-giong*.jpg` và timelapse. Bức này 5 bước, khoảng 56 nghìn nét, vẽ xong trong khoảng 1 phút 40 giây.
+- Ví dụ: `mau/ba-me-giong-mau.jpg` cho ra `mau/out/ba-me-giong*.jpg` và timelapse. Bức này 5 bước, khoảng 62 nghìn nét, vẽ xong trong khoảng 2 phút.
 
 ## Chạy
-Chạy trong `studio/engine`. Lần đầu cài thư viện riêng của bảng vẽ: `cd bangve && npm ci`. Bảng vẽ dùng `@napi-rs/canvas` 1.2.1, khác bản 0.1.x của engine. Bản cũ rò bộ nhớ khi dán canvas lên canvas: bức 56 nghìn nét ăn hết hơn 13 GB RAM.
+Chạy trong `studio/engine`. Lần đầu cài thư viện riêng của bảng vẽ: `cd bangve && npm ci`. Bảng vẽ dùng `@napi-rs/canvas` 1.2.1, khác bản 0.1.x của engine. Bản cũ rò bộ nhớ khi dán canvas lên canvas: một bức khoảng 56 nghìn nét ăn hết hơn 13 GB RAM.
 ```
 node bangve/ve.mjs bangve/mau/ngu-phu-thuy-mac.mjs --out ve.png --stages buoc/ --timelapse ve.mp4 --secs 24
 ```
