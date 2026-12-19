@@ -65,9 +65,9 @@ export function adHTML(e, t, a, ctx) {
       return `<div class="adbig" style="top:${y * H}px;font-size:${size}px;opacity:${o};clip-path:inset(${(1 - rv) * 100}% 0 0 0);transform:translateY(${(1 - rv) * size * 0.3}px)">
         <span>${esc(L)}</span>${R !== undefined ? `<i style="opacity:${clamp((k - 0.35) / 0.2)}"></i><span>${esc(R)}</span>` : ''}</div>`;
     }
-    case 'txt': { // chữ: `size` (tỉ lệ chiều cao), `color`, `font` (blk|bld), `spaced` (giãn chữ), `cps` (gõ dần), `sub`
+    case 'txt': { // chữ: `size` (tỉ lệ chiều cao), `color`, `font` (blk|bld), `spaced` (giãn chữ), `cps` (gõ dần), `sub`, `halo` (quầng sáng sau chữ: true = trắng, hoặc mã màu) để chữ đọc rõ trên ảnh cận
       const size = (e.size ?? 0.045) * H, rise = easeOut(k / 0.5);
-      const style = `top:${y * H}px;font-size:${size}px;color:${e.color || '#ffffff'};opacity:${o * (e.cps ? 1 : rise)};transform:translateY(${e.cps ? 0 : (1 - rise) * size * 0.4}px);${e.spaced ? `letter-spacing:${e.spaced}em;` : ''}${filt}`;
+      const style = `top:${y * H}px;font-size:${size}px;color:${e.color || '#ffffff'};opacity:${o * (e.cps ? 1 : rise)};transform:translateY(${e.cps ? 0 : (1 - rise) * size * 0.4}px);${e.spaced ? `letter-spacing:${e.spaced}em;` : ''}${e.halo ? `text-shadow:0 0 ${0.18 * size}px ${e.halo === true ? 'rgba(255,255,255,.95)' : e.halo},0 0 ${0.06 * size}px ${e.halo === true ? 'rgba(255,255,255,.95)' : e.halo};` : ''}${filt}`;
       const sub = e.sub ? `<s style="color:${e.subColor || e.color || '#fff'};opacity:${clamp((k - (e.subAt ?? 0.4)) / 0.4)}">${esc(e.sub)}</s>` : '';
       const cur = e.cps && k * e.cps < Array.from(String(e.text)).length + 2 ? '<b class="cur"></b>' : '';
       return `<div class="adtxt ${e.font || 'blk'}" style="${style}">${esc(typed(e.text, k, e.cps)).replace(/\|/g, '<br>')}${cur}${sub}</div>`;

@@ -1,0 +1,12 @@
+10:12 UTC | Nhận việc | Đã đọc tài liệu, bắt đầu dựng quảng cáo ốp Giáng sinh
+10:13 UTC | Giọng | Đã tách nền ảnh (cutout.py --dark), đã lồng tiếng Bodi 1,2x: 20,7 giây, đã căn phụ đề
+10:14 UTC | Dựng | Đã viết scene.json 11 cảnh, đã dựng bản phác 2 khung/giây để soát bố cục
+10:16 UTC | Dựng | Bắt đầu dựng bản cuối 696 khung (30 fps, 23,2 giây)
+10:17 UTC | Dựng | Đã dựng xong output/final.mp4
+10:17 UTC | Kiểm định | Đã xem 12 khung bản cuối; chuẩn hóa âm lượng về -14 LUFS
+10:17 UTC | Dựng | Căn lại 4 câu phụ đề cho khớp lúc bắt đầu nói, dựng lại bản cuối
+10:17 UTC | Dựng | Bắt đầu dựng bản cuối 696 khung (30 fps, 23,2 giây)
+10:18 UTC | Dựng | Đã dựng xong output/final.mp4
+10:19 UTC | Bản tải về | Đã tạo bản Cao/Vừa/Nhẹ (renditions.py), phụ đề final.srt, ảnh bìa thumb.jpg
+10:19 UTC | Kiểm định | Đã ghi qa.md (ĐẠT), report.md, publish.md, notes.md
+10:19 UTC | Hoàn tất | XONG

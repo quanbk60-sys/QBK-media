@@ -196,7 +196,7 @@ Nền: `dark`, `light`, `deep`, `pink`, `end`. Khối (`adui.js`), đều nhận
 | `photo` | ảnh sản phẩm, phóng cận bằng `focus` [fx, fy] (điểm trong ảnh đặt tại x, y) và `s` (bề ngang ảnh so với màn hình) | `src`, `shadow`, `float`, `blur` |
 | `case` | hộp sạc đóng nắp vẽ SVG, `sx` co ngang để giả xoay | `s`, `sx`, `sk` |
 | `bignum` | số khổng lồ xám ánh kim, `"01|01"` thành 01•01 chấm đỏ | `size`, `y` |
-| `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub` | `size`, `color` |
+| `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub`, `halo` (quầng sáng sau chữ để đọc rõ trên ảnh cận) | `size`, `color` |
 | `streak` / `flash` / `waves` | vệt sáng, chớp trắng, sóng âm | `dur`, `h` |
 | `shopphone` | điện thoại trang sản phẩm | `src`, `name`, `shop`, `big`, `banner` |
 | `vstack` | thẻ ưu đãi có ô biểu tượng (`ticket`, `truck`, `tag`) | `items` [{icon, color, title, sub}] |
