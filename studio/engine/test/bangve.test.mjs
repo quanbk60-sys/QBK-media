@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert';
-import {createCanvas} from '@napi-rs/canvas';
-import {drawStroke, renderDoc, dense, flatten, PAPERS} from '../bangve/bangve.mjs';
+import {createCanvas, drawStroke, renderDoc, dense, flatten, PAPERS} from '../bangve/bangve.mjs';
 import mau from '../bangve/mau/ngu-phu-thuy-mac.mjs';
 
 const inked = cv => { const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 20) n++; return n; };

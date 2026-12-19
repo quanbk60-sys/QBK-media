@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Bảng vẽ QBK: dòng lệnh. Chạy trong studio/engine (cần npm ci một lần).
+// Bảng vẽ QBK: dòng lệnh. Chạy trong studio/engine (cần npm ci một lần trong studio/engine/bangve).
 //   node bangve/ve.mjs BUC_VE.json|.mjs --out ve.png               ảnh hoàn chỉnh
 //        --stages THU_MUC        ảnh sau từng bước (01-phac-net.png ...), để họa sĩ tự soát từng bước
 //        --upto N                chỉ vẽ N bước đầu
@@ -10,8 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {spawn} from 'node:child_process';
 import {pathToFileURL} from 'node:url';
-import {createCanvas} from '@napi-rs/canvas';
-import {renderDoc, newLayers, flatten, drawStroke, dense, strokeLength} from './bangve.mjs';
+import {createCanvas, renderDoc, renderSteps, newLayers, flatten, drawStroke, dense, strokeLength} from './bangve.mjs';
 
 const argv = process.argv.slice(2);
 const flag = k => argv.includes(k);
@@ -39,7 +38,7 @@ const transparent = flag('--transparent');
 if (opt('--out')) savePng(renderDoc(doc, {upto, transparent}), opt('--out'));
 if (opt('--stages')) {
   const dir = opt('--stages');
-  doc.steps.forEach((st, i) => savePng(renderDoc(doc, {upto: i + 1, transparent}), path.join(dir, `${String(i + 1).padStart(2, '0')}-${slug(st.name || 'buoc')}.png`)));
+  renderSteps(doc, (i, cv) => savePng(cv, path.join(dir, `${String(i).padStart(2, '0')}-${slug(doc.steps[i - 1].name || 'buoc')}.png`)), {transparent});
 }
 if (opt('--timelapse')) await timelapse(opt('--timelapse'));
 
@@ -52,9 +51,13 @@ async function timelapse(file) {
   const SPEED = {line: 900, ink: 650, brush: 900, wash: 1400, erase: 1200};
   const raw = items.map(({s}) => s.t === 'fill' ? 0.5 : s.t === 'seal' ? 0.5 : Math.min(2.5, Math.max(0.12, strokeLength(s) / (SPEED[s.t] || 900))));
   const HOLD = 2, PAUSE = 0.35, avail = Math.max(1, secs - HOLD - PAUSE * doc.steps.length);
-  const k = avail / raw.reduce((a, b) => a + b, 0);
+  // chia thời gian giữa các bước theo căn bậc ba của khối lượng: bước có hàng chục nghìn nét nhỏ (chi tiết)
+  // không được nuốt hết video, bước phác nét ít nét vẫn đủ lâu để người xem kịp thấy
+  const stepRaw = doc.steps.map(() => 0); items.forEach((it, i) => { stepRaw[it.step] += raw[i]; });
+  const stepW = stepRaw.map(r => r > 0 ? Math.cbrt(r) : 0), sumW = stepW.reduce((a, b) => a + b, 0) || 1;
+  const kStep = stepRaw.map((r, si) => r > 0 ? avail * stepW[si] / sumW / r : 0);
   const sched = []; let t = 0, prevStep = -1;
-  items.forEach((it, i) => { if (it.step !== prevStep) { t += PAUSE; prevStep = it.step; } sched.push({...it, t0: t, t1: t + raw[i] * k}); t += raw[i] * k; });
+  items.forEach((it, i) => { if (it.step !== prevStep) { t += PAUSE; prevStep = it.step; } const d = raw[i] * kStep[it.step]; sched.push({...it, t0: t, t1: t + d}); t += d; });
   const total = t + HOLD, frames = Math.ceil(total * fps);
   const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', `${OW}x${OH}`, '-r', String(fps), '-i', '-',
     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', '-movflags', '+faststart', path.resolve(file)], {stdio: ['pipe', 'inherit', 'inherit']});

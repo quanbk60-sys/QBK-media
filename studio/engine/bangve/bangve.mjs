@@ -2,7 +2,8 @@
 // Một bức vẽ = doc JSON gồm các bước (phác nét → mảng màu → khối → chi tiết → hoàn thiện), mỗi bước là danh sách nét.
 // Nét: line (bút phác), ink (bút lông thủy mặc), brush (cọ sơn), wash (mực loang, màu nước), fill (mảng màu), erase (tẩy), seal (dấu son).
 // Xem README.md cùng thư mục. Xuất PNG, ảnh từng bước, và timelapse MP4 phát lại từng nét.
-import {createCanvas, GlobalFonts} from '@napi-rs/canvas';
+import {createCanvas, GlobalFonts} from '@napi-rs/canvas'; // bản riêng của bangve/ (xem package.json)
+export {createCanvas};
 
 const FONT_DIR = new URL('../fonts/', import.meta.url).pathname;
 GlobalFonts.registerFromPath(FONT_DIR + 'Inter-Bold.otf', 'BVSans');
@@ -82,6 +83,15 @@ function fillRibbon(g, rb, S, ox, oy, taper = true) {
   // đầu tròn để nét ngắn không bị nhọn méo
   for (const i of (taper ? [0] : [0, S.length - 1])) { const r = left[i][2]; if (r > 0.5) { g.beginPath(); g.arc(S[i].x - ox, S[i].y - oy, r, 0, Math.PI * 2); g.fill(); } }
 }
+// Tấm nháp cho từng nét, đúng cỡ khung bao của nét. Không dùng chung một tấm lớn: thư viện canvas bản mới vẽ trễ (deferred),
+// dán một tấm lớn rồi xóa đi dùng tiếp buộc nó chép cả tấm mỗi nét, rất chậm.
+function scratch(w, h) { const off = createCanvas(w, h); return {off, g: off.getContext('2d')}; }
+// Dán tấm nháp lên ctx tại B.x, B.y. blur > 0: làm mờ ngay trên một tấm nhỏ cỡ nét rồi mới dán
+// (đặt filter trên canvas lớn khiến thư viện làm mờ cả khổ 1080x1920 mỗi nét, chậm hơn khoảng 40 lần).
+function paste(ctx, off, B, blur = 0) {
+  if (blur > 0) { const t = createCanvas(B.w, B.h), g = t.getContext('2d'); g.filter = `blur(${blur.toFixed(1)}px)`; g.drawImage(off, 0, 0); off = t; }
+  ctx.drawImage(off, B.x, B.y);
+}
 function cut(S, frac) { if (frac >= 1) return S; const n = Math.max(1, Math.round(S.length * clamp(frac))); return S.slice(0, n); }
 
 // ---------- vẽ một nét ----------
@@ -111,7 +121,7 @@ export function drawStroke(ctx, s, seed = 1, frac = 1) {
     }
     case 'ink': case 'brush': {
       const w = s.w ?? 20, pad = w * 2 + 12, B = bbox(full, pad);
-      const off = createCanvas(B.w, B.h), g = off.getContext('2d');
+      const {off, g} = scratch(B.w, B.h);
       const rough = s.rough ?? (s.t === 'ink' ? 0.16 : 0.1);
       const rb = ribbon(S, s, B.x, B.y, seed, rough);
       g.fillStyle = c; fillRibbon(g, rb, S, B.x, B.y, s.taper !== false && frac >= 1);
@@ -144,31 +154,37 @@ export function drawStroke(ctx, s, seed = 1, frac = 1) {
         g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1;
       }
       const bleed = s.bleed ?? (s.t === 'ink' ? 0.35 : 0);
-      if (bleed > 0) { ctx.globalAlpha = a * bleed; ctx.filter = `blur(${Math.max(1.5, w * 0.14).toFixed(1)}px)`; ctx.drawImage(off, B.x, B.y); ctx.filter = 'none'; }
-      ctx.globalAlpha = a; ctx.drawImage(off, B.x, B.y);
+      if (bleed > 0) { ctx.globalAlpha = a * bleed; paste(ctx, off, B, Math.max(1.5, w * 0.14)); }
+      ctx.globalAlpha = a; paste(ctx, off, B);
       break;
     }
     case 'wash': { // mực loang, màu nước: mảng mềm, mép nhòe
       const w = s.w ?? 60, soft = s.soft ?? 0.14, pad = w * 1.2 + 20, B = bbox(full, pad);
-      const off = createCanvas(B.w, B.h), g = off.getContext('2d');
+      const {off, g} = scratch(B.w, B.h);
       g.fillStyle = c;
       const rb = ribbon(S, {...s, taper: s.taper ?? false}, B.x, B.y, seed, s.rough ?? 0.25);
       fillRibbon(g, rb, S, B.x, B.y, false);
       // lõi mềm loang ra + một lớp gần sắc giữ hình, mép đọng mực nhẹ như giấy dó thấm nước
-      ctx.globalAlpha = a; ctx.filter = `blur(${Math.max(1, w * soft).toFixed(1)}px)`; ctx.drawImage(off, B.x, B.y);
-      ctx.globalAlpha = a * (s.core ?? 0.45); ctx.filter = `blur(${Math.max(0.8, w * 0.035).toFixed(1)}px)`; ctx.drawImage(off, B.x, B.y); ctx.filter = 'none';
+      ctx.globalAlpha = a; paste(ctx, off, B, Math.max(1, w * soft));
+      ctx.globalAlpha = a * (s.core ?? 0.45); paste(ctx, off, B, Math.max(0.8, w * 0.035));
       break;
     }
-    case 'fill': { // mảng màu kín. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô
-      ctx.globalAlpha = a; ctx.fillStyle = c;
-      if (s.fade) { // fade: [y0, y1] mờ dần theo chiều dọc (chân núi tan vào sương)
-        const [r0, g0, b0] = hexRgb(c), gr = ctx.createLinearGradient(0, s.fade[0], 0, s.fade[1]);
-        gr.addColorStop(0, `rgba(${r0},${g0},${b0},1)`); gr.addColorStop(1, `rgba(${r0},${g0},${b0},0)`); ctx.fillStyle = gr;
+    case 'fill': { // mảng màu kín. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô. fade: [y0, y1] mờ dần theo chiều dọc
+      const soft = s.soft ?? 0, edge = s.edge && frac >= 1 ? s.edge : 0, B = bbox(S, soft * 3 + edge * 2 + 4);
+      const {off, g} = scratch(B.w, B.h);
+      g.translate(-B.x, -B.y); g.fillStyle = c;
+      if (s.fade) { // chân núi tan vào sương
+        const [r0, g0, b0] = hexRgb(c), gr = g.createLinearGradient(0, s.fade[0], 0, s.fade[1]);
+        gr.addColorStop(0, `rgba(${r0},${g0},${b0},1)`); gr.addColorStop(1, `rgba(${r0},${g0},${b0},0)`); g.fillStyle = gr;
       }
-      const path = () => { ctx.beginPath(); ctx.moveTo(S[0].x, S[0].y); for (const q of S) ctx.lineTo(q.x, q.y); ctx.closePath(); };
-      if (s.soft) ctx.filter = `blur(${s.soft}px)`;
-      path(); ctx.fill(); ctx.filter = 'none';
-      if (s.edge && frac >= 1) { ctx.globalAlpha = a * 0.5; ctx.strokeStyle = shade(c, -0.25); ctx.lineWidth = s.edge; ctx.filter = `blur(${Math.max(0.6, s.edge * 0.4)}px)`; path(); ctx.stroke(); ctx.filter = 'none'; }
+      const path = () => { g.beginPath(); g.moveTo(S[0].x, S[0].y); for (const q of S) g.lineTo(q.x, q.y); g.closePath(); };
+      path(); g.fill();
+      ctx.globalAlpha = a; paste(ctx, off, B, soft);
+      if (edge) {
+        const e = scratch(B.w, B.h); e.g.translate(-B.x, -B.y); e.g.strokeStyle = shade(c, -0.25); e.g.lineWidth = edge;
+        e.g.beginPath(); e.g.moveTo(S[0].x, S[0].y); for (const q of S) e.g.lineTo(q.x, q.y); e.g.closePath(); e.g.stroke();
+        ctx.globalAlpha = a * 0.5; paste(ctx, e.off, B, Math.max(0.6, edge * 0.4));
+      }
       break;
     }
     default: throw new Error(`Nét không rõ loại "${s.t}"`);
@@ -239,6 +255,17 @@ export function newLayers(doc) {
   const W = doc.w ?? 1080, H = doc.h ?? 1920;
   const paper = createCanvas(W, H); if (doc.paper !== 'none') paintPaper(paper.getContext('2d'), W, H, doc.paper ?? 'giay-do');
   return {W, H, paper, art: createCanvas(W, H)};
+}
+// Vẽ một lượt, gọi onStep(i, canvas đã ghép) sau mỗi bước (i tính từ 1). Dùng cho --stages: không vẽ lại từ đầu mỗi bước.
+export function renderSteps(doc, onStep, {transparent = false} = {}) {
+  const L = newLayers(doc), g = L.art.getContext('2d'), items = flatten(doc);
+  const out = transparent ? null : createCanvas(L.W, L.H), o = out?.getContext('2d');
+  let k = 0;
+  doc.steps.forEach((st, si) => {
+    while (k < items.length && items[k].step === si) { drawStroke(g, items[k].s, items[k].seed); k++; }
+    if (transparent) return onStep(si + 1, L.art);
+    o.clearRect(0, 0, L.W, L.H); o.drawImage(L.paper, 0, 0); o.drawImage(L.art, 0, 0); onStep(si + 1, out);
+  });
 }
 // Vẽ đến hết bước `upto` (tính từ 1). Trả về canvas đã ghép giấy + nét.
 export function renderDoc(doc, {upto = Infinity, transparent = false} = {}) {

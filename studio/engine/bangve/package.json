@@ -1,0 +1,1 @@
+{"name":"qbk-bang-ve","private":true,"type":"module","description":"Bảng vẽ QBK. Dùng @napi-rs/canvas bản mới riêng: bản 0.1.x của engine rò bộ nhớ khi drawImage một canvas, bức vẽ hàng chục nghìn nét sẽ tràn RAM.","dependencies":{"@napi-rs/canvas":"1.2.1"}}
