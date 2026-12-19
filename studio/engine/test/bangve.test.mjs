@@ -33,3 +33,11 @@ test('bức vẽ mẫu: đủ bước, vẽ dần thêm mực qua từng bước
   assert.ok(a > 1000 && b > a, `${a} → ${b}`);
   for (const k of Object.keys(PAPERS)) assert.ok(renderDoc({w: 64, h: 64, paper: k, steps: [{name: 'x', strokes: []}]}).width === 64);
 });
+test('băng keo che: clip chỉ giữ trong vùng, clipOut chừa vùng', () => {
+  const sq = [[0, 0], [100, 0], [100, 100], [0, 100]], box = [[20, 20], [80, 20], [80, 80], [20, 80]];
+  const a = createCanvas(100, 100); drawStroke(a.getContext('2d'), {t: 'fill', c: '#000000', soft: 0, p: sq, clip: box}, 1);
+  const b = createCanvas(100, 100); drawStroke(b.getContext('2d'), {t: 'fill', c: '#000000', soft: 0, p: sq, clipOut: [box]}, 1);
+  const px = (cv, x, y) => cv.getContext('2d').getImageData(x, y, 1, 1).data[3];
+  assert.ok(px(a, 50, 50) > 200 && px(a, 5, 5) < 30, 'clip');
+  assert.ok(px(b, 50, 50) < 30 && px(b, 5, 5) > 200, 'clipOut');
+});

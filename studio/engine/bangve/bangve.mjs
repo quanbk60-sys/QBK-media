@@ -96,7 +96,26 @@ function cut(S, frac) { if (frac >= 1) return S; const n = Math.max(1, Math.roun
 
 // ---------- vẽ một nét ----------
 // frac < 1: nét đang vẽ dở (timelapse). Độ dài và độ khô tính theo cả nét để nét dở trùng với nét xong.
+// Băng keo che (masking) như họa sĩ màu nước: clip = chỉ tô trong vùng, clipOut = tô quanh, chừa vùng.
+// Mỗi cái là một đa giác hoặc danh sách đa giác; mép được làm mượt giống hệt nét fill nên khớp với hình đã tô.
+const polys = v => !v || !v.length ? [] : Array.isArray(v[0]?.[0]) ? v.filter(P => P.length > 2) : v.length > 2 ? [v] : [];
+function maskPath(g, poly) { const D = dense(poly, 3, true); g.moveTo(D[0].x, D[0].y); for (const q of D) g.lineTo(q.x, q.y); g.closePath(); }
 export function drawStroke(ctx, s, seed = 1, frac = 1) {
+  if (s.clip || s.clipOut) {
+    const W = ctx.canvas.width, H = ctx.canvas.height, tmp = createCanvas(W, H), g = tmp.getContext('2d');
+    drawStroke(g, {...s, clip: undefined, clipOut: undefined}, seed, frac);
+    g.fillStyle = '#000';
+    const ins = polys(s.clip);
+    if (ins.length) { // giữ phần trong hợp các vùng clip
+      const keep = createCanvas(W, H), k = keep.getContext('2d'); k.fillStyle = '#000';
+      for (const P of ins) { k.beginPath(); maskPath(k, P); k.fill(); }
+      g.globalCompositeOperation = 'destination-in'; g.drawImage(keep, 0, 0);
+    }
+    g.globalCompositeOperation = 'destination-out';
+    for (const P of polys(s.clipOut)) { g.beginPath(); maskPath(g, P); g.fill(); }
+    ctx.drawImage(tmp, 0, 0);
+    return;
+  }
   const a = s.a ?? 1, c = s.c ?? '#1B1A17';
   if (s.t === 'seal') return drawSeal(ctx, s, frac);
   if (!s.p || !s.p.length) return;
@@ -169,11 +188,14 @@ export function drawStroke(ctx, s, seed = 1, frac = 1) {
       ctx.globalAlpha = a * (s.core ?? 0.45); paste(ctx, off, B, Math.max(0.8, w * 0.035));
       break;
     }
-    case 'fill': { // mảng màu kín. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô. fade: [y0, y1] mờ dần theo chiều dọc
+    case 'fill': { // mảng màu kín. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô. fade: [y0, y1] mờ dần theo chiều dọc. grad: chuyển màu
       const soft = s.soft ?? 0, edge = s.edge && frac >= 1 ? s.edge : 0, B = bbox(S, soft * 3 + edge * 2 + 4);
       const {off, g} = scratch(B.w, B.h);
       g.translate(-B.x, -B.y); g.fillStyle = c;
-      if (s.fade) { // chân núi tan vào sương
+      if (s.grad) { // grad: [x0, y0, x1, y1, màu2]: chuyển màu từ c sang màu2 (tô khối sáng tối)
+        const [x0, y0, x1, y1, c2] = s.grad, gr = g.createLinearGradient(x0, y0, x1, y1);
+        gr.addColorStop(0, c); gr.addColorStop(1, c2); g.fillStyle = gr;
+      } else if (s.fade) { // chân núi tan vào sương
         const [r0, g0, b0] = hexRgb(c), gr = g.createLinearGradient(0, s.fade[0], 0, s.fade[1]);
         gr.addColorStop(0, `rgba(${r0},${g0},${b0},1)`); gr.addColorStop(1, `rgba(${r0},${g0},${b0},0)`); g.fillStyle = gr;
       }

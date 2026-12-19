@@ -47,7 +47,7 @@ File `.json`, hoặc `.mjs` có `export default` (dùng hàm và vòng lặp cho
 | `ink` | Bút lông thủy mặc: mép sần, đầu và cuối nét vuốt nhọn, bút khô để vệt trắng, mực thấm | `w`, `dry` (0–1), `bleed`, `rough`, `taper: false` |
 | `brush` | Cọ sơn: vệt lông sáng tối trong nét | `w`, `vary`, `dry` |
 | `wash` | Mực loang, màu nước: mảng mềm, mép nhòe | `w`, `soft`, `core` |
-| `fill` | Mảng màu kín | `soft` (px), `edge` (viền đọng màu), `fade: [y0, y1]` (mờ dần, như chân núi tan vào sương) |
+| `fill` | Mảng màu kín | `soft` (px), `edge` (viền đọng màu), `fade: [y0, y1]` (mờ dần, như chân núi tan vào sương), `grad: [x0, y0, x1, y1, màu2]` (chuyển màu để lên khối) |
 | `erase` | Tẩy | `w` |
 | `seal` | Dấu son | `x`, `y`, `size`, `text` |
 
