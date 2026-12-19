@@ -1,0 +1,36 @@
+import test from 'node:test';
+import assert from 'node:assert';
+import {createCanvas} from '@napi-rs/canvas';
+import {drawStroke, renderDoc, dense, flatten, PAPERS} from '../bangve/bangve.mjs';
+import mau from '../bangve/mau/ngu-phu-thuy-mac.mjs';
+
+const inked = cv => { const d = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 20) n++; return n; };
+
+test('mọi loại nét đều vẽ ra mực, kể cả nét đang vẽ dở', () => {
+  const pts = [[20, 100], [100, 60], [180, 110], [260, 80]];
+  const strokes = [{t: 'line', w: 4, p: pts}, {t: 'line', w: 3, jit: 2, p: pts}, {t: 'ink', w: 30, p: pts.map(q => [...q, 1])}, {t: 'brush', w: 30, c: '#2E6E8E', p: pts},
+    {t: 'wash', w: 50, c: '#777777', a: 0.5, p: pts}, {t: 'fill', c: '#C8402A', fade: [60, 120], p: pts}, {t: 'seal', x: 150, y: 100, size: 60, text: 'QBK'}, {t: 'ink', w: 20, p: [[50, 50]]}];
+  for (const s of strokes) for (const frac of [0.3, 1]) {
+    const cv = createCanvas(300, 200); drawStroke(cv.getContext('2d'), s, 3, frac);
+    assert.ok(inked(cv) > 30, `${s.t} frac=${frac}`);
+  }
+});
+test('tẩy xóa được nét đã vẽ', () => {
+  const cv = createCanvas(200, 100), g = cv.getContext('2d');
+  drawStroke(g, {t: 'line', w: 30, p: [[10, 50], [190, 50]]}, 1); const before = inked(cv);
+  drawStroke(g, {t: 'erase', w: 40, p: [[10, 50], [190, 50]]}, 2);
+  assert.ok(before > 3000 && inked(cv) < before / 10);
+});
+test('nội suy nét giữ đúng điểm đầu cuối và lực bút', () => {
+  const D = dense([[0, 0, 0.5], [100, 0, 1], [200, 50, 0.2]], 2);
+  assert.deepStrictEqual([D[0].x, D[0].y, D[0].p], [0, 0, 0.5]);
+  assert.deepStrictEqual([D.at(-1).x, D.at(-1).y, D.at(-1).p], [200, 50, 0.2]);
+  assert.ok(D.at(-1).L > 200 && D.every(q => Number.isFinite(q.nx)));
+});
+test('bức vẽ mẫu: đủ bước, vẽ dần thêm mực qua từng bước', () => {
+  assert.ok(mau.steps.length === 5 && flatten(mau).length > 50);
+  const small = {...mau, paper: 'none'};
+  const a = inked(renderDoc(small, {upto: 2, transparent: true})), b = inked(renderDoc(small, {transparent: true}));
+  assert.ok(a > 1000 && b > a, `${a} → ${b}`);
+  for (const k of Object.keys(PAPERS)) assert.ok(renderDoc({w: 64, h: 64, paper: k, steps: [{name: 'x', strokes: []}]}).width === 64);
+});
