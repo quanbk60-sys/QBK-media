@@ -22,20 +22,44 @@ W, H = 1080, 1920
 STYLES = {  # paper, cách tô mảng lớn, độ đậm nét cọ, màu và độ đậm viền mực
     'mau-nuoc': dict(paper={'color': '#EFE9DC', 'grain': 0.5, 'fiber': 0.2, 'vignette': 0.08}, alpha=0.86, ink=0.6),
     'son-dau':  dict(paper={'color': '#E9E2D2', 'grain': 0.4, 'fiber': 0, 'vignette': 0.1}, alpha=0.97, ink=0.25),
-    'thuy-mac': dict(paper='giay-do', alpha=0.8, ink=0.85, gray=True),
+    # thủy mặc: sắc mực xám, giữ chút đỏ son, sáng hơn để chừa giấy; khối bằng mực loang, chi tiết bằng bút lông
+    'thuy-mac': dict(paper='giay-do', alpha=0.8, ink=0.85, gray=True, keep_red=True, curve=1.7, ink_clean=(28, 4, 70), tint='#EEE6D3',
+                     shade='wash', detail='brush'),
 }
 
 
-def load(path):
+def load(path, fit='cover', crop=0.0):
     im = cv2.imread(path, cv2.IMREAD_COLOR)
     if im is None:  # webp hoặc định dạng OpenCV không đọc được: thử Pillow
         from PIL import Image
         im = cv2.cvtColor(np.array(Image.open(path).convert('RGB')), cv2.COLOR_RGB2BGR)
+    if crop > 0:  # cắt bỏ khung viền tranh mẫu (tỉ lệ mỗi cạnh)
+        h, w = im.shape[:2]
+        dy, dx = round(h * crop), round(w * crop)
+        im = im[dy:h - dy, dx:w - dx]
     h, w = im.shape[:2]
+    if fit == 'contain':  # đặt cả tranh vào giữa khung, chừa giấy trên dưới (màu giấy lấy theo viền tranh mẫu)
+        s = min(W / w, H / h)
+        im = cv2.resize(im, (round(w * s), round(h * s)), interpolation=cv2.INTER_AREA)
+        edge = np.concatenate([im[:4].reshape(-1, 3), im[-4:].reshape(-1, 3), im[:, :4].reshape(-1, 3), im[:, -4:].reshape(-1, 3)])
+        out = np.ones((H, W, 3), np.uint8) * np.median(edge, axis=0).astype(np.uint8)
+        y0, x0 = (H - im.shape[0]) // 2, (W - im.shape[1]) // 2
+        out[y0:y0 + im.shape[0], x0:x0 + im.shape[1]] = im
+        inside = np.zeros((H, W), np.float32); inside[y0:y0 + im.shape[0], x0:x0 + im.shape[1]] = 1
+        return cv2.cvtColor(out, cv2.COLOR_BGR2RGB), inside
     s = max(W / w, H / h)  # phủ kín khung rồi cắt giữa
     im = cv2.resize(im, (round(w * s), round(h * s)), interpolation=cv2.INTER_AREA)
     y0, x0 = (im.shape[0] - H) // 2, (im.shape[1] - W) // 2
-    return cv2.cvtColor(im[y0:y0 + H, x0:x0 + W], cv2.COLOR_BGR2RGB)
+    return cv2.cvtColor(im[y0:y0 + H, x0:x0 + W], cv2.COLOR_BGR2RGB), np.ones((H, W), np.float32)
+
+
+def feather(inside, seed, margin=110):
+    """Mép tranh tan dần vào giấy, mép lởm chởm như mực loang (thay cho khung chữ nhật cứng)."""
+    d = cv2.distanceTransform((inside > 0).astype(np.uint8), cv2.DIST_L2, 5)
+    rs = np.random.RandomState(seed)
+    n = cv2.resize(rs.rand(H // 40 + 1, W // 40 + 1).astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC)
+    m = np.clip((d - margin * 0.15 - n * margin * 0.7) / (margin * 0.5), 0, 1)
+    return m * m * (3 - 2 * m)
 
 
 hexc = lambda c: '#%02X%02X%02X' % tuple(int(round(v)) for v in c)
@@ -110,6 +134,8 @@ def paint_layer(ref, canvas, R, thresh, max_len, rnd, st, kind, cap=None, mask=N
              'p': [[round(p[0]), round(p[1])] for p in pts]}
         if kind == 'brush':  # cọ nhỏ gần như không để vệt lông, đỡ rối mắt
             s.update(taper=False, dry=0.05 if R > 4 else 0, rough=0.08, vary=0.12 if R > 4 else 0.05)
+        elif kind == 'ink':  # bút lông: đầu nét vuốt nhọn, có vệt khô, mực thấm nhẹ
+            s.update(dry=0.18, bleed=0.3, rough=0.12)
         else:
             s.update(soft=0.1, core=0.7, rough=0.15)
         strokes.append(s)
@@ -150,9 +176,13 @@ def block_in(ref, canvas, k, st, seed=1, scale=8, min_area=60):
     comps.sort(key=lambda c: -c[0])
     grow = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (13, 13))
     out = []
+    tint = st.get('tint')  # thủy mặc: khối cùng màu giấy thì chừa giấy, không tô
+    skip = to_lab(np.array([[[int(tint[i:i + 2], 16) for i in (1, 3, 5)]]], np.float32))[0, 0] if tint else None
     for i, (_, li, m) in enumerate(comps):
+        if skip is not None and np.linalg.norm(cen[li] - skip) < 5:
+            continue
         big = (cv2.GaussianBlur(cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR), (0, 0), scale * 0.6) > 0.5).astype(np.uint8)
-        if i:  # khối đầu tiên (lớn nhất) phủ nền; các khối sau gối mép
+        if i or tint:  # khối đầu tiên (lớn nhất) phủ nền; các khối sau gối mép. Thủy mặc thì nền là giấy, không phủ
             big = cv2.dilate(big, grow)
         else:
             big[:] = 1
@@ -171,9 +201,19 @@ def block_in(ref, canvas, k, st, seed=1, scale=8, min_area=60):
 def ink_lines(ref, st, n_max=1400):
     g = cv2.cvtColor(ref, cv2.COLOR_RGB2GRAY)
     bh = cv2.morphologyEx(g, cv2.MORPH_BLACKHAT, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (9, 9)))
-    m = (cv2.GaussianBlur(bh, (3, 3), 0) > 20).astype(np.uint8) * 255
+    clean = st.get('ink_clean')  # (ngưỡng, độ thuôn tối thiểu, độ dài miễn xét thuôn): bỏ vệt vân vải vụn, chỉ giữ nét thật
+    m = (cv2.GaussianBlur(bh, (3, 3), 0) > (clean[0] if clean else 20)).astype(np.uint8) * 255
     cs, _ = cv2.findContours(m, cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE)
-    cs = sorted((c for c in cs if cv2.arcLength(c, True) > 30), key=lambda c: -cv2.arcLength(c, True))[:n_max]
+
+    def keep(c):
+        if cv2.arcLength(c, True) <= 30:
+            return False
+        if not clean:
+            return True
+        (_, _), (rw, rh), _ = cv2.minAreaRect(c)
+        L, S = max(rw, rh), max(1.0, min(rw, rh))
+        return L >= clean[2] or L / S >= clean[1]
+    cs = sorted((c for c in cs if keep(c)), key=lambda c: -cv2.arcLength(c, True))[:n_max]
     out = []
     for c in cs:
         p = cv2.approxPolyDP(c, 1.0, True)[:, 0, :]
@@ -216,12 +256,33 @@ def main():
     ap.add_argument('--detail', type=float, default=1.0, help='>1 vẽ kỹ hơn (nhiều nét hơn)')
     ap.add_argument('--seed', type=int, default=1)
     ap.add_argument('--title', default='Vẽ theo mẫu')
+    ap.add_argument('--fit', default='cover', choices=['cover', 'contain'], help='contain: giữ trọn tranh mẫu, chừa giấy hai đầu')
+    ap.add_argument('--seal', default='', help='chữ trên dấu son góc dưới phải, | để xuống dòng (vd "VÕ|TÒNG")')
+    ap.add_argument('--crop', type=float, default=0.0, help='cắt viền tranh mẫu, tỉ lệ mỗi cạnh (vd 0.03)')
     a = ap.parse_args()
     st, rnd = STYLES[a.style], random.Random(a.seed)
-    ref = load(a.mau)
+    ref, inside = load(a.mau, a.fit, a.crop)
     if st.get('gray'):
-        ref = cv2.cvtColor(cv2.cvtColor(ref, cv2.COLOR_RGB2GRAY), cv2.COLOR_GRAY2RGB)
-    paper = np.array([0xEF, 0xE9, 0xDC], np.float32)
+        g = cv2.cvtColor(ref, cv2.COLOR_RGB2GRAY).astype(np.float32)
+        fm = feather(inside, a.seed)
+        g = 240 + (g - 240) * fm  # ngoài tranh là giấy trắng, mép tan vào giấy
+        if st.get('lighten'):  # nhạt bớt cho giống mực pha nước, giấy được thở
+            g = 240 - (240 - np.minimum(g, 240)) * st['lighten']
+        if st.get('curve'):  # đường cong mực: vùng sáng lùi về màu giấy, vùng đậm giữ nguyên độ đậm
+            t = 1 - np.minimum(g, 240) / 240
+            g = 240 * (1 - t ** st['curve'])
+        if st.get('tint'):  # mực trên giấy: chỗ trắng nhất đúng màu giấy, không xám lạnh
+            tint = np.array([int(st['tint'][i:i + 2], 16) for i in (1, 3, 5)], np.float32)
+            gray = np.clip(g[..., None] / 240 * tint, 0, 255).astype(np.uint8)
+        else:
+            gray = cv2.cvtColor(np.clip(g, 0, 255).astype(np.uint8), cv2.COLOR_GRAY2RGB)
+        if st.get('keep_red'):  # giữ chút đỏ son (chuỗi hạt, túi, dấu) như tranh thủy mặc điểm son
+            hsv = cv2.cvtColor(ref, cv2.COLOR_RGB2HSV)
+            red = (((hsv[..., 0] < 10) | (hsv[..., 0] > 170)) & (hsv[..., 1] > 90) & (hsv[..., 2] > 60)).astype(np.float32)
+            red = (cv2.GaussianBlur(red, (0, 0), 1.5) * fm)[..., None]
+            gray = (gray * (1 - 0.8 * red) + ref * 0.8 * red).astype(np.uint8)
+        ref = gray
+    paper = np.array([int(st['tint'][i:i + 2], 16) for i in (1, 3, 5)] if st.get('tint') else [0xEF, 0xE9, 0xDC], np.float32)
     canvas = np.ones((H, W, 3), np.float32) * paper
     # bản đồ chi tiết: nơi nhiều cạnh (mặt, tay, lá) được cọ nhỏ ưu tiên
     edges = cv2.Canny(cv2.cvtColor(ref, cv2.COLOR_RGB2GRAY), 60, 140).astype(np.float32) / 255
@@ -234,12 +295,13 @@ def main():
     steps = [
         {'name': 'Phác nét', 'strokes': sk},
         {'name': 'Mảng màu lớn', 'strokes': block_in(ref, canvas, 8, st, a.seed) + reink},
-        {'name': 'Khối sáng tối', 'strokes': paint_layer(ref, canvas, 22, 3, 8, rnd, st, 'brush', cap=int(4000 * k), palette=pal)
-                                        + paint_layer(ref, canvas, 12, 9, 10, rnd, st, 'brush', cap=int(5000 * k), palette=pal)},
-        {'name': 'Chi tiết', 'strokes': paint_layer(ref, canvas, 6, 9, 12, rnd, st, 'brush', cap=int(9000 * k), mask=detail)
-                                   + paint_layer(ref, canvas, 3, 12, 10, rnd, st, 'brush', cap=int(9000 * k), mask=detail)
-                                   + paint_layer(ref, canvas, 2, 14, 8, rnd, st, 'brush', cap=int(7000 * k), mask=detail ** 2)},
-        {'name': 'Viền mực, nét sáng', 'strokes': ink_lines(ref, st) + light_lines(ref)},
+        {'name': 'Khối sáng tối', 'strokes': paint_layer(ref, canvas, 22, 3, 8, rnd, st, st.get('shade', 'brush'), cap=int(4000 * k), palette=pal)
+                                        + paint_layer(ref, canvas, 12, 9, 10, rnd, st, st.get('shade', 'brush'), cap=int(5000 * k), palette=pal)},
+        {'name': 'Chi tiết', 'strokes': paint_layer(ref, canvas, 6, 9, 12, rnd, st, st.get('detail', 'brush'), cap=int(9000 * k), mask=detail)
+                                   + paint_layer(ref, canvas, 3, 12, 10, rnd, st, st.get('detail', 'brush'), cap=int(9000 * k), mask=detail)
+                                   + paint_layer(ref, canvas, 2, 14, 8, rnd, st, st.get('detail', 'brush'), cap=int(7000 * k), mask=detail ** 2)},
+        {'name': 'Viền mực, nét sáng', 'strokes': ink_lines(ref, st) + light_lines(ref) +
+         ([{'t': 'seal', 'x': 930, 'y': 1790, 'size': 120, 'text': a.seal.replace('|', '\n')}] if a.seal else [])},
     ]
     doc = {'title': a.title, 'style': a.style, 'w': W, 'h': H, 'paper': st['paper'], 'steps': steps}
     with open(a.ra, 'w') as f:

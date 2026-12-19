@@ -225,8 +225,12 @@ function drawSeal(ctx, s, frac) { // dấu son: ô vuông đỏ mép sần, ch�
   pts.forEach((p, i) => i ? g.lineTo(p[0], p[1]) : g.moveTo(p[0], p[1])); g.closePath(); g.fill();
   if (s.text) {
     g.globalCompositeOperation = 'destination-out'; g.fillStyle = '#000'; g.textAlign = 'center'; g.textBaseline = 'middle';
-    const lines = String(s.text).split('\n'), fs = sz * (lines.length > 1 ? 0.36 : 0.5);
-    g.font = `${fs}px BVSans`; lines.forEach((ln, i) => g.fillText(ln, 4 + sz / 2, 4 + sz / 2 + (i - (lines.length - 1) / 2) * fs * 1.05));
+    const lines = String(s.text).split('\n');
+    let fs = sz * (lines.length > 1 ? 0.36 : 0.5);
+    g.font = `${fs}px BVSans`;
+    const wid = Math.max(...lines.map(ln => g.measureText(ln).width)); // chữ dài thì thu nhỏ cho nằm gọn trong dấu
+    if (wid > sz * 0.8) { fs *= sz * 0.8 / wid; g.font = `${fs}px BVSans`; }
+    lines.forEach((ln, i) => g.fillText(ln, 4 + sz / 2, 4 + sz / 2 + (i - (lines.length - 1) / 2) * fs * 1.05));
   }
   for (let i = 0; i < 40; i++) { g.globalCompositeOperation = 'destination-out'; g.fillStyle = `rgba(0,0,0,${(r() * 0.6).toFixed(2)})`; g.fillRect(4 + r() * sz, 4 + r() * sz, 1 + r() * 3, 1 + r() * 2); }
   ctx.save(); ctx.globalAlpha = (s.a ?? 0.92) * clamp(frac); ctx.drawImage(off, x - 4, y - 4); ctx.restore();

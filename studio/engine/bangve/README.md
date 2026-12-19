@@ -14,9 +14,12 @@ pip install opencv-python-headless numpy
 python3 studio/tools/ve_theo_mau.py MAU.jpg ra.json --style mau-nuoc --detail 2
 cd studio/engine && node bangve/ve.mjs ra.json --out ve.png --stages buoc/ --timelapse ve.mp4 --secs 40
 ```
-- `--style`: `mau-nuoc` (màu nước viền mực), `son-dau` (cọ sơn phủ kín), `thuy-mac` (chuyển xám, mực loang).
+- `--style`: `mau-nuoc` (màu nước viền mực), `son-dau` (cọ sơn phủ kín), `thuy-mac` (mực trên giấy dó: vùng sáng lùi về màu giấy, vùng đậm giữ đậm, giữ chút đỏ son, mép tranh tan vào giấy, bỏ vệt vân vải vụn).
+- `--fit contain`: giữ trọn tranh mẫu, chừa giấy hai đầu. `--crop 0.025`: cắt khung viền tranh mẫu. `--seal "VÕ|TÒNG"`: dấu son góc dưới phải (`|` để xuống dòng).
 - `--detail`: số nét ở bước chi tiết. Mặc định 1; dùng 2 khi cần thấy rõ mặt người.
 - Mẫu có thể là ảnh người dùng gửi hoặc ảnh họ tạo bên Gemini. Không vẽ lại tranh có bản quyền của người khác.
+- Mẫu miễn phí khác: tranh cổ thuộc phạm vi công cộng trên Wikimedia Commons. Ghi rõ tác giả và nguồn.
+- Ví dụ thủy mặc: `mau/vo-tong-mau-kuniyoshi.jpg` (Utagawa Kuniyoshi, 1798–1861, phạm vi công cộng, https://commons.wikimedia.org/wiki/File:Utagawa_Kuniyoshi_-_水滸傳_-_武松.jpg) cho ra `mau/out/vo-tong-thuy-mac*`. Lệnh: `--style thuy-mac --fit contain --crop 0.025 --detail 2 --seal "VÕ|TÒNG"`. Khoảng 51 nghìn nét.
 - Ví dụ: `mau/ba-me-giong-mau.jpg` cho ra `mau/out/ba-me-giong*.jpg` và timelapse. Bức này 5 bước, khoảng 62 nghìn nét, vẽ xong trong khoảng 2 phút.
 
 ## Chạy
