@@ -30,5 +30,10 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - "Các phong cách giống hệt nhau, chỉ khác nền" là lỗi. Mỗi phong cách có ngữ pháp riêng (nét, cách tô, cách hiện hình, chuyển cảnh, phụ đề), xem SCENE_FORMAT.md, mục "Ngữ pháp phong cách". Đạo diễn còn phải đổi cả bố cục và nhịp cho hợp phong cách.
 - Học từ mẫu 3D thực tế thì dựng bằng `studio/engine3d/`, không thay bằng nét vẽ trên giấy. Video làm đá bản nét vẽ đã bị người dùng chê "khác hoàn toàn mẫu".
 
+## Họa sĩ vẽ tranh (người dùng, 19/12/2026)
+- Code vẽ lại theo ảnh thì giống, nhưng tự tưởng tượng thì rất xấu. Vẽ nhân vật hoặc cảnh minh họa thì **học từ thư viện hình** `studio/bangve/thu-vien/` theo skill `luyen-hoa-si`: mượn tỉ lệ, màu, nét, bố cục của mẫu, tính khớp bằng ràng buộc thật, vẽ đủ 5 bước, tự chấm trước khi gửi.
+- Không tạo ảnh bằng AI rồi vẽ lại. Người dùng có thể gửi thêm hình để họa sĩ học.
+- Chính Nhà sản xuất (model chính) vẽ phần này, không giao agent model nhẹ.
+
 ## Vận hành
 - **Tiết kiệm hạn mức:** dựng video ở session mới (do app gọi), không trong chat dài. Biên kịch dùng Sonnet (Opus chỉ cho chủ đề nhạy cảm), đạo diễn kiêm dựng phim, kiểm định nhẹ, họa sĩ chỉ khi thiếu đồ. *(Người dùng, 08/11/2026)*
