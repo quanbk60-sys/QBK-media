@@ -1,17 +1,10 @@
-# Kịch bản: Ốp lưng Giáng sinh (~23 giây, giọng Bodi 1,2x)
+# Kịch bản (vòng sửa 1): Ốp lưng Giáng sinh (~16,5 giây, giọng Gemini Leda, tốc độ gốc)
 
 | Giây | Cảnh (scene.json) | Lời | Chữ trên hình |
 |---|---|---|---|
-| 0–1,9 | Nền tối, cận ngôi sao vàng xoay nhẹ, vệt sáng | Giáng sinh đang đến gần rồi! | GIÁNG SINH ĐẾN RỒI |
-| 1,9–4,2 | "25.12" khổng lồ chấm đỏ, ốp trồi lên dưới đèn rọi, chớp trắng | Khoác cho chiếc điện thoại một chiếc áo mới thật xinh. | 25•12 · MÙA GIÁNG SINH |
-| 4,2–6,9 | Phông sáng, ốp xoay vào giữa | Ốp lưng xanh pastel dịu nhẹ, | Ốp lưng / xanh pastel |
-| 6,9–8,6 | Cận cây thông, tiền cảnh mờ | cây thông thêu nổi từng vòng chỉ nhiều màu. | Cây thông thêu nổi / từng vòng chỉ nhiều màu |
-| 8,6–10,2 | Cận hạt châu, vệt sáng | Hạt châu đỏ, vàng lấp lánh, | Hạt châu lấp lánh |
-| 10,2–11,8 | Cận ngôi sao | ngôi sao vàng trên đỉnh, | Ngôi sao vàng |
-| 11,8–13,4 | Cận hạt tuyết | và tuyết trắng rải khắp mặt lưng. | Tuyết trắng khắp mặt lưng |
-| 13,4–15,7 | Cận chữ Merry Christmas | Dòng chữ Merry Christmas nhỏ xinh, | LỜI CHÚC GIÁNG SINH |
-| 15,7–17,75 | Nền tối, ốp toàn thân lắc nhẹ | gửi trọn không khí Noel. | KHÔNG KHÍ NOEL |
-| 17,75–20 | Phông sáng, ốp có bóng đổ | Món quà ý nghĩa cho người thương mùa lễ này. | Quà tặng / mùa Noel |
-| 20–23,2 | Màn kết nền tối ánh đỏ | Đặt ngay hôm nay! | 25•12 · Ốp lưng Giáng sinh · MERRY CHRISTMAS · nút ĐẶT NGAY / Săn ngay mùa Noel |
+| 0–3,3 | Nền tối đèn rọi, "25•12" khổng lồ chấm đỏ, ốp trồi lên vừa xoay một vòng 3D, vệt sáng lướt, chớp trắng | Giáng sinh đến rồi, thay áo mới cho điện thoại thôi! | 25•12 · MÙA GIÁNG SINH |
+| 3,3–6,35 | Phông sáng, ốp toàn thân xoay trọn một vòng quanh trục dọc (có gờ dày, bóng đổ co giãn, dải sáng lướt) rồi đứng lại, vệt sáng lướt qua mặt | Ốp lưng xanh pastel, cây thông Noel xinh xắn. | Ốp lưng xanh pastel · Cây thông Noel |
+| 6,35–11,2 | Ốp thu nhỏ lên trên, lắc xoay nhẹ; khung giá: giá gốc gạch ngang → nhãn -68% bật ra → giá mới to | Giá gốc năm mươi lăm nghìn, giảm sáu mươi tám phần trăm, chỉ còn mười bảy nghìn rưỡi! | Giá gốc ~~55.000đ~~ · -68% · CHỈ CÒN 17.500đ |
+| 11,2–16,5 | Màn kết nền tối ánh đỏ: 25•12, ốp xoay vào rồi lắc nhẹ, giá một hàng, nút hồng, biểu tượng giỏ hàng + mũi tên nhảy xuống | Link dưới giỏ hàng, nhanh tay bấm vào nhận ưu đãi nhé! | Ốp lưng Giáng sinh · ~~55.000đ~~ 17.500đ -68% · NHẬN ƯU ĐÃI · Link dưới giỏ hàng · 🛒↓ |
 
-Toàn văn lời: `narration.txt`. Phụ đề: `captions-phrases.txt` → `captions-audio.json` (align.py).
+Toàn văn lời: `narration.txt`. Phụ đề: `captions-phrases.txt` → `captions-audio.json` (align.py; dòng giá hiển thị bằng số 55.000đ, 68%, 17.500đ).

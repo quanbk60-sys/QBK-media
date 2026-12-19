@@ -1,9 +1,7 @@
-# Báo cáo: Ốp lưng Giáng sinh (quảng cáo 2.5D, 9:16)
+# Báo cáo vòng sửa 1: Ốp lưng Giáng sinh (16,6 giây, 9:16)
 
-- **Video:** `output/final.mp4` — 23,3 giây, 1080×1920, 8,5 MB (dưới 15 MB nên không cần bản nén riêng). Ảnh bìa `output/thumb.jpg`, phụ đề `output/final.srt`.
-- **Bản tải về:** `output/dl/final-1080.mp4` (Cao, 2,3 MB), `final-720.mp4` (Vừa, 1,3 MB), `final-480.mp4` (Nhẹ, 0,8 MB).
-- **Cách dựng:** đúng kiểu tối giản sang trọng của mẫu (nền đen, xám trắng, nhấn đỏ): cận ngôi sao → "25•12" khổng lồ và ốp trồi lên → phông sáng "Ốp lưng xanh pastel" → cận cây thông, hạt châu, ngôi sao, tuyết, chữ Merry Christmas → "Quà tặng mùa Noel" → màn kết "25•12", nút ĐẶT NGAY / Săn ngay mùa Noel.
-- **Ảnh:** dùng ảnh thật của bạn, đã xóa nền đen (cả lỗ camera), giữ đúng màu xanh nhạt, không ám màu.
-- **Lời:** giọng Bodi (tăng 1,2 lần), chỉ tả những gì thấy trong ảnh; không có giá, voucher, thương hiệu, chất liệu hay tính năng.
-- **Âm thanh:** nhạc tự sáng tác nhẹ nhàng (không bản quyền), không tiếng hiệu ứng "sẹt sẹt"; âm lượng chuẩn TikTok (−14 LUFS).
-- **Cần bạn xem:** nghe thử giọng đọc (máy không chấm được chất giọng); nếu có tên shop, giá hay ưu đãi thì gửi để đoàn phim thêm vào màn kết.
+- **Bỏ phần cận chi tiết, thay bằng ốp xoay:** ốp toàn thân xoay như 3D (có phối cảnh, gờ dày, bóng đổ, ánh sáng lướt) ở cảnh mở, cảnh chính và màn kết; vẫn là ảnh thật của bạn, đúng màu xanh pastel. Lời tả rút còn: "Ốp lưng xanh pastel, cây thông Noel xinh xắn."
+- **Giá:** khung giá riêng: "Giá gốc 55.000đ" gạch ngang, nhãn đỏ "-68%", "CHỈ CÒN 17.500đ" chữ to, nhắc lại ở màn kết. Lưu ý nhỏ: 55.000đ giảm 68% thực ra ≈ 17.600đ; đoàn phim giữ đúng số bạn đưa, nếu cần sửa số hãy báo.
+- **Câu kết:** "Link dưới giỏ hàng, nhanh tay bấm vào nhận ưu đãi nhé!", nút "NHẬN ƯU ĐÃI" kèm biểu tượng giỏ hàng có mũi tên chỉ xuống.
+- **Giọng mới:** giọng nữ trẻ Leda (Gemini), đọc tốc độ tự nhiên, không tăng tốc; số đọc thành chữ. Nhờ bạn nghe thử xem đã ưng chưa.
+- **Tệp:** `output/final.mp4` (3,5 MB), bản tải Cao 1080×1920 2,3 MB, Vừa 720×1280 1,0 MB, Nhẹ 480×854 0,6 MB; ảnh bìa `output/thumb.jpg`; caption đăng bài trong `publish.md`.

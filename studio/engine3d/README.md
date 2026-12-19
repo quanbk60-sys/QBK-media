@@ -194,6 +194,9 @@ Nền: `dark`, `light`, `deep`, `pink`, `end`. Khối (`adui.js`), đều nhận
 | `type` | Mô tả | Tham số |
 |---|---|---|
 | `photo` | ảnh sản phẩm, phóng cận bằng `focus` [fx, fy] (điểm trong ảnh đặt tại x, y) và `s` (bề ngang ảnh so với màn hình) | `src`, `shadow`, `float`, `blur` |
+| `photo` + `ry` | ảnh xoay như 3D quanh trục dọc (phối cảnh thật, gờ dày, bóng co giãn, dải sáng lướt; quá 90° vẫn hiện mặt trước, không lật gương). `ry` đặt trong `keys` (360 = một vòng) | `spin` (độ/giây), `sway` (độ), `glint` (giây: vệt sáng lướt), `thick` (độ dày so với bề ngang, 0,05) |
+| `adprice` | khung giá: giá cũ gạch đỏ chạy dần, nhãn giảm bật, giá mới to | `old`, `off`, `now`, `oldLabel`, `nowLabel`, `strikeAt`, `offAt`, `nowAt`, `dark`, `compact` |
+| `cartcue` | giỏ hàng + mũi tên nhảy xuống (chỉ link giỏ hàng) | `size`, `text`, `color` |
 | `case` | hộp sạc đóng nắp vẽ SVG, `sx` co ngang để giả xoay | `s`, `sx`, `sk` |
 | `bignum` | số khổng lồ xám ánh kim, `"01|01"` thành 01•01 chấm đỏ | `size`, `y` |
 | `txt` | chữ, `cps` gõ dần, `spaced` giãn chữ, `font` blk/bld, `sub`, `halo` (quầng sáng sau chữ để đọc rõ trên ảnh cận) | `size`, `color` |

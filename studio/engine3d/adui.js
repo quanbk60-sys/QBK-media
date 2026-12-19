@@ -1,7 +1,7 @@
 // QBK engine3d: khối giao diện cho quảng cáo sản phẩm kiểu tối giản sang trọng (học từ mẫu quang-cao-25d).
 // Dùng trong cảnh phẳng ("bg"). Mọi khối có thể có `keys` [{t, x, y, s, r, o, blur}] để di chuyển theo thời gian trong cảnh.
 // adHTML(e, t, a, ctx) -> HTML hoặc null; adBg(name, T) -> HTML nền.
-export const AD_TYPES = ['photo', 'case', 'bignum', 'txt', 'streak', 'waves', 'flash', 'shopphone', 'vstack', 'pill', 'btn'];
+export const AD_TYPES = ['photo', 'case', 'bignum', 'txt', 'streak', 'waves', 'flash', 'shopphone', 'vstack', 'pill', 'btn', 'adprice', 'cartcue'];
 export const AD_BGS = ['dark', 'light', 'deep', 'pink', 'end'];
 
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -44,6 +44,25 @@ export function adHTML(e, t, a, ctx) {
     case 'photo': { // ảnh sản phẩm: `focus` [fx, fy] (tỉ lệ trong ảnh) đặt tại (x, y); `s` = bề ngang ảnh / bề ngang màn hình
       const [fx, fy] = e.focus || [0.5, 0.5], w = s * W, img = ctx.img(e.src), h = img ? w * img.naturalHeight / img.naturalWidth : w;
       const left = x * W - fx * w, top = y * H - fy * h + fl;
+      const ry = K('ry', null);
+      if (ry !== null) { // xoay quanh trục dọc như 3D: `ry` (độ, đặt trong keys để quay, 0..360 = một vòng), `spin` (độ/giây quay đều thêm), `sway` (độ lắc nhẹ)
+        // mặt sau của ảnh không có thật nên khi quay quá 90° vẫn hiện mặt trước (kiểu xoay đồng xu), không lật gương chữ.
+        let th = ry + (e.spin || 0) * k + (e.sway ? Math.sin(T * 1.3 + (e.phase || 0)) * e.sway : 0);
+        let ph = ((th % 360) + 540) % 360 - 180; if (ph > 90) ph -= 180; if (ph < -90) ph += 180;
+        const c = Math.cos(ph * Math.PI / 180), sn = Math.sin(ph * Math.PI / 180);
+        const thick = (e.thick ?? 0.05) * w, n = 10, src = ctx.src(e.src);
+        const shw = Math.max(Math.abs(c), 0.22);
+        const sh = e.shadow ? `<div class="adshadow" style="left:${x * W - w * 0.32 * shw}px;top:${top + h * (e.shadowAt ?? 0.95)}px;width:${w * 0.64 * shw}px;height:${w * 0.07}px;opacity:${o * (e.dark ? 0.9 : 0.5)}"></div>` : '';
+        // gờ dày: các lớp ảnh tối dần lùi ra sau, chỉ lộ ra khi ốp nghiêng
+        const rim = Array.from({length: n}, (_, i) => `<img src="${src}" style="transform:translateZ(${-thick * (i + 1) / n}px);filter:brightness(${0.78 - 0.18 * i / n})">`).join('');
+        // ánh sáng lướt: dải sáng chạy qua mặt ốp theo góc xoay (+ `glint` giây trong cảnh: một vệt lướt khi đứng thẳng); mặt chính diện giữ đúng màu ảnh
+        const gl = e.glint !== undefined ? clamp((k - e.glint) / 0.9) : 0, gOn = gl > 0 && gl < 1 ? Math.sin(gl * Math.PI) : 0;
+        const band = gOn ? -0.3 + gl * 1.6 : 0.5 - sn * 0.9, bop = Math.max(Math.pow(Math.abs(sn), 0.7) * 0.55, gOn * 0.6);
+        const mask = `-webkit-mask-image:url('${src}');-webkit-mask-size:100% 100%;mask-image:url('${src}');mask-size:100% 100%`;
+        const shade = `<div class="adsheen" style="${mask};background:linear-gradient(${100 + sn * 10}deg,rgba(255,255,255,0) ${(band - 0.22) * 100}%,rgba(255,255,255,${bop}) ${band * 100}%,rgba(255,255,255,0) ${(band + 0.22) * 100}%)${Math.abs(sn) > 0.02 ? `,linear-gradient(90deg,rgba(0,0,0,${Math.max(0, sn) * 0.22}),rgba(0,0,0,0) 50%,rgba(0,0,0,${Math.max(0, -sn) * 0.22}))` : ''}"></div>`;
+        return `${sh}<div class="adpersp" style="left:${left}px;top:${top}px;width:${w}px;height:${h}px;perspective:${W * 1.8}px;perspective-origin:${fx * 100}% ${fy * 100}%;opacity:${o};${filt}">
+          <div class="adspin" style="transform-origin:${fx * 100}% ${fy * 100}%;transform:rotate(${r}deg) rotateY(${ph}deg)">${rim}<img src="${src}" style="transform:translateZ(0.5px)">${shade}</div></div>`;
+      }
       const sh = e.shadow ? `<div class="adshadow" style="left:${x * W - w * 0.32}px;top:${top + h * (e.shadowAt ?? 0.95)}px;width:${w * 0.64}px;height:${w * 0.07}px;opacity:${o * (e.dark ? 0.9 : 0.5)}"></div>` : '';
       return `${sh}<img class="adph" src="${ctx.src(e.src)}" style="left:${left}px;top:${top}px;width:${w}px;transform-origin:${fx * 100}% ${fy * 100}%;transform:rotate(${r}deg);opacity:${o};${filt}">`;
     }
@@ -89,6 +108,24 @@ export function adHTML(e, t, a, ctx) {
     case 'pill': return `<div class="adpill" style="top:${y * H}px;opacity:${o * easeOut(k / 0.4)}">${e.dot !== false ? '<i></i>' : ''}${esc(e.text || '')}</div>`;
     case 'btn': { const p = 0.92 + 0.08 * easeOut(k / 0.35) + 0.03 * (ctx.beat?.(T) || 0);
       return `<div class="adbtn" style="top:${y * H}px;opacity:${o * clamp(k / 0.25)};transform:translateX(-50%) scale(${p})">${esc(e.text || 'SĂN DEAL NGAY')}</div>${e.sub ? `<div class="adbtnsub" style="top:${y * H + H * 0.058}px;opacity:${o * clamp((k - 0.3) / 0.4)}">${esc(e.sub)}</div>` : ''}`; }
+    case 'adprice': { // khung giá kiểu tối giản: giá cũ gạch ngang (`old`), nhãn giảm (`off`), giá mới nổi bật (`now`); `oldLabel`, `nowLabel`; mốc `strikeAt`, `offAt`, `nowAt` (giây trong cảnh); `dark` chữ trắng; `compact` một hàng
+      const sz = (e.size ?? 1) * H, dk = !!e.dark, strike = easeOut((k - (e.strikeAt ?? 0.4)) / 0.35), offk = k - (e.offAt ?? 0.8), nowk = k - (e.nowAt ?? 1.2);
+      const offPop = offk < 0 ? 0 : 1 + 0.25 * Math.sin(clamp(offk / 0.35) * Math.PI), nowPop = nowk < 0 ? 0 : easeOut(nowk / 0.3) * (1 + 0.12 * Math.sin(clamp(nowk / 0.4) * Math.PI)) * (1 + 0.025 * (ctx.beat?.(T) || 0));
+      const oldC = dk ? 'rgba(255,255,255,.62)' : '#8b8b94', nowC = dk ? '#ffffff' : '#16161a';
+      const oldH = `<span class="o" style="color:${oldC};font-size:${sz * (e.compact ? 0.024 : 0.032)}px;opacity:${clamp(k / 0.3)}">${e.oldLabel ? `<em>${esc(e.oldLabel)}</em> ` : ''}<span class="st">${esc(e.old || '')}<i style="width:${strike * 104}%"></i></span></span>`;
+      const offH = `<span class="d" style="font-size:${sz * (e.compact ? 0.022 : 0.034)}px;opacity:${offk < 0 ? 0 : clamp(offk / 0.15)};transform:scale(${offPop}) rotate(-4deg)">${esc(e.off || '')}</span>`;
+      const nowH = `<span class="n" style="color:${nowC};font-size:${sz * (e.compact ? 0.05 : 0.088)}px;opacity:${nowk < 0 ? 0 : clamp(nowk / 0.2)};transform:scale(${nowPop})">${e.nowLabel ? `<em style="font-size:${e.compact ? 0.4 : 0.3}em">${esc(e.nowLabel)}</em>` : ''}${esc(String(e.now || '').replace(/đ$/, ''))}<small>${/đ$/.test(e.now || '') ? 'đ' : ''}</small></span>`;
+      return e.compact ? `<div class="adpr cmp" style="top:${y * H}px;opacity:${o}">${oldH}${nowH}${offH}</div>`
+        : `<div class="adpr" style="top:${y * H}px;opacity:${o}"><div>${oldH}</div><div style="margin:${sz * 0.014}px 0 ${sz * 0.03}px">${offH}</div><div>${nowH}</div></div>`;
+    }
+    case 'cartcue': { // biểu tượng giỏ hàng + mũi tên nhảy xuống, chỉ người xem tới link giỏ hàng bên dưới video
+      const sz = (e.size ?? 0.05) * H, b = Math.abs(Math.sin(T * Math.PI * 1.6)), u = easeOut(k / 0.4);
+      const chev = [0, 1].map(i => `<path d="M6 ${4 + i * 9} L16 ${12 + i * 9} L26 ${4 + i * 9}" fill="none" stroke="${e.color || '#ff2d55'}" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity="${0.55 + 0.45 * i}"/>`).join('');
+      return `<div class="adcart" style="top:${y * H}px;opacity:${o * u}">
+        <svg style="width:${sz}px;height:${sz}px" viewBox="0 0 32 32"><path d="M3 6h4l3.2 14.5h14.6L28 10H9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="26" r="2.3" fill="#fff"/><circle cx="23" cy="26" r="2.3" fill="#fff"/></svg>
+        ${e.text ? `<span style="font-size:${sz * 0.36}px">${esc(e.text)}</span>` : ''}
+        <svg style="width:${sz * 0.7}px;height:${sz * 0.68}px;transform:translateY(${b * sz * 0.22}px)" viewBox="0 0 32 31">${chev}</svg></div>`;
+    }
     case 'vstack': { // thẻ ưu đãi trắng có ô biểu tượng màu, trượt vào lần lượt
       const ICON = {ticket: '<path d="M4 8h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z" fill="none" stroke="#fff" stroke-width="2"/><path d="M9 9l6 6M9 15l2-2M13 11l2-2" stroke="#fff" stroke-width="1.6"/>',
         truck: '<path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><circle cx="7" cy="17" r="1.8" fill="#fff"/><circle cx="17" cy="17" r="1.8" fill="#fff"/>',

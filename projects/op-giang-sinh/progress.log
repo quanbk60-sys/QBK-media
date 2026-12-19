@@ -10,3 +10,12 @@
 10:19 UTC | Bản tải về | Đã tạo bản Cao/Vừa/Nhẹ (renditions.py), phụ đề final.srt, ảnh bìa thumb.jpg
 10:19 UTC | Kiểm định | Đã ghi qa.md (ĐẠT), report.md, publish.md, notes.md
 10:19 UTC | Hoàn tất | XONG
+10:56 UTC | Nhận việc | Vòng sửa 1: đọc góp ý, bắt đầu sửa (bỏ cận chi tiết, ốp xoay, giá, câu kết, giọng mới)
+11:00 UTC | Giọng | Thử 5 giọng Gemini (Puck, Leda, Aoede, Laomedeia, Achird); chỉ dẫn phong cách bị đọc thành tiếng nên bỏ; chọn Leda tốc độ gốc 1,0x, 13,8 giây
+11:02 UTC | Dựng | Viết lại scene.json 4 cảnh (móc 25•12, ốp xoay 3D, khung giá, màn kết NHẬN ƯU ĐÃI); thêm xoay 3D cho photo, khối adprice, cartcue vào engine
+11:03 UTC | Dựng | Đã soát bản phác 10 khung/giây (xoay, khung giá, màn kết); bắt đầu dựng bản cuối 495 khung (30 fps, 16,5 giây)
+11:05 UTC | Dựng | Đã dựng xong output/final.mp4 (16,5 giây)
+11:05 UTC | Kiểm định | Chuẩn hóa -14,0 LUFS đỉnh -1,5 dBFS; đã xem 16 khung bản cuối (xoay, khung giá, phụ đề, màu ốp): đạt
+11:06 UTC | Bản tải về | Đã tạo bản Cao 1080×1920 / Vừa 720×1280 / Nhẹ 480×854 (sửa renditions.py tính độ phân giải theo cạnh ngắn), final.srt, thumb.jpg
+11:06 UTC | Kiểm định | Đã ghi script.md, narration.txt, notes.md, qa.md (ĐẠT), report.md, publish.md, feedback.md, sources.md
+11:06 UTC | Hoàn tất | XONG

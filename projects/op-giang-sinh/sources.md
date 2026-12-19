@@ -11,5 +11,8 @@
 | "25.12" | Ngày lễ Giáng sinh (kiến thức chung), không phải khuyến mãi | Đã xác nhận |
 | "Món quà ý nghĩa", "nhỏ xinh", "dịu nhẹ", "Đặt ngay", "Săn ngay mùa Noel" | Lời quảng cáo cảm xúc, người dùng cho phép, không khẳng định tính năng | Lời quảng cáo |
 
-Không dùng: tên sản phẩm, thương hiệu, giá, voucher, chất liệu, tính năng (người dùng không cung cấp).
-Nhạc: tổng hợp bằng code `studio/engine3d/beat.mjs` (`music.synth`, chill 100 bpm), không bản quyền. Giọng: Gemini TTS Bodi.
+| Giá gốc 55.000đ, giảm 68%, còn 17.500đ | Người dùng gửi trong góp ý vòng 1 (19/12/2026); 55.000đ × 32% ≈ 17.600đ, dùng nguyên số người dùng đưa | Người dùng cung cấp |
+| "Link dưới giỏ hàng, nhanh tay bấm vào nhận ưu đãi nhé!", "NHẬN ƯU ĐÃI" | Câu kết người dùng yêu cầu | Người dùng cung cấp |
+
+Không dùng: tên sản phẩm, thương hiệu, voucher, chất liệu, tính năng (người dùng không cung cấp). Vòng 1 đã bỏ lời tả hạt châu, ngôi sao, tuyết, chữ Merry Christmas.
+Nhạc: tổng hợp bằng code `studio/engine3d/beat.mjs` (`music.synth`, chill 100 bpm), không bản quyền. Giọng: Gemini TTS Leda (vòng 1; bản đầu Bodi).

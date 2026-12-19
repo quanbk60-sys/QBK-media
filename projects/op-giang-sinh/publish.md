@@ -1,10 +1,10 @@
 # Đăng bài (chưa đăng, chờ người dùng)
 
-**Tiêu đề gợi ý:** Ốp lưng Giáng sinh xanh pastel 🎄 / Áo mới cho điện thoại mùa Noel / Quà Noel nhỏ xinh cho người thương
+**Tiêu đề gợi ý:** Ốp lưng Giáng sinh xanh pastel chỉ 17.500đ 🎄 / Áo mới cho điện thoại mùa Noel
 
 **Caption TikTok:**
-Giáng sinh đến rồi 🎄 Khoác cho chiếc điện thoại một chiếc áo mới: ốp lưng xanh pastel, cây thông thêu nổi nhiều màu, hạt châu lấp lánh, ngôi sao vàng, tuyết trắng và dòng chữ Merry Christmas ✨ Món quà nhỏ xinh cho người thương mùa lễ này. Đặt ngay hôm nay! 🎁
+Giáng sinh đến rồi, thay áo mới cho điện thoại thôi 🎄 Ốp lưng xanh pastel cây thông Noel xinh xắn. Giá gốc 55.000đ, giảm 68% chỉ còn 17.500đ ✨ Link dưới giỏ hàng, nhanh tay bấm vào nhận ưu đãi nhé! 🛒
 
-**Hashtag:** #giangsinh #noel #merrychristmas #oplung #oplungdienthoai #phukiendienthoai #quanoel #quatang #pastel #xuhuong
+**Hashtag:** #giangsinh #noel #merrychristmas #oplung #oplungdienthoai #phukiendienthoai #quanoel #pastel #sale #xuhuong
 
-Ghi chú: không nêu giá, voucher, thương hiệu (người dùng chưa cung cấp). Thêm link shop / giá nếu người dùng gửi.
+Ghi chú: giá theo đúng số người dùng đưa (55.000đ, -68%, 17.500đ; tính ra 55.000đ giảm 68% ≈ 17.600đ, xem notes.md). Gắn link sản phẩm vào giỏ hàng TikTok khi đăng vì lời kết nhắc "link dưới giỏ hàng".
