@@ -323,7 +323,6 @@ function captionHTML(text) { const words = text.toUpperCase().split(' '), bare =
   return words.map((w, i) => `<span class="${i === key && words.length > 1 ? 'k' : ''}">${esc(w.replace(/\*/g, ''))}</span>`).join(' '); }
 function overlay(T, shot, t) {
   let h = '';
-  const cue = S.captionItems.find(c => T >= c.start && T < c.end); if (cue) h += `<div class="cap">${captionHTML(cue.text)}</div>`;
   const ctx = {W, H, T, esc, beat: beatEnv, talk, img: s => IMGS.get(s), src: p => '/scene/' + p.split('/').map(encodeURIComponent).join('/')};
   for (const e of shot.texts || []) { if (t < (e.from ?? 0) || (e.to !== undefined && t >= e.to)) continue; const a = Math.min(1, (t - (e.from ?? 0)) / 0.3) * (e.to !== undefined ? Math.min(1, (e.to - t) / 0.3) : 1);
     const u = uiHTML(e, t, a, ctx); if (u !== null) { h += u; continue; }
@@ -331,6 +330,8 @@ function overlay(T, shot, t) {
     else if (e.type === 'title') h += `<div class="ttl" style="opacity:${a};top:${e.y ?? 40}px">${e.kicker ? `<i>${esc(e.kicker)}</i>` : ''}<b>${esc(e.text)}</b></div>`;
     else if (e.type === 'note') h += `<div class="note" style="opacity:${a * 0.85}">${esc(e.text)}</div>`;
     else if (e.type === 'credit') h += `<div class="credit">${esc(e.text)}</div>`; }
+  // phụ đề vẽ sau cùng để không khối nào che được (luật cứng: không che phụ đề)
+  const cue = S.captionItems.find(c => T >= c.start && T < c.end); if (cue) h += `<div class="cap">${captionHTML(cue.text)}</div>`;
   if (S.watermark) h += `<div class="wm">${esc(S.watermark)}</div>`;
   ov.innerHTML = h;
 }

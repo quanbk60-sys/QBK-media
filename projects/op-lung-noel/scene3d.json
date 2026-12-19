@@ -1,0 +1,568 @@
+{
+ "style": "quang-cao-25d",
+ "theme": "mini",
+ "fps": 30,
+ "captionWords": 8,
+ "music": {
+  "synth": {
+   "bpm": 112,
+   "mood": "chill"
+  }
+ },
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.3
+ },
+ "captions": {
+  "lead": 0.3,
+  "items": [
+   {
+    "start": 0.0,
+    "end": 0.75,
+    "text": "Giáng sinh này,"
+   },
+   {
+    "start": 0.8,
+    "end": 2.4,
+    "text": "ốp lưng của bạn đã lên đồ chưa?"
+   },
+   {
+    "start": 2.55,
+    "end": 3.95,
+    "text": "Nền xanh *pastel* dịu mắt,"
+   },
+   {
+    "start": 4.05,
+    "end": 5.5,
+    "text": "lấm tấm chấm *tuyết* trắng."
+   },
+   {
+    "start": 5.6,
+    "end": 7.32,
+    "text": "Cây thông xoắn từng vòng nhiều màu,"
+   },
+   {
+    "start": 7.35,
+    "end": 8.85,
+    "text": "đính hạt *châu* đỏ, vàng."
+   },
+   {
+    "start": 8.95,
+    "end": 10.1,
+    "text": "Trên đỉnh là ngôi *sao* vàng,"
+   },
+   {
+    "start": 10.15,
+    "end": 11.15,
+    "text": "phía dưới là dòng *chữ*"
+   },
+   {
+    "start": 11.15,
+    "end": 12.5,
+    "text": "Merry Christmas nhỏ xinh."
+   },
+   {
+    "start": 12.75,
+    "end": 13.92,
+    "text": "Giá gốc *55* nghìn,"
+   },
+   {
+    "start": 13.97,
+    "end": 15.06,
+    "text": "giảm *68* phần trăm,"
+   },
+   {
+    "start": 15.08,
+    "end": 16.2,
+    "text": "chỉ còn *17* nghìn rưỡi."
+   },
+   {
+    "start": 16.3,
+    "end": 17.41,
+    "text": "Săn *deal* ngay hôm nay nhé!"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 1.15,
+   "bg": "dark",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.45,
+       "s": 1.9,
+       "r": -8
+      },
+      {
+       "t": 1.15,
+       "x": 0.5,
+       "y": 0.44,
+       "s": 2.0,
+       "r": -4
+      }
+     ]
+    },
+    {
+     "type": "streak",
+     "y": 0.5,
+     "from": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 1.15,
+   "end": 3.05,
+   "bg": "dark",
+   "texts": [
+    {
+     "type": "bignum",
+     "text": "24|12",
+     "y": 0.165,
+     "size": 0.19,
+     "from": 0.35
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.55,
+       "s": 0.6
+      },
+      {
+       "t": 0.9,
+       "x": 0.5,
+       "y": 0.52,
+       "s": 0.36
+      }
+     ],
+     "reflect": true,
+     "float": 0.004
+    },
+    {
+     "type": "txt",
+     "text": "MERRY CHRISTMAS",
+     "y": 0.115,
+     "size": 0.02,
+     "font": "bld",
+     "spaced": 0.22,
+     "cps": 16,
+     "from": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    },
+    {
+     "kind": "thud",
+     "t": 0.55
+    }
+   ]
+  },
+  {
+   "start": 3.05,
+   "end": 4.35,
+   "bg": "light",
+   "texts": [
+    {
+     "type": "flash",
+     "dur": 0.4,
+     "from": -0.2
+    },
+    {
+     "type": "txt",
+     "text": "Ốp lưng Noel",
+     "y": 0.135,
+     "size": 0.075,
+     "color": "#16161a",
+     "cps": 16,
+     "from": 0.1
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.55,
+       "y": 0.5,
+       "s": 0.42,
+       "sx": 0.35,
+       "r": -6
+      },
+      {
+       "t": 1.0,
+       "x": 0.5,
+       "y": 0.5,
+       "s": 0.42,
+       "sx": 1,
+       "r": 0
+      }
+     ],
+     "shadow": true,
+     "float": 0.004
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 4.35,
+   "end": 5.85,
+   "bg": "light",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.62,
+      0.25
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.55,
+       "y": 0.45,
+       "s": 1.15
+      },
+      {
+       "t": 1.5,
+       "x": 0.47,
+       "y": 0.47,
+       "s": 1.25
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 5.85,
+   "end": 7.62,
+   "bg": "dark",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.44,
+       "s": 1.45,
+       "r": 3
+      },
+      {
+       "t": 1.77,
+       "x": 0.5,
+       "y": 0.44,
+       "s": 1.6,
+       "r": 0
+      }
+     ]
+    },
+    {
+     "type": "streak",
+     "y": 0.42,
+     "dur": 0.8,
+     "from": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 7.62,
+   "end": 9.2,
+   "bg": "light",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.44,
+      0.71
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.48,
+       "y": 0.42,
+       "s": 1.9
+      },
+      {
+       "t": 1.58,
+       "x": 0.52,
+       "y": 0.44,
+       "s": 2.0
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 9.2,
+   "end": 10.4,
+   "bg": "dark",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.44,
+       "s": 1.6,
+       "r": 6
+      },
+      {
+       "t": 1.2,
+       "x": 0.5,
+       "y": 0.44,
+       "s": 1.85,
+       "r": -2
+      }
+     ]
+    },
+    {
+     "type": "streak",
+     "y": 0.44,
+     "dur": 0.8,
+     "from": 0.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 10.4,
+   "end": 12.95,
+   "bg": "light",
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.885
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.2,
+       "s": 1.5
+      },
+      {
+       "t": 1.0,
+       "x": 0.5,
+       "y": 0.47,
+       "s": 1.6
+      },
+      {
+       "t": 2.55,
+       "x": 0.5,
+       "y": 0.47,
+       "s": 1.7
+      }
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ]
+  },
+  {
+   "start": 12.95,
+   "end": 16.75,
+   "bg": "end",
+   "texts": [
+    {
+     "type": "flash",
+     "dur": 0.35,
+     "from": -0.15
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.34,
+       "s": 0.36,
+       "o": 0
+      },
+      {
+       "t": 0.3,
+       "o": 1
+      }
+     ],
+     "reflect": 0.18,
+     "float": 0.005
+    },
+    {
+     "type": "txt",
+     "text": "Giá gốc 55.000đ",
+     "y": 0.615,
+     "size": 0.04,
+     "color": "#e2e2e8",
+     "from": 0.1,
+     "to": 2.35
+    },
+    {
+     "type": "badge",
+     "text": "-68%",
+     "x": 0.76,
+     "y": 0.2,
+     "size": 0.3,
+     "color": "#ff3d68",
+     "fs": 0.26,
+     "from": 1.3
+    },
+    {
+     "type": "price",
+     "old": "55.000đ",
+     "now": "17.500",
+     "unit": "đ",
+     "y": 0.565,
+     "from": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    },
+    {
+     "kind": "pop",
+     "t": 1.15
+    },
+    {
+     "kind": "chime",
+     "t": 2.25
+    }
+   ]
+  },
+  {
+   "start": 16.75,
+   "end": 20.2,
+   "bg": "end",
+   "texts": [
+    {
+     "type": "bignum",
+     "text": "24|12",
+     "y": 0.145,
+     "size": 0.175
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.455,
+       "s": 0.33
+      }
+     ],
+     "reflect": true,
+     "reflectAt": 0.985,
+     "float": 0.005
+    },
+    {
+     "type": "txt",
+     "text": "Ốp lưng Noel",
+     "y": 0.682,
+     "size": 0.05,
+     "from": 1.0
+    },
+    {
+     "type": "btn",
+     "text": "SĂN DEAL NGAY",
+     "y": 0.775,
+     "sub": "Chỉ còn 17.500đ · giảm 68%",
+     "from": 1.3
+    }
+   ],
+   "sfx": [
+    {
+     "kind": "chime",
+     "t": 1.3
+    }
+   ]
+  }
+ ]
+}
