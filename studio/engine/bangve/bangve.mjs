@@ -100,20 +100,33 @@ function cut(S, frac) { if (frac >= 1) return S; const n = Math.max(1, Math.roun
 // Mỗi cái là một đa giác hoặc danh sách đa giác; mép được làm mượt giống hệt nét fill nên khớp với hình đã tô.
 const polys = v => !v || !v.length ? [] : Array.isArray(v[0]?.[0]) ? v.filter(P => P.length > 2) : v.length > 2 ? [v] : [];
 function maskPath(g, poly) { const D = dense(poly, 3, true); g.moveTo(D[0].x, D[0].y); for (const q of D) g.lineTo(q.x, q.y); g.closePath(); }
+// Khung bao một nét (đã cộng lề cho bề rộng, độ nhòe, viền), cắt theo khổ tranh. null nếu nét nằm ngoài tranh.
+function strokeBox(s, W, H) {
+  if (!s.p || !s.p.length) return null;
+  const xs = s.p.map(q => q[0]), ys = s.p.map(q => q[1]);
+  const pad = Math.ceil((s.w ?? 60) * 1.6 + (s.soft ?? 0) * 4 + (s.edge ?? 0) * 3 + 40);
+  const x0 = Math.max(0, Math.floor(Math.min(...xs) - pad)), y0 = Math.max(0, Math.floor(Math.min(...ys) - pad));
+  const x1 = Math.min(W, Math.ceil(Math.max(...xs) + pad)), y1 = Math.min(H, Math.ceil(Math.max(...ys) + pad));
+  return x1 > x0 && y1 > y0 ? {x: x0, y: y0, w: x1 - x0, h: y1 - y0} : null;
+}
 export function drawStroke(ctx, s, seed = 1, frac = 1) {
   if (s.clip || s.clipOut) {
-    const W = ctx.canvas.width, H = ctx.canvas.height, tmp = createCanvas(W, H), g = tmp.getContext('2d');
+    // tấm nháp chỉ to bằng khung bao của nét (không lấy cả khổ tranh: nghìn nét có băng keo sẽ ngốn hàng chục GB bộ nhớ)
+    const W = ctx.canvas.width, H = ctx.canvas.height, B = strokeBox(s, W, H);
+    if (!B) return;
+    const tmp = createCanvas(B.w, B.h), g = tmp.getContext('2d');
+    g.translate(-B.x, -B.y);
     drawStroke(g, {...s, clip: undefined, clipOut: undefined}, seed, frac);
-    g.fillStyle = '#000';
+    g.setTransform(1, 0, 0, 1, 0, 0); g.fillStyle = '#000';
     const ins = polys(s.clip);
     if (ins.length) { // giữ phần trong hợp các vùng clip
-      const keep = createCanvas(W, H), k = keep.getContext('2d'); k.fillStyle = '#000';
+      const keep = createCanvas(B.w, B.h), k = keep.getContext('2d'); k.fillStyle = '#000'; k.translate(-B.x, -B.y);
       for (const P of ins) { k.beginPath(); maskPath(k, P); k.fill(); }
       g.globalCompositeOperation = 'destination-in'; g.drawImage(keep, 0, 0);
     }
-    g.globalCompositeOperation = 'destination-out';
+    g.globalCompositeOperation = 'destination-out'; g.translate(-B.x, -B.y);
     for (const P of polys(s.clipOut)) { g.beginPath(); maskPath(g, P); g.fill(); }
-    ctx.drawImage(tmp, 0, 0);
+    ctx.drawImage(tmp, B.x, B.y);
     return;
   }
   const a = s.a ?? 1, c = s.c ?? '#1B1A17';
@@ -188,7 +201,7 @@ export function drawStroke(ctx, s, seed = 1, frac = 1) {
       ctx.globalAlpha = a * (s.core ?? 0.45); paste(ctx, off, B, Math.max(0.8, w * 0.035));
       break;
     }
-    case 'fill': { // mảng màu kín. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô. fade: [y0, y1] mờ dần theo chiều dọc. grad: chuyển màu
+    case 'fill': { // mảng màu kín. erase: tẩy theo mảng. soft: mép mềm (px). edge: viền đậm kiểu màu nước khô. fade: [y0, y1] mờ dần theo chiều dọc. grad: chuyển màu
       const soft = s.soft ?? 0, edge = s.edge && frac >= 1 ? s.edge : 0, B = bbox(S, soft * 3 + edge * 2 + 4);
       const {off, g} = scratch(B.w, B.h);
       g.translate(-B.x, -B.y); g.fillStyle = c;
@@ -201,6 +214,7 @@ export function drawStroke(ctx, s, seed = 1, frac = 1) {
       }
       const path = () => { g.beginPath(); g.moveTo(S[0].x, S[0].y); for (const q of S) g.lineTo(q.x, q.y); g.closePath(); };
       path(); g.fill();
+      if (s.erase) ctx.globalCompositeOperation = 'destination-out'; // tẩy mảng: xóa nét bên dưới, lộ giấy thật (che vật phía sau)
       ctx.globalAlpha = a; paste(ctx, off, B, soft);
       if (edge) {
         const e = scratch(B.w, B.h); e.g.translate(-B.x, -B.y); e.g.strokeStyle = shade(c, -0.25); e.g.lineWidth = edge;

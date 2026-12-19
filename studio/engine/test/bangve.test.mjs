@@ -41,3 +41,21 @@ test('băng keo che: clip chỉ giữ trong vùng, clipOut chừa vùng', () => 
   assert.ok(px(a, 50, 50) > 200 && px(a, 5, 5) < 30, 'clip');
   assert.ok(px(b, 50, 50) < 30 && px(b, 5, 5) > 200, 'clipOut');
 });
+
+test('tẩy mảng (fill erase) xóa nét bên dưới theo vùng, ngoài vùng giữ nguyên', () => {
+  const cv = createCanvas(100, 100), g = cv.getContext('2d');
+  g.fillStyle = '#000'; g.fillRect(0, 0, 100, 100);
+  drawStroke(g, {t: 'fill', erase: true, a: 1, soft: 0, p: [[30, 30], [70, 30], [70, 70], [30, 70]]}, 1);
+  const al = (x, y) => g.getImageData(x, y, 1, 1).data[3];
+  assert.ok(al(50, 50) < 10 && al(5, 5) > 250);
+});
+
+test('tranh tự vẽ Võ Tòng đánh hổ: đủ 5 bước, nét nào cũng hợp lệ', async () => {
+  const {default: doc} = await import('../bangve/mau/vo-tong-danh-ho.mjs');
+  assert.strictEqual(doc.steps.length, 5);
+  for (const it of flatten(doc)) {
+    const s = it.s;
+    if (s.t === 'seal') continue;
+    assert.ok(Array.isArray(s.p) && s.p.length > 0 && s.p.every(q => Number.isFinite(q[0]) && Number.isFinite(q[1])), `nét ${s.t} ở bước ${it.step + 1}`);
+  }
+});

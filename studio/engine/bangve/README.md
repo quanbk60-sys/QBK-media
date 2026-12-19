@@ -22,6 +22,14 @@ cd studio/engine && node bangve/ve.mjs ra.json --out ve.png --stages buoc/ --tim
 - Ví dụ thủy mặc: `mau/vo-tong-mau-kuniyoshi.jpg` (Utagawa Kuniyoshi, 1798–1861, phạm vi công cộng, https://commons.wikimedia.org/wiki/File:Utagawa_Kuniyoshi_-_水滸傳_-_武松.jpg) cho ra `mau/out/vo-tong-thuy-mac*`. Lệnh: `--style thuy-mac --fit contain --crop 0.025 --detail 2 --seal "VÕ|TÒNG"`. Khoảng 51 nghìn nét.
 - Ví dụ: `mau/ba-me-giong-mau.jpg` cho ra `mau/out/ba-me-giong*.jpg` và timelapse. Bức này 5 bước, khoảng 62 nghìn nét, vẽ xong trong khoảng 2 phút.
 
+## Tự vẽ không cần mẫu (họa sĩ nghe truyện rồi vẽ)
+Ví dụ: `mau/vo-tong-danh-ho.mjs`, cảnh Võ Tòng đánh hổ trên đồi Cảnh Dương, khoảng 1.600 nét, không dùng ảnh mẫu, không dùng AI tạo ảnh. Cách làm:
+1. **Dựng dáng**: chọn khoảnh khắc mạnh nhất của truyện, đặt khung xương theo tỉ lệ người thật, bố cục theo đường chéo. Rồi vẽ bóng hình bằng đa giác cong theo cơ và theo vải, không dùng ống tròn.
+2. **Mảng mực lớn**: không tô phẳng. Rải hàng trăm nét cọ nhỏ theo thớ bằng hàm `thớ()` (lông hổ chạy dọc mình, đậm ở lưng, nhạt ở bụng). Vật đứng trước thì `fill` với `erase: true` theo bóng hình để che vật phía sau.
+3. **Khối và thớ**: vằn hổ ôm theo khối mình, dài ngắn khác nhau. Áo dùng mực ướt đậm nhạt, nếp áo tạo bằng nét `erase` khô (phi bạch).
+4. **Nét và chi tiết**: viền đứt quãng, nhấn lực ở khớp, rồi đến mặt, mắt, răng, ria, tay.
+5. **Hoàn thiện**: cảnh xa nhạt tan trong sương, cận cảnh đậm (gò đất, cỏ rạp theo gió), mực vẩy cho trận đánh có lực, một điểm đỏ son và dấu son.
+
 ## Chạy
 Chạy trong `studio/engine`. Lần đầu cài thư viện riêng của bảng vẽ: `cd bangve && npm ci`. Bảng vẽ dùng `@napi-rs/canvas` 1.2.1, khác bản 0.1.x của engine. Bản cũ rò bộ nhớ khi dán canvas lên canvas: một bức khoảng 56 nghìn nét ăn hết hơn 13 GB RAM.
 ```
@@ -50,7 +58,7 @@ File `.json`, hoặc `.mjs` có `export default` (dùng hàm và vòng lặp cho
 | `ink` | Bút lông thủy mặc: mép sần, đầu và cuối nét vuốt nhọn, bút khô để vệt trắng, mực thấm | `w`, `dry` (0–1), `bleed`, `rough`, `taper: false` |
 | `brush` | Cọ sơn: vệt lông sáng tối trong nét | `w`, `vary`, `dry` |
 | `wash` | Mực loang, màu nước: mảng mềm, mép nhòe | `w`, `soft`, `core` |
-| `fill` | Mảng màu kín | `soft` (px), `edge` (viền đọng màu), `fade: [y0, y1]` (mờ dần, như chân núi tan vào sương), `grad: [x0, y0, x1, y1, màu2]` (chuyển màu để lên khối) |
+| `fill` | Mảng màu kín | `soft` (px), `edge` (viền đọng màu), `fade: [y0, y1]` (mờ dần, như chân núi tan vào sương), `grad: [x0, y0, x1, y1, màu2]` (chuyển màu để lên khối), `erase: true` (tẩy theo mảng, lộ giấy: vật đứng trước che vật phía sau) |
 | `erase` | Tẩy | `w` |
 | `seal` | Dấu son | `x`, `y`, `size`, `text` |
 
