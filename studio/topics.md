@@ -18,6 +18,7 @@ Trạng thái: `ý tưởng` → `đang làm` → `xong` → `đã đăng`. Nhà
 | 12 | Lịch sử VN | Toàn quốc kháng chiến 19/12/1946 | Đêm Hà Nội nổ súng, 80 năm trước (style: ban-do-toi) trend 2026-11-08, hạn 18/12 | ý tưởng | |
 | 13 | Khoa học | Vì sao bầu trời màu xanh | Ánh sáng Mặt Trời có đủ màu, sao ta chỉ thấy xanh? (style: bang-phan) trend 2026-11-08 | ý tưởng | |
 | 14 | Cổ tích | Sự tích Ông Công Ông Táo | Vì sao cá chép đưa ông Táo lên trời? (style: dan-gian) trend 2026-11-08, hạn 29/01 (kiểm lại ngày 23 tháng Chạp) | ý tưởng | |
+| 15 | Khoa học | Vẽ động cơ ô tô bằng chuột (mặt cắt 4 kỳ) | Vẽ xong… động cơ nổ máy luôn (style: paint-timelapse) | đang làm | projects/ve-dong-co-paint |
 | 15 | Ngụ ngôn | Ếch ngồi đáy giếng | Thế giới của bạn to bằng cái miệng giếng (style: giay-muc) trend 2026-11-08 | ý tưởng | |
 | 16 | Địa lý | Rừng Amazon | Yêu cầu từ app (style: ban-do-toi) | đang làm | projects/rung-amazon |
 | 17 | Lịch sử VN | Sông Bạch Đằng, 3 lần thắng giặc (vệ tinh) | Nhìn từ vũ trụ, nó chỉ là một vệt nước nhỏ (style: ve-tinh, ảnh thật) | chờ duyệt | projects/bach-dang-ve-tinh |

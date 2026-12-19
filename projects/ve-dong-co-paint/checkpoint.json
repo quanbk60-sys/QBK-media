@@ -1,0 +1,11 @@
+{
+ "stage": "cho-duyet",
+ "topic": "Vẽ động cơ ô tô bằng chuột (mặt cắt động cơ 4 kỳ)",
+ "style": "paint-timelapse (build.mjs riêng)",
+ "choices": {"voice": "không lời", "view": "mặt cắt", "stroke": "chuột kiểu Paint"},
+ "duration": 48.2,
+ "paid_calls": 0,
+ "round": 1,
+ "next": "người dùng duyệt final.mp4",
+ "files": ["brief.md", "notes.md", "sources.md", "qa.md", "publish.md", "build.mjs", "output/final.mp4", "output/thumbnail.png"]
+}
