@@ -78,6 +78,13 @@ video{width:160px;aspect-ratio:9/16;border-radius:14px;border:2px solid var(--in
 .li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--soft);min-height:48px}
 .li:first-child{border-top:0}
 .li .grow{flex:1;min-width:0}
+/* Dự án: dòng bấm được trong danh sách, ảnh bìa nhỏ, bảng hồ sơ */
+.prj{width:100%;background:none;border:0;border-top:1px solid var(--soft);font:inherit;color:inherit;text-align:left;cursor:pointer}
+.list .prj:first-child{border-top:0}
+.prj:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
+.pthumb{width:40px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:var(--soft);flex-shrink:0}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:0}
+.facts dt{color:var(--muted)} .facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--line);flex-shrink:0} .dot.on{background:var(--gold)} .dot.done{background:var(--green)}
 .model{font-size:10px;font-weight:700;padding:2px 6px;border-radius:5px;border:1.5px solid currentColor}
 .m-opus{color:var(--red-ink)} .m-sonnet{color:var(--navy)} .m-haiku{color:var(--green-ink)}
@@ -246,13 +253,14 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     report: '<path d="M5 20V10M12 20V4M19 20v-7"/>',
     crew: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.2 1.3-4 3.5-4S21 17.8 21 20"/>',
     back: '<path d="M15 5l-7 7 7 7"/>',
-    lib: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
+    lib: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>',
+    "du-an": '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6M9 19h3"/>'
   };
   const svg = (k, s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON[k]}</svg>`;
-  const ALL_TABS = [["home","Trang chủ"],["new","Làm video"],["lib","Thư viện"],["report","Báo cáo"],["crew","Đoàn phim"]];
+  const ALL_TABS = [["home","Trang chủ"],["new","Làm video"],["lib","Thư viện"],["du-an","Dự án"],["report","Báo cáo"],["crew","Đoàn phim"]];
   const tabs = () => S.guest ? ALL_TABS.slice(0, 3) : ALL_TABS;
 
-  function route() { const h = (location.hash || "#home").slice(1); if (S.guest && ["learn","report","crew","kho"].includes(h)) return "home"; return ["home","new","lib","learn","review","post","report","crew","kho","nhan-vat"].includes(h) ? h : "home"; }
+  function route() { const h = (location.hash || "#home").slice(1); if (S.guest && ["learn","report","crew","kho","du-an"].includes(h)) return "home"; return ["home","new","lib","du-an","learn","review","post","report","crew","kho","nhan-vat"].includes(h) ? h : "home"; }
   function go(h) { if (location.hash !== "#" + h) location.hash = h; else render(); }
   window.addEventListener("hashchange", render);
 
@@ -831,6 +839,55 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
         <span class="small">Bấm thư mục để xem, bấm video để phát, tải về hoặc cất vào Lưu trữ. Video đã cất không hiện ở Trang chủ.</span>` : `<div class="empty">${S.ready ? "Chưa có video nào làm xong." : "Đang tải…"}</div>`}`;
   };
 
+  // ===== Dự án: mọi video ở mọi trạng thái và yêu cầu chưa nhận; lọc theo trạng thái, tìm theo tên; bấm một dự án để xem hồ sơ =====
+  // Hồ sơ gồm thẻ video (mọi nút như ở Trang chủ), thông tin, báo cáo của đoàn phim, lịch sử góp ý (collection feedback, field video = id).
+  const PF = [["all", "Tất cả"], ["moi", "Mới gửi"], ["lam", "Đang làm"], ["duyet", "Chờ duyệt"], ["dang", "Chờ đăng"], ["xong", "Đã đăng"], ["dung", "Tạm dừng · lưu trữ"]];
+  const PF_V = { lam: v => v.status === "dang-lam" || v.status === "dang-sua", duyet: v => v.status === "cho-duyet", dang: v => v.status === "da-duyet",
+    xong: v => v.status === "da-dang", dung: v => v.status === "tam-dung" || !!v.archived };
+  const REQ_ST = { "moi": ["Chờ đoàn phim nhận", "p-mute"], "tra-loi": ["Đã trả lời, chờ nhận", "p-mute"], "can-hoi": ["Cần bạn trả lời", "p-wait"] };
+  const FB_KIND = { script: "Kịch bản", animatic: "Bản dựng thô" };
+  const fold = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
+  const dtv = iso => { const t = tms(iso); return t == null ? "" : new Date(t).toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit", year: "numeric" }); };
+  const projReqs = () => S.requests.filter(r => REQ_ST[r.status]);
+  const projVideos = f => f === "all" ? S.videos : PF_V[f] ? S.videos.filter(PF_V[f]) : [];
+  const pfCount = f => f === "moi" ? projReqs().length : f === "all" ? projReqs().length + S.videos.length : projVideos(f).length;
+  function projList() {
+    const f = S.pf || "all", q = fold(S.pq).trim(), hit = t => !q || fold(t).includes(q);
+    const reqs = f === "all" || f === "moi" ? projReqs().filter(r => hit(r.topic)) : [], vids = projVideos(f).filter(v => hit(v.title) || hit(v.id));
+    if (!reqs.length && !vids.length) return `<div class="empty">${!S.ready ? "Đang tải dữ liệu của xưởng…" : q ? "Không có dự án nào khớp với \"" + esc(S.pq.trim()) + "\"." : "Chưa có dự án nào ở mục này."}</div>`;
+    return `<div class="list">${reqs.map(r => { const st = REQ_ST[r.status], t = tms(r.createdAt);
+        return `<div class="li"><span class="pthumb" aria-hidden="true"></span><div class="grow"><b style="font-weight:600">${esc(r.topic)}</b><div class="small">Yêu cầu · ${esc(styleName(r.style))}${t ? " · gửi " + ago(t) : ""}</div></div>
+          ${r.status === "can-hoi" ? `<a class="btn sm" href="#home">Trả lời</a>` : `<span class="pill ${st[1]}">${st[0]}</span>`}</div>`; }).join("")}${vids.map(v => {
+        const st = STATUS[v.status] || [v.status || "?", "p-mute"], t = tms(v.updatedAt), fb = S.feedback.filter(x => x.video === v.id).length;
+        return `<button type="button" class="li prj" data-proj="${esc(v.id)}">${v.thumb ? `<img class="pthumb" src="${blob(v.thumb)}" alt="" loading="lazy">` : `<span class="pthumb" aria-hidden="true"></span>`}
+          <span class="grow"><b style="font-weight:600;display:block">${esc(v.title || v.id)}</b><span class="small">${esc(styleName(v.style))}${v.round ? " · vòng " + esc(v.round) : ""}${fb ? " · " + fb + " góp ý" : ""}${t ? " · " + ago(t) : ""}</span></span>
+          <span class="col" style="gap:3px;align-items:flex-end"><span class="pill ${st[1]}">${esc(st[0].split(" · ")[0])}</span>${v.archived ? `<span class="pill p-mute">Lưu trữ</span>` : ""}</span></button>`; }).join("")}</div>`;
+  }
+  function projDetail(v) {
+    const st = STATUS[v.status] || [v.status || "?", "p-mute"];
+    const fbs = S.feedback.filter(x => x.video === v.id).sort((a, b) => (tms(a.createdAt) || 0) - (tms(b.createdAt) || 0));
+    const facts = [["Mã dự án", v.id], ["Phong cách", styleName(v.style)], ["Nền tảng", v.platform ? platOf(v.platform)[1] + " · " + platOf(v.platform)[2] : ""],
+      ["Độ dài", v.duration ? v.duration + " giây" : ""], ["Vòng", v.round || ""], ["Bước hiện tại", v.status === "dang-lam" || v.status === "dang-sua" ? v.stage || "" : ""],
+      ["Bắt đầu", dtv(v.createdAt)], ["Cập nhật", dtv(v.updatedAt)], ["Duyệt", dtv(v.approvedAt)], ["Đăng", dtv(v.postedAt)], ["Lưu trữ", v.archived ? dtv(v.archivedAt) || "có" : ""]].filter(x => x[1] !== "" && x[1] != null);
+    return `<div class="row"><button class="back" data-proj="" aria-label="Về danh sách dự án" style="background:none;border:0;cursor:pointer">${svg("back")}</button><div style="min-width:0"><h1 style="font-size:28px">${esc(v.title || v.id)}</h1><p class="sub">${tms(v.updatedAt) ? "Cập nhật " + ago(tms(v.updatedAt)) : esc(v.id)}</p></div></div>
+      ${videoCard(v)}
+      <h2>Hồ sơ</h2><div class="card"><dl class="facts">${facts.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join("")}</dl></div>
+      ${v.publish ? `<a class="btn" href="#post" data-sel="${esc(v.id)}">Mở bộ đăng bài</a>` : ""}
+      ${(v.report || []).length ? `<h2>Đoàn phim báo</h2><div class="card col" style="gap:6px">${v.report.map(x => `<span style="font-size:13px;line-height:1.45">${esc(x)}</span>`).join("")}</div>` : ""}
+      <h2>Góp ý đã gửi (${fbs.length})</h2>
+      ${fbs.length ? fbs.map(x => `<div class="card col" style="gap:6px"><div class="row between"><b style="font-size:13.5px">${esc(FB_KIND[x.kind] || "Video")}${x.round ? " · vòng " + esc(x.round) : ""}</b><span class="pill ${x.status === "moi" ? "p-work" : "p-ok"}">${x.status === "moi" ? "Chờ đoàn phim sửa" : "Đã xử lý"}</span></div>
+        ${(x.items || []).map(it => `<div class="row" style="align-items:flex-start;gap:8px">${x.kind ? "" : `<span class="ts">${esc(it.at || mmss(it.t))}</span>`}<span style="font-size:13.5px;flex:1">${esc(it.text)}</span></div>`).join("")}
+        <span class="small">${esc(dtv(x.createdAt))}</span></div>`).join("") : `<span class="small">Chưa có góp ý nào cho dự án này.</span>`}`;
+  }
+  V["du-an"] = () => {
+    if (S.proj) { const v = S.videos.find(x => x.id === S.proj); if (v) return projDetail(v); S.proj = null; }
+    const f = S.pf || "all", working = S.videos.filter(PF_V.lam).length;
+    return `<div><h1>Dự án</h1><p class="sub">${S.videos.length} video · ${working} đang làm · ${projReqs().length} yêu cầu chờ nhận</p></div>
+      <input type="text" id="pq" value="${esc(S.pq || "")}" placeholder="Tìm theo tên dự án" aria-label="Tìm dự án" autocomplete="off">
+      <div class="chips sm" role="group" aria-label="Lọc theo trạng thái">${PF.map(([k, l]) => `<button type="button" class="chip" data-pf="${k}" aria-pressed="${f === k}">${l} (${pfCount(k)})</button>`).join("")}</div>
+      <div id="plist">${projList()}</div>`;
+  };
+
   // ===== Kho tệp (chủ app): xem dung lượng, tệp nào đang dùng, tự xóa tệp không cần =====
   // Tệp "đang dùng" = id nằm trong bất kỳ tài liệu nào của db (videos, requests, styleRequests, feedback, tiktokLinks, app) hoặc trong bản nháp đang soạn.
   // Tệp tải lên trong KHO_FRESH_H giờ qua luôn được giữ khi xóa hàng loạt: đoàn phim có thể vừa tải lên mà chưa kịp ghi vào db.
@@ -1219,6 +1276,12 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       const kr = $("#kreload"); if (kr) kr.onclick = () => { K.refs = null; khoLoad(); render(); };
       const kb = $("#kbulk"); if (kb) kb.onclick = () => khoAskBulk();
     }
+    if (r === "du-an") {
+      const bindProj = () => document.querySelectorAll("[data-proj]").forEach(b => b.onclick = () => { S.proj = b.dataset.proj || null; S.draftFb = []; render(); window.scrollTo(0, 0); });
+      document.querySelectorAll("[data-pf]").forEach(b => b.onclick = () => { S.pf = b.dataset.pf; render(); });
+      const pq = $("#pq"); if (pq) pq.oninput = () => { S.pq = pq.value; const el = $("#plist"); if (el) { el.innerHTML = projList(); bindProj(); } };
+      bindProj();
+    }
     if (r === "lib") {
       document.querySelectorAll("[data-folder]").forEach(b => b.onclick = () => { S.folder = b.dataset.folder || null; render(); window.scrollTo(0, 0); });
       document.querySelectorAll("[data-libv]").forEach(b => b.onclick = () => { const v = S.videos.find(x => x.id === b.dataset.libv); if (!v) return; if (v.video) watchVideo(v); else toast("Video này chưa có file để xem"); });
@@ -1276,6 +1339,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 
   // Bấm tab Thư viện lần nữa: về danh sách thư mục
   document.addEventListener("click", e => { if (e.target.closest('.tab[href="#lib"]') && S.folder) { S.folder = null; if (route() === "lib") { e.preventDefault(); render(); } } });
+  document.addEventListener("click", e => { if (e.target.closest('.tab[href="#du-an"]') && S.proj) { S.proj = null; if (route() === "du-an") { e.preventDefault(); render(); } } });
   // Gọi lại đoàn phim khi video đứng quá lâu (nút nằm trong vùng dự kiến, vùng này tự làm mới mỗi 30 giây)
   document.addEventListener("click", async e => { const b = e.target.closest("[data-revive]"); if (!b || !S.db) return;
     const v = S.videos.find(x => x.id === b.dataset.revive); if (!v) return; b.disabled = true;
@@ -1334,6 +1398,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     live(db.doc("app/styles"), d => { S.stylesDoc = d.exists ? d.data() : null; render(); });
     live(db.doc("app/models"), d => { S.modelsDoc = d.exists ? d.data() : null; });
     live(db.collection("characters").orderBy("updatedAt", "desc"), snap => { S.allChars = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
+    if (!S.guest) live(db.collection("feedback").orderBy("createdAt", "desc").limit(300), snap => { S.feedback = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
     live(db.collection("styleRequests").orderBy("createdAt", "desc").limit(20), snap => { S.styleReqs = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
     live(db.doc("app/run"), d => { S.runDoc = d.exists ? d.data() : null; refreshLive(); });
     live(db.doc("app/stats"), d => { S.stats = d.exists ? d.data() : null; render(); });
