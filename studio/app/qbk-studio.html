@@ -78,13 +78,12 @@ video{width:160px;aspect-ratio:9/16;border-radius:14px;border:2px solid var(--in
 .li{display:flex;align-items:center;gap:10px;padding:10px 12px;border-top:1px solid var(--soft);min-height:48px}
 .li:first-child{border-top:0}
 .li .grow{flex:1;min-width:0}
-/* Dự án: dòng bấm được trong danh sách, ảnh bìa nhỏ, bảng hồ sơ */
-.prj{width:100%;background:none;border:0;border-top:1px solid var(--soft);font:inherit;color:inherit;text-align:left;cursor:pointer}
-.list .prj:first-child{border-top:0}
-.prj:focus-visible{outline:3px solid var(--navy);outline-offset:-3px}
-.pthumb{width:40px;aspect-ratio:9/16;object-fit:cover;border-radius:6px;border:1px solid var(--line);background:var(--soft);flex-shrink:0}
-.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:13px;margin:0}
-.facts dt{color:var(--muted)} .facts dd{margin:0;min-width:0;overflow-wrap:anywhere}
+/* Dự án (series): thẻ dự án, dòng tập, ô số */
+.prjc{display:flex;gap:12px;align-items:center;width:100%;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.prjc:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.pthumb{width:52px;aspect-ratio:9/16;object-fit:cover;border-radius:8px;border:1.5px solid var(--ink);background:var(--soft);flex-shrink:0;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.ep{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:6px}
+.numin{width:84px;font:16px var(--body);padding:10px;border-radius:12px;border:2px solid var(--ink);background:var(--card);color:var(--ink)}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--line);flex-shrink:0} .dot.on{background:var(--gold)} .dot.done{background:var(--green)}
 .model{font-size:10px;font-weight:700;padding:2px 6px;border-radius:5px;border:1.5px solid currentColor}
 .m-opus{color:var(--red-ink)} .m-sonnet{color:var(--navy)} .m-haiku{color:var(--green-ink)}
@@ -670,7 +669,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
             <button type="button" class="play" data-play="${esc(v.id)}" aria-pressed="${S.playing === v.id}" aria-label="Nghe thử giọng ${esc(v.name)}">${S.playing === v.id ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><rect x="6" y="5" width="4" height="14"/><rect x="14" y="5" width="4" height="14"/></svg>' : '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>'}</button>
             <span class="grow"><b style="font-weight:600">${esc(v.name)}</b>${v.id === (S.voicesDoc?.default || "Bodi") ? ' <span class="pill p-mute">mặc định</span>' : ""}<br><span class="small">${esc(v.desc || "")}</span></span></div>`).join("")}</div>
           <span class="small">Bấm ▶ để nghe thử câu mẫu, bấm vào dòng để chọn giọng.</span>` : `<span class="small">Đang tải danh sách giọng…</span>`}</div>` : `<span class="small">Không lời: chỉ nhạc và tiếng động.</span>`;
-    const head = `<div class="row"><a class="back" href="#home" aria-label="Quay lại">${svg("back")}</a><h1>Làm video mới</h1></div>`;
+    const head = `<div class="row"><a class="back" href="#home" aria-label="Quay lại">${svg("back")}</a><h1>Làm video mới</h1></div>` + (f.project ? `<div class="card info row between" style="gap:8px"><span style="font-size:13.5px">Tập ${esc(f.project.ep)} của dự án <b>${esc(f.project.name)}</b></span><button type="button" class="btn sm" data-unproj>Bỏ liên kết</button></div>` : "");
     if (S.guest && S.ready && !guestLeft()) return `${head}<div class="card info col"><b style="color:var(--navy)">Bạn đã dùng hết ${guestMax()} video dùng thử</b><span style="font-size:14px">Muốn làm thêm, liên hệ chủ xưởng để được mở thêm lượt.</span></div>`;
     const s1 = sec(1, "Chọn phong cách", false, `<div class="styles">${styles().map(([id, n, c, th, eng]) => `<button type="button" class="sty" data-style="${esc(id)}" aria-pressed="${f.style === id}">${th ? `<img class="prev" src="${blob(th)}" alt="" loading="lazy" style="background:${esc(c)}">` : `<i style="background:${esc(c)}"></i>`}<span>${esc(n)}${eng === "3d" ? ' <span class="pill p-navy">3D</span>' : eng === "anh" ? ' <span class="pill p-ok">Ảnh của bạn</span>' : eng === "lemo" ? ' <span class="pill p-work">Lemo</span>' : ""}</span></button>`).join("")}${S.guest ? "" : `<a class="sty" href="#learn" style="text-decoration:none"><i style="aspect-ratio:9/12;height:auto;background:repeating-linear-gradient(45deg,var(--soft) 0 6px,var(--card) 6px 12px)"></i>+ Học phong cách mới</a>`}</div>
         ${f.style && styleNote(f.style) ? `<span class="small">${esc(styleNote(f.style))}</span>` : ""}`);
@@ -839,59 +838,192 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
         <span class="small">Bấm thư mục để xem, bấm video để phát, tải về hoặc cất vào Lưu trữ. Video đã cất không hiện ở Trang chủ.</span>` : `<div class="empty">${S.ready ? "Chưa có video nào làm xong." : "Đang tải…"}</div>`}`;
   };
 
-  // ===== Dự án: mọi video ở mọi trạng thái và yêu cầu chưa nhận; lọc theo trạng thái, tìm theo tên; bấm một dự án để xem hồ sơ =====
-  // Hồ sơ gồm thẻ video (mọi nút như ở Trang chủ), thông tin, báo cáo của đoàn phim, lịch sử góp ý (collection feedback, field video = id).
-  const PF = [["all", "Tất cả"], ["moi", "Mới gửi"], ["lam", "Đang làm"], ["duyet", "Chờ duyệt"], ["dang", "Chờ đăng"], ["xong", "Đã đăng"], ["dung", "Tạm dừng · lưu trữ"]];
-  const PF_V = { lam: v => v.status === "dang-lam" || v.status === "dang-sua", duyet: v => v.status === "cho-duyet", dang: v => v.status === "da-duyet",
-    xong: v => v.status === "da-dang", dung: v => v.status === "tam-dung" || !!v.archived };
-  const REQ_ST = { "moi": ["Chờ đoàn phim nhận", "p-mute"], "tra-loi": ["Đã trả lời, chờ nhận", "p-mute"], "can-hoi": ["Cần bạn trả lời", "p-wait"] };
-  const FB_KIND = { script: "Kịch bản", animatic: "Bản dựng thô" };
+  // ===== Dự án: phim nhiều tập (series), giống Projects của Claude =====
+  // projects/<id> = {name, idea, style, episodes, epMinutes, voice, platform, aspect, rules, gateEp, files[], bibleStatus, bible, eps[{n, title, summary}], createdAt, updatedAt, by}
+  // bibleStatus: moi (chờ đoàn phim viết) · dang-viet · cho-duyet · sua (đang sửa theo góp ý) · da-duyet. Đoàn phim ghi bible (kịch bản tổng) và eps (tóm tắt từng tập).
+  // Tạo dự án: thêm requests {kind: "series-bible", project}. Góp ý kịch bản tổng: feedback {project, kind: "bible"}. Làm một tập: requests {kind: "episode", project, episode}; videos của tập mang project, episode.
+  const BIBLE = { moi: ["Chờ đoàn phim viết", "p-mute"], "dang-viet": ["Đang viết", "p-work"], "cho-duyet": ["Chờ bạn duyệt", "p-wait"], sua: ["Đang sửa theo góp ý", "p-work"], "da-duyet": ["Đã duyệt", "p-ok"] };
+  const projects = () => mine(S.allProjects || []);
+  const slugify = s => fold(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40) || "du-an";
   const fold = s => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d");
-  const dtv = iso => { const t = tms(iso); return t == null ? "" : new Date(t).toLocaleString("vi-VN", { hour: "2-digit", minute: "2-digit", day: "2-digit", month: "2-digit", year: "numeric" }); };
-  const projReqs = () => S.requests.filter(r => REQ_ST[r.status]);
-  const projVideos = f => f === "all" ? S.videos : PF_V[f] ? S.videos.filter(PF_V[f]) : [];
-  const pfCount = f => f === "moi" ? projReqs().length : f === "all" ? projReqs().length + S.videos.length : projVideos(f).length;
-  function projList() {
-    const f = S.pf || "all", q = fold(S.pq).trim(), hit = t => !q || fold(t).includes(q);
-    const reqs = f === "all" || f === "moi" ? projReqs().filter(r => hit(r.topic)) : [], vids = projVideos(f).filter(v => hit(v.title) || hit(v.id));
-    if (!reqs.length && !vids.length) return `<div class="empty">${!S.ready ? "Đang tải dữ liệu của xưởng…" : q ? "Không có dự án nào khớp với \"" + esc(S.pq.trim()) + "\"." : "Chưa có dự án nào ở mục này."}</div>`;
-    return `<div class="list">${reqs.map(r => { const st = REQ_ST[r.status], t = tms(r.createdAt);
-        return `<div class="li"><span class="pthumb" aria-hidden="true"></span><div class="grow"><b style="font-weight:600">${esc(r.topic)}</b><div class="small">Yêu cầu · ${esc(styleName(r.style))}${t ? " · gửi " + ago(t) : ""}</div></div>
-          ${r.status === "can-hoi" ? `<a class="btn sm" href="#home">Trả lời</a>` : `<span class="pill ${st[1]}">${st[0]}</span>`}</div>`; }).join("")}${vids.map(v => {
-        const st = STATUS[v.status] || [v.status || "?", "p-mute"], t = tms(v.updatedAt), fb = S.feedback.filter(x => x.video === v.id).length;
-        return `<button type="button" class="li prj" data-proj="${esc(v.id)}">${v.thumb ? `<img class="pthumb" src="${blob(v.thumb)}" alt="" loading="lazy">` : `<span class="pthumb" aria-hidden="true"></span>`}
-          <span class="grow"><b style="font-weight:600;display:block">${esc(v.title || v.id)}</b><span class="small">${esc(styleName(v.style))}${v.round ? " · vòng " + esc(v.round) : ""}${fb ? " · " + fb + " góp ý" : ""}${t ? " · " + ago(t) : ""}</span></span>
-          <span class="col" style="gap:3px;align-items:flex-end"><span class="pill ${st[1]}">${esc(st[0].split(" · ")[0])}</span>${v.archived ? `<span class="pill p-mute">Lưu trữ</span>` : ""}</span></button>`; }).join("")}</div>`;
+  const newProj = () => ({ name: "", idea: "", style: "", episodes: 12, epMinutes: 3, voice: "", platform: "tiktok", rules: "", gateEp: true, files: [] });
+  const epVideo = (p, n) => S.videos.find(x => x.project === p.id && +x.episode === n);
+  const epReq = (p, n) => S.requests.find(x => x.project === p.id && +x.episode === n && x.kind === "episode" && x.status !== "huy");
+  const epDone = v => !!v && (v.status === "da-duyet" || v.status === "da-dang");
+  function epPlan(p) {
+    const N = Math.max(1, +p.episodes || 1), list = [];
+    for (let n = 1; n <= N; n++) { const e = (p.eps || []).find(x => +x.n === n) || {}; list.push({ n, title: e.title || "", summary: e.summary || "", v: epVideo(p, n), r: epReq(p, n) }); }
+    const next = list.find(e => !e.v && !e.r) || null, busy = list.find(e => (e.v || e.r) && !epDone(e.v));
+    return { list, next, busy, done: list.filter(e => epDone(e.v)).length };
   }
-  function projDetail(v) {
-    const st = STATUS[v.status] || [v.status || "?", "p-mute"];
-    const fbs = S.feedback.filter(x => x.video === v.id).sort((a, b) => (tms(a.createdAt) || 0) - (tms(b.createdAt) || 0));
-    const facts = [["Mã dự án", v.id], ["Phong cách", styleName(v.style)], ["Nền tảng", v.platform ? platOf(v.platform)[1] + " · " + platOf(v.platform)[2] : ""],
-      ["Độ dài", v.duration ? v.duration + " giây" : ""], ["Vòng", v.round || ""], ["Bước hiện tại", v.status === "dang-lam" || v.status === "dang-sua" ? v.stage || "" : ""],
-      ["Bắt đầu", dtv(v.createdAt)], ["Cập nhật", dtv(v.updatedAt)], ["Duyệt", dtv(v.approvedAt)], ["Đăng", dtv(v.postedAt)], ["Lưu trữ", v.archived ? dtv(v.archivedAt) || "có" : ""]].filter(x => x[1] !== "" && x[1] != null);
-    return `<div class="row"><button class="back" data-proj="" aria-label="Về danh sách dự án" style="background:none;border:0;cursor:pointer">${svg("back")}</button><div style="min-width:0"><h1 style="font-size:28px">${esc(v.title || v.id)}</h1><p class="sub">${tms(v.updatedAt) ? "Cập nhật " + ago(tms(v.updatedAt)) : esc(v.id)}</p></div></div>
-      ${videoCard(v)}
-      <h2>Hồ sơ</h2><div class="card"><dl class="facts">${facts.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join("")}</dl></div>
-      ${v.publish ? `<a class="btn" href="#post" data-sel="${esc(v.id)}">Mở bộ đăng bài</a>` : ""}
-      ${(v.report || []).length ? `<h2>Đoàn phim báo</h2><div class="card col" style="gap:6px">${v.report.map(x => `<span style="font-size:13px;line-height:1.45">${esc(x)}</span>`).join("")}</div>` : ""}
-      <h2>Góp ý đã gửi (${fbs.length})</h2>
-      ${fbs.length ? fbs.map(x => `<div class="card col" style="gap:6px"><div class="row between"><b style="font-size:13.5px">${esc(FB_KIND[x.kind] || "Video")}${x.round ? " · vòng " + esc(x.round) : ""}</b><span class="pill ${x.status === "moi" ? "p-work" : "p-ok"}">${x.status === "moi" ? "Chờ đoàn phim sửa" : "Đã xử lý"}</span></div>
-        ${(x.items || []).map(it => `<div class="row" style="align-items:flex-start;gap:8px">${x.kind ? "" : `<span class="ts">${esc(it.at || mmss(it.t))}</span>`}<span style="font-size:13.5px;flex:1">${esc(it.text)}</span></div>`).join("")}
-        <span class="small">${esc(dtv(x.createdAt))}</span></div>`).join("") : `<span class="small">Chưa có góp ý nào cho dự án này.</span>`}`;
+  const projCover = p => { const v = S.videos.find(x => x.project === p.id && x.thumb); return v ? blob(v.thumb) : ""; };
+  function projCard(p) {
+    const pl = epPlan(p), b = BIBLE[p.bibleStatus] || BIBLE.moi, cv = projCover(p);
+    const now = p.bibleStatus !== "da-duyet" ? "Kịch bản tổng: " + b[0].toLowerCase() : pl.busy ? `Đang làm tập ${pl.busy.n}` : pl.next ? `Sẵn sàng làm tập ${pl.next.n}` : "Đã xong cả series";
+    return `<button type="button" class="card prjc" data-proj="${esc(p.id)}">${cv ? `<img class="pthumb" src="${cv}" alt="" loading="lazy">` : `<span class="pthumb" aria-hidden="true">${svg("du-an", 20)}</span>`}
+      <span class="col" style="gap:3px;flex:1;min-width:0"><b style="font:400 22px/1.05 var(--display)">${esc(p.name)}</b>
+        <span class="small">${esc(styleName(p.style))} · ${esc(p.episodes)} tập × ${esc(p.epMinutes)} phút</span>
+        <span class="meter" aria-hidden="true"><i style="width:${Math.round(pl.done / Math.max(1, pl.list.length) * 100)}%"></i></span>
+        <span class="small"><b style="color:var(--ink)">${pl.done}/${pl.list.length} tập xong</b> · ${esc(now)}</span></span></button>`;
   }
+  function projForm() {
+    const f = S.pform, editing = !!f.id;
+    const chip = (attr, val, cur, label) => `<button type="button" class="chip" data-${attr}="${val}" aria-pressed="${String(cur) === String(val)}">${label}</button>`;
+    return `<div class="row"><button class="back" data-pclose aria-label="Quay lại" style="background:none;border:0;cursor:pointer">${svg("back")}</button><h1 style="font-size:30px">${editing ? "Cài đặt dự án" : "Dự án mới"}</h1></div>
+    <form id="pform" class="col" style="gap:14px">
+      ${sec(1, "Tên và ý tưởng", false, `<label class="f" for="pname">Tên dự án</label><input type="text" id="pname" maxlength="80" value="${esc(f.name)}" placeholder="Ví dụ: Kiếm Tâm Tu Tiên">
+        <label class="f" for="pidea">Ý tưởng series</label><textarea id="pidea" rows="5" placeholder="Ví dụ: Truyện tu tiên. Thiếu niên làng chài nhặt được thanh kiếm gãy, bị tông môn coi thường, từng bước tu luyện thành kiếm tiên. Kết: bảo vệ làng khỏi yêu thú.">${esc(f.idea)}</textarea>
+        <span class="small">Đoàn phim viết kịch bản tổng từ ý tưởng này: nhân vật, thế giới, tóm tắt từng tập. Bạn duyệt rồi mới làm tập 1.</span>`)}
+      ${sec(2, "Phong cách", false, `<div class="styles">${styles().map(([id, n, c, th, eng]) => `<button type="button" class="sty" data-pstyle="${esc(id)}" aria-pressed="${f.style === id}">${th ? `<img class="prev" src="${blob(th)}" alt="" loading="lazy" style="background:${esc(c)}">` : `<i style="background:${esc(c)}"></i>`}<span>${esc(n)}${eng === "3d" ? ' <span class="pill p-navy">3D</span>' : ""}</span></button>`).join("")}<a class="sty" href="#learn" style="text-decoration:none;justify-content:center;align-items:center;text-align:center">＋<span>Học phong cách mới</span></a></div>
+        ${f.style && styleNote(f.style) ? `<span class="small">${esc(styleNote(f.style))}</span>` : ""}
+        ${f.style && styleInputs(f.style).some(s => s.required) ? `<span class="small" style="color:var(--red-ink)">Phong cách này cần bạn gửi tư liệu (ví dụ ảnh storyboard) cho từng tập. Khi làm mỗi tập, app mở phiếu Làm video để bạn gửi.</span>` : ""}`)}
+      ${sec(3, "Số tập và độ dài", false, `<div class="row" style="gap:8px;flex-wrap:wrap"><label for="peps" style="font-size:14px;min-width:84px">Số tập</label><input id="peps" type="number" inputmode="numeric" min="1" max="200" value="${esc(f.episodes)}" class="numin">
+          <span class="chips sm">${[6, 12, 24, 36].map(n => chip("peps", n, f.episodes, n + " tập")).join("")}</span></div>
+        <div class="row" style="gap:8px;flex-wrap:wrap"><label for="pmin" style="font-size:14px;min-width:84px">Mỗi tập</label><input id="pmin" type="number" inputmode="decimal" min="0.5" max="60" step="0.5" value="${esc(f.epMinutes)}" class="numin"><span>phút</span>
+          <span class="chips sm">${[1, 3, 5, 10].map(n => chip("pmin", n, f.epMinutes, n + " phút")).join("")}</span></div>
+        <span class="small">Tổng ${esc(Math.round((+f.episodes || 0) * (+f.epMinutes || 0)))} phút phim. Đoàn phim làm từng tập, bạn duyệt xong tập này mới làm tập sau.</span>`)}
+      ${sec(4, "Giọng đọc và khung hình", false, `<label class="f" for="pvoice">Giọng đọc</label><select id="pvoice">${(voiceList().length ? voiceList() : [{ id: curVoice(), name: curVoice() }]).map(v => `<option value="${esc(v.id)}" ${(f.voice || curVoice()) === v.id ? "selected" : ""}>${esc(v.name)}${v.desc ? " · " + esc(v.desc) : ""}</option>`).join("")}</select>
+        <div class="chips">${PLATFORMS.map(([id, n, ar]) => chip("pplat", id, f.platform, `${n} <span class="small" style="color:inherit;opacity:.75">${ar === "16:9" ? "ngang 16:9" : "dọc 9:16"}</span>`)).join("")}</div>`)}
+      ${sec(5, "Hướng dẫn dự án", true, `<label class="small" for="prules">Luật chung cho mọi tập: giọng văn, cách xưng hô, điều bắt buộc, điều cấm.</label>
+        <textarea id="prules" rows="3" placeholder="Ví dụ: giọng kể cổ phong, xưng ta và ngươi, không cảnh máu me, mỗi tập kết bằng một câu treo.">${esc(f.rules)}</textarea>
+        <div class="row between"><label for="pgate" style="font-size:14px">Cho mình duyệt kịch bản từng tập</label><input id="pgate" type="checkbox" ${f.gateEp ? "checked" : ""} style="width:22px;height:22px;accent-color:var(--red)"></div>`)}
+      ${sec(6, "Tư liệu dự án", true, `<span class="small">Ảnh nhân vật, ảnh mẫu, tài liệu. Đoàn phim dùng chung cho mọi tập.</span>
+        ${S.assets ? `<label class="drop"><input id="ppick" type="file" multiple accept="image/*,video/*,application/pdf,text/plain,text/markdown,.md,.txt">${upIcon}Thêm tệp<span class="small" style="font-weight:400">Tối đa ${MAX_MB}MB mỗi tệp</span></label>` : ""}
+        <div id="pfiles" class="col">${projFiles()}</div>`)}
+      <button class="btn primary big" type="submit" ${S.db ? "" : "disabled"}>${editing ? "Lưu cài đặt" : "Tạo dự án và viết kịch bản tổng"}</button>
+      ${editing ? `<button type="button" class="del" data-pdel>Xóa dự án này</button>` : ""}
+      ${S.db ? "" : `<p class="small">Không kết nối được cơ sở dữ liệu của app, nên chưa lưu được dự án.</p>`}
+    </form>`;
+  }
+  const projFiles = () => S.pform.files.map((x, i) => `<div class="att">${x.type?.startsWith("image/") && (x.url || x.id) ? `<img class="pv" src="${esc(x.url || blob(x.id))}" alt="">` : `<span class="pv">${esc((x.type || "").split("/")[0].toUpperCase() || "TỆP")}</span>`}
+      <div class="grow"><div class="row between" style="gap:6px"><span class="nm">${esc(x.name)}</span><span class="pill ${x.status === "err" ? "p-wait" : x.status === "up" ? "p-work" : "p-ok"}">${x.status === "err" ? "Lỗi" : x.status === "up" ? "Đang tải" : "Đã tải"}</span></div>
+      <input type="text" data-pfnote="${i}" value="${esc(x.note || "")}" aria-label="Ghi chú cho tệp ${esc(x.name)}" placeholder="Ví dụ: nhân vật chính Lâm Phong"></div>
+      <button type="button" class="xbtn" data-pfrm="${i}" aria-label="Bỏ tệp ${esc(x.name)}">×</button></div>`).join("");
+  function projDetail(p) {
+    const pl = epPlan(p), b = BIBLE[p.bibleStatus] || BIBLE.moi, ok = p.bibleStatus === "da-duyet";
+    const bibleBody = `<div class="copybox" style="font-size:14px;max-height:360px;overflow:auto">${esc(p.bible || "")}</div>`;
+    const bibleCard = `<section class="card col" style="gap:8px${p.bibleStatus === "cho-duyet" ? ";border:2px solid var(--red)" : ""}"><div class="row between"><b style="font-size:15px">Kịch bản tổng</b><span class="pill ${b[1]}">${b[0]}</span></div>
+      ${p.bibleStatus === "cho-duyet" ? `${p.bible ? bibleBody : `<span class="small">Đoàn phim chưa ghi nội dung.</span>`}
+        <label for="pbfb" class="small">Muốn sửa gì thì ghi ở đây</label><textarea id="pbfb" rows="2" placeholder="Ví dụ: cho nhân vật chính có sư phụ là lão ăn mày, tập 6 thêm trận đấu"></textarea>
+        <div class="tiles two"><button class="btn" data-pbfb>Gửi góp ý</button><button class="btn ok" data-pbok>Duyệt kịch bản tổng</button></div>`
+      : ok ? (p.bible ? `<details class="dl"><summary>Xem kịch bản tổng</summary>${bibleBody}</details>` : "")
+      : `<span class="small">${p.bibleStatus === "sua" ? "Đoàn phim đang sửa theo góp ý của bạn." : "Đoàn phim đang viết nhân vật, thế giới và tóm tắt từng tập. Xong sẽ hiện ở đây để bạn duyệt."}</span>${reviveBtnP(p)}`}</section>`;
+    const epRow = e => { const st = e.v ? (STATUS[e.v.status] || ["?", "p-mute"]) : e.r ? ["Đã gửi đoàn phim", "p-work"] : ["Chưa làm", "p-mute"];
+      return `<div class="ep"><div class="row between" style="align-items:flex-start;gap:8px"><span class="col" style="gap:2px;min-width:0"><b style="font-size:14px">Tập ${e.n}${e.title ? ": " + esc(e.title) : ""}</b>${e.summary ? `<span class="small">${esc(e.summary)}</span>` : ""}</span><span class="pill ${st[1]}">${esc(st[0].split(" · ")[0])}</span></div>
+        ${e.v ? `<details class="dl" ${e.v.status === "cho-duyet" || e.v.status === "dang-lam" || e.v.status === "dang-sua" ? "open" : ""}><summary>${e.v.status === "cho-duyet" ? "Xem và duyệt tập này" : "Chi tiết tập"}</summary>${videoCard(e.v)}</details>` : ""}</div>`; };
+    const nx = pl.next, mk = !ok ? "Duyệt kịch bản tổng trước khi làm tập 1." : !nx ? "Đã làm đủ các tập." : pl.busy ? `Duyệt xong tập ${pl.busy.n} rồi làm tập ${nx.n}.` : "";
+    return `<div class="row"><button class="back" data-proj="" aria-label="Về danh sách dự án" style="background:none;border:0;cursor:pointer">${svg("back")}</button><div style="min-width:0;flex:1"><h1 style="font-size:30px">${esc(p.name)}</h1><p class="sub">${esc(styleName(p.style))} · ${esc(p.episodes)} tập × ${esc(p.epMinutes)} phút · ${esc(platOf(p.platform)[1])}</p></div><button class="btn sm" data-pedit>Cài đặt</button></div>
+      ${p.idea ? `<div class="card col" style="gap:4px"><b style="font-size:13px">Ý tưởng</b><span style="font-size:14px;white-space:pre-wrap">${esc(p.idea)}</span>${p.rules ? `<b style="font-size:13px;margin-top:6px">Hướng dẫn dự án</b><span style="font-size:13.5px;white-space:pre-wrap">${esc(p.rules)}</span>` : ""}${(p.files || []).length ? `<span class="small" style="margin-top:4px">${p.files.length} tệp tư liệu dự án</span>` : ""}</div>` : ""}
+      ${bibleCard}
+      <button class="btn primary big" data-pmake ${ok && nx && !pl.busy && S.db ? "" : "disabled"}>${nx ? `Làm tập ${nx.n}${nx.title ? ": " + esc(nx.title) : ""}` : "Đã làm đủ các tập"}</button>
+      ${mk ? `<span class="small" style="text-align:center">${esc(mk)}</span>` : ""}
+      <h2>Các tập (${pl.done}/${pl.list.length} xong)</h2>
+      <div class="col" style="gap:8px">${pl.list.map(epRow).join("")}</div>`;
+  }
+  const reviveBtnP = p => { const t = tms(p.updatedAt); return S.db && t && Date.now() - t > 30 * 6e4 && (p.bibleStatus === "moi" || p.bibleStatus === "sua") ? `<button class="btn sm" data-previve style="align-self:flex-start">Gọi đoàn phim làm tiếp</button>` : ""; };
   V["du-an"] = () => {
-    if (S.proj) { const v = S.videos.find(x => x.id === S.proj); if (v) return projDetail(v); S.proj = null; }
-    const f = S.pf || "all", working = S.videos.filter(PF_V.lam).length;
-    return `<div><h1>Dự án</h1><p class="sub">${S.videos.length} video · ${working} đang làm · ${projReqs().length} yêu cầu chờ nhận</p></div>
-      <input type="text" id="pq" value="${esc(S.pq || "")}" placeholder="Tìm theo tên dự án" aria-label="Tìm dự án" autocomplete="off">
-      <div class="chips sm" role="group" aria-label="Lọc theo trạng thái">${PF.map(([k, l]) => `<button type="button" class="chip" data-pf="${k}" aria-pressed="${f === k}">${l} (${pfCount(k)})</button>`).join("")}</div>
-      <div id="plist">${projList()}</div>`;
+    if (S.pform) return projForm();
+    if (S.proj) { const p = projects().find(x => x.id === S.proj); if (p) return projDetail(p); S.proj = null; }
+    const ps = projects();
+    return `<div class="row between"><div><h1>Dự án</h1><p class="sub">Phim nhiều tập: chọn phong cách, đoàn phim viết kịch bản tổng, làm từng tập</p></div></div>
+      <button class="btn primary big" data-pnew>＋ Dự án mới</button>
+      ${ps.length ? ps.map(projCard).join("") : `<div class="empty">${S.ready ? "Chưa có dự án nào. Bấm \"Dự án mới\" để bắt đầu một series, ví dụ truyện tu tiên 12 tập vẽ thủy mặc." : "Đang tải dữ liệu của xưởng…"}</div>`}`;
   };
+  async function projUpload(list) {
+    for (const file of list) {
+      if (file.size > MAX_MB * 1048576) { toast(`"${file.name}" lớn hơn ${MAX_MB}MB.`); continue; }
+      const x = { name: file.name, type: file.type, size: file.size, note: "", status: "up" }; S.pform.files.push(x); projFilesRefresh();
+      try { const res = await S.assets.upload(file); Object.assign(x, { id: res.id, url: res.url, status: "ok" }); }
+      catch (e) { x.status = "err"; toast(`Chưa tải được "${file.name}": ` + (e?.code === "quota_exceeded" ? "kho tệp của app đã đầy." : "thử lại sau.")); }
+      projFilesRefresh();
+    }
+  }
+  function projFilesRefresh() { const el = $("#pfiles"); if (el && S.pform) { el.innerHTML = projFiles(); bindProjFiles(); } }
+  function bindProjFiles() {
+    document.querySelectorAll("[data-pfnote]").forEach(inp => inp.oninput = () => { const x = S.pform.files[+inp.dataset.pfnote]; if (x) x.note = inp.value; });
+    document.querySelectorAll("[data-pfrm]").forEach(b => b.onclick = async () => { const i = +b.dataset.pfrm, x = S.pform.files[i]; if (!x) return; S.pform.files.splice(i, 1); projFilesRefresh();
+      const saved = projects().find(p => p.id === S.pform.id); if (x.id && S.assets && !(saved?.files || []).some(y => y.id === x.id)) { try { await S.assets.delete(x.id); } catch {} } });
+  }
+  async function projSave() {
+    const f = S.pform; if (!S.db) return;
+    if (!f.name.trim()) { toast("Đặt tên cho dự án"); $("#pname")?.focus(); return; }
+    if (!f.idea.trim()) { toast("Viết ý tưởng series để đoàn phim viết kịch bản tổng"); $("#pidea")?.focus(); return; }
+    if (!f.style) { toast("Chọn phong cách cho dự án"); return; }
+    if (f.files.some(x => x.status === "up")) { toast("Đợi tệp tải xong rồi lưu nhé"); return; }
+    const data = { name: f.name.trim(), idea: f.idea.trim(), style: f.style, episodes: Math.min(200, Math.max(1, Math.round(+f.episodes) || 12)), epMinutes: Math.min(60, Math.max(0.5, +f.epMinutes || 3)),
+      voice: f.voice || curVoice(), platform: f.platform, aspect: platOf(f.platform)[2], rules: f.rules.trim(), gateEp: !!f.gateEp,
+      files: f.files.filter(x => x.status === "ok").map(x => ({ id: x.id, name: x.name, type: x.type, size: x.size, note: (x.note || "").trim() })), updatedAt: nowISO() };
+    const btn = $("#pform [type=submit]"); if (btn) btn.disabled = true;
+    try {
+      if (f.id) { await S.db.doc("projects/" + f.id).update(data); S.proj = f.id; S.pform = null; toast("Đã lưu cài đặt dự án"); render(); return; }
+      const id = slugify(data.name) + "-" + Date.now().toString(36).slice(-4);
+      await S.db.doc("projects/" + id).set({ ...data, bibleStatus: "moi", bible: "", eps: [], by: S.me, guest: S.guest, createdAt: nowISO() });
+      await S.db.collection("requests").add({ v: 3, kind: "series-bible", project: id, projectName: data.name, topic: "Kịch bản tổng: " + data.name, style: data.style, status: "moi", by: S.me, guest: S.guest, createdAt: nowISO() });
+      S.pform = null; S.proj = id; render(); window.scrollTo(0, 0);
+      const okc = await fireCrew(`Dự án mới "${data.name}" (${id}): viết kịch bản tổng ${data.episodes} tập × ${data.epMinutes} phút, phong cách ${styleName(data.style)}`);
+      toast(okc ? "Đã tạo dự án và gọi đoàn phim viết kịch bản tổng." : "Đã tạo dự án. Nhắn \"chạy đi\" cho Claude để đoàn phim viết kịch bản tổng.");
+    } catch (e) { if (btn) btn.disabled = false; toast("Chưa lưu được: " + (e?.code === "quota_exceeded" ? "cơ sở dữ liệu đã đầy." : "thử lại sau.")); }
+  }
+  async function projMakeEp(p, e) {
+    const len = Math.round((+p.epMinutes || 3) * 60), label = `Tập ${e.n}${e.title ? ": " + e.title : ""}`;
+    if (styleInputs(p.style).some(s => s.required)) {
+      S.form = { ...newForm(), style: p.style, voice: p.voice || "", platform: p.platform || "tiktok", lenAuto: false, length: len, gate: p.gateEp !== false, clarify: false,
+        brief: `${label} của dự án "${p.name}".${e.summary ? " " + e.summary : ""}`, project: { id: p.id, name: p.name, ep: e.n } };
+      saveDraft(); go("new"); toast("Phong cách này cần bạn gửi tư liệu cho tập này"); return;
+    }
+    try {
+      await S.db.collection("requests").add({ v: 3, kind: "episode", project: p.id, projectName: p.name, episode: e.n, topic: `${p.name} · ${label}`, brief: e.summary || "", style: p.style, inputs: {}, storyboard: [], reveal: "",
+        script: "", must: "", avoid: "", links: "", gateScript: p.gateEp !== false, narration: true, voice: p.voice || curVoice(),
+        audio: { narration: true, voice: p.voice || curVoice(), music: "auto", musicNote: "" }, length: len, lengthAuto: false, platform: p.platform || "tiktok", aspect: platOf(p.platform)[2],
+        clarify: false, by: S.me, guest: S.guest, status: "moi", createdAt: nowISO() });
+      await S.db.doc("projects/" + p.id).update({ updatedAt: nowISO() }).catch(() => {});
+      const okc = await fireCrew(`Làm ${label} của dự án "${p.name}" (${p.id})`);
+      toast(okc ? `Đã giao ${label}. Đoàn phim bắt đầu làm.` : `Đã lưu yêu cầu ${label}. Nhắn "chạy đi" cho Claude.`);
+    } catch { toast("Chưa gửi được, thử lại sau."); }
+  }
+  function bindProj() {
+    document.querySelectorAll("[data-proj]").forEach(b => b.onclick = () => { S.proj = b.dataset.proj || null; render(); window.scrollTo(0, 0); });
+    const nb = $("[data-pnew]"); if (nb) nb.onclick = () => { S.pform = newProj(); render(); window.scrollTo(0, 0); };
+    const p = S.proj && projects().find(x => x.id === S.proj);
+    const eb = $("[data-pedit]"); if (eb && p) eb.onclick = () => { S.pform = { ...newProj(), ...JSON.parse(JSON.stringify(p)), files: (p.files || []).map(x => ({ ...x, status: "ok" })) }; render(); window.scrollTo(0, 0); };
+    const mb = $("[data-pmake]"); if (mb && p) mb.onclick = async () => { const pl = epPlan(p); if (!pl.next || pl.busy) return; mb.disabled = true; await projMakeEp(p, pl.next); };
+    const okb = $("[data-pbok]"); if (okb && p) okb.onclick = async () => { okb.disabled = true;
+      try { await S.db.doc("projects/" + p.id).update({ bibleStatus: "da-duyet", bibleApprovedAt: nowISO(), updatedAt: nowISO() }); toast("Đã duyệt kịch bản tổng. Bấm \"Làm tập 1\" để bắt đầu."); }
+      catch { okb.disabled = false; toast("Chưa lưu được, thử lại sau."); } };
+    const fbb = $("[data-pbfb]"); if (fbb && p) fbb.onclick = async () => { const t = ($("#pbfb")?.value || "").trim(); if (!t) { toast("Ghi góp ý trước đã"); $("#pbfb")?.focus(); return; } fbb.disabled = true;
+      try { await S.db.collection("feedback").add({ project: p.id, kind: "bible", round: 0, items: [{ t: 0, at: "kịch bản tổng", text: t }], status: "moi", createdAt: nowISO() });
+        await S.db.doc("projects/" + p.id).update({ bibleStatus: "sua", updatedAt: nowISO() });
+        const okc = await fireCrew(`Góp ý kịch bản tổng dự án "${p.name}" (${p.id})`); toast(okc ? "Đã gửi góp ý, đoàn phim sửa ngay." : "Đã lưu góp ý. Nhắn \"chạy đi\" cho Claude."); }
+      catch { fbb.disabled = false; toast("Chưa gửi được, thử lại sau."); } };
+    const rv = $("[data-previve]"); if (rv && p) rv.onclick = async () => { rv.disabled = true; try { await S.db.doc("projects/" + p.id).update({ updatedAt: nowISO() }); } catch {}
+      const okc = await fireCrew(`Dự án "${p.name}" (${p.id}) đứng ở kịch bản tổng (${p.bibleStatus}). Làm tiếp.`); toast(okc ? "Đã gọi đoàn phim làm tiếp." : "Chưa gọi được, nhắn \"chạy đi\" cho Claude."); };
+    const f = S.pform; if (!f) return;
+    $("[data-pclose]").onclick = () => { S.pform = null; render(); window.scrollTo(0, 0); };
+    for (const [id, k] of [["pname", "name"], ["pidea", "idea"], ["prules", "rules"]]) { const el = $("#" + id); if (el) el.oninput = () => f[k] = el.value; }
+    const num = (id, k) => { const el = $("#" + id); if (el) el.oninput = () => { f[k] = el.value; document.querySelectorAll(`[data-${id}]`).forEach(c => c.setAttribute("aria-pressed", String(+c.dataset[id] === +el.value))); }; };
+    num("peps", "episodes"); num("pmin", "epMinutes");
+    document.querySelectorAll("[data-peps]").forEach(b => b.onclick = () => { f.episodes = +b.dataset.peps; render(); });
+    document.querySelectorAll("[data-pmin]").forEach(b => b.onclick = () => { f.epMinutes = +b.dataset.pmin; render(); });
+    document.querySelectorAll("[data-pstyle]").forEach(b => b.onclick = () => { f.style = b.dataset.pstyle; render(); });
+    document.querySelectorAll("[data-pplat]").forEach(b => b.onclick = () => { f.platform = b.dataset.pplat; render(); });
+    const vs = $("#pvoice"); if (vs) vs.onchange = () => f.voice = vs.value;
+    const gt = $("#pgate"); if (gt) gt.onchange = () => f.gateEp = gt.checked;
+    const pk = $("#ppick"); if (pk) pk.onchange = () => { const list = [...pk.files]; pk.value = ""; projUpload(list); };
+    bindProjFiles();
+    $("#pform").onsubmit = e => { e.preventDefault(); projSave(); };
+    const db = $("[data-pdel]"); if (db) db.onclick = () => { const sh = $("#sheet");
+      sh.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-labelledby="pdt"><b id="pdt" style="font-size:17px">Xóa dự án "${esc(f.name)}"?</b>
+        <span style="font-size:14px">Dự án và kịch bản tổng bị xóa khỏi app. Các tập đã làm vẫn nằm trong Thư viện. Bản lưu trong repo GitHub vẫn còn.</span>
+        <div class="tiles two"><button class="btn" id="pdc">Hủy</button><button class="btn danger" id="pdo">Xóa</button></div></div>`;
+      sh.hidden = false; $("#pdc").focus(); const close = () => { sh.hidden = true; sh.innerHTML = ""; };
+      sh.onclick = e => { if (e.target === sh) close(); }; $("#pdc").onclick = close;
+      $("#pdo").onclick = async () => { $("#pdo").disabled = true; try { await S.db.doc("projects/" + f.id).delete(); close(); S.pform = null; S.proj = null; toast("Đã xóa dự án"); render(); } catch { close(); toast("Chưa xóa được, thử lại sau."); } }; };
+  }
 
   // ===== Kho tệp (chủ app): xem dung lượng, tệp nào đang dùng, tự xóa tệp không cần =====
   // Tệp "đang dùng" = id nằm trong bất kỳ tài liệu nào của db (videos, requests, styleRequests, feedback, tiktokLinks, app) hoặc trong bản nháp đang soạn.
   // Tệp tải lên trong KHO_FRESH_H giờ qua luôn được giữ khi xóa hàng loạt: đoàn phim có thể vừa tải lên mà chưa kịp ghi vào db.
-  const KHO_COLS = ["videos", "requests", "styleRequests", "feedback", "tiktokLinks", "app", "characters"];
+  const KHO_COLS = ["videos", "requests", "styleRequests", "feedback", "tiktokLinks", "app", "characters", "projects"];
   const KHO_FRESH_H = 24;
   const K = { list: null, usage: null, refs: null, err: "", loading: false, view: "unused", busy: null };
   const MB = b => { const m = (b || 0) / 1048576; return (m >= 100 ? Math.round(m).toLocaleString("vi-VN") : m.toFixed(1).replace(".", ",")) + " MB"; };
@@ -914,6 +1046,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     if (col === "app" && id === "styles") return { gkey: "app/styles", group: "Ảnh xem trước phong cách", role: "Ảnh phong cách", vital: true };
     if (col === "app" && id === "voices") return { gkey: "app/voices", group: "Giọng đọc mẫu", role: "Giọng mẫu", vital: true };
     if (col === "app" && id === "models") return { gkey: "app/models", group: "Mẫu nhân vật 3D", role: "Mẫu VRoid", vital: true };
+    if (col === "projects") return { gkey: "projects/" + id, group: "Dự án: " + (d.name || id), role: "Tư liệu dự án", vital: true };
     if (col === "characters") return { gkey: "characters/" + id, group: "Nhân vật: " + (d.name || id), role: "Tệp nhân vật 3D", vital: true };
     return { gkey: col + "/" + id, group: col + "/" + id, role: "Dữ liệu app" };
   }
@@ -1208,6 +1341,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       $("#narr").onchange = e => { f.narration = e.target.checked; saveDraft(); render(); };
       document.querySelectorAll("[data-play]").forEach(b => b.onclick = e => { e.stopPropagation(); playVoice(b.dataset.play); });
       document.querySelectorAll("[data-voice]").forEach(r => { const pick = () => { f.voice = r.dataset.voice; saveDraft(); render(); }; r.onclick = pick; r.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); pick(); } }; });
+      const up = $("[data-unproj]"); if (up) up.onclick = () => { delete f.project; saveDraft(); render(); };
       $("#newf").onsubmit = async e => {
         e.preventDefault(); if (!S.db) return;
         if (S.guest && !guestLeft()) { toast(`Bạn đã dùng hết ${guestMax()} video dùng thử`); return; }
@@ -1227,7 +1361,8 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
         try { await S.db.collection("requests").add({ v: 3, topic, style: f.style, inputs, storyboard: board.map(pack), reveal: ins.some(s => s.key === "storyboard") ? f.reveal : "", ...(f.style === "dien-anh-3d" ? (f.castMode === "khoi" ? { castMode: "khoi", standIn: f.standIn || "pill" } : { castMode: "vroid", cast: chars().filter(c => (f.cast || []).includes(c.id)).map(c => ({ id: c.id, name: c.name, role: c.role || "", base: c.base || "mau", look: c.look || {}, h: +c.h || 1.55 })) }) : {}), brief: f.brief.trim(), attachments,
             script: f.script.trim(), must: f.must.trim(), avoid: f.avoid.trim(), links: f.links.trim(), gateScript: f.gate,
             narration: !!f.narration, voice: f.narration ? curVoice() : "", audio: { narration: !!f.narration, voice: f.narration ? curVoice() : "", music: f.music, musicNote: f.music === "mo-ta" ? f.musicNote.trim() : "" },
-            length: len, lengthAuto: !!f.lenAuto, platform: f.platform, aspect: platOf(f.platform)[2], clarify: !!f.clarify, by: S.me, guest: S.guest, status: "moi", createdAt: nowISO() });
+            length: len, lengthAuto: !!f.lenAuto, platform: f.platform, aspect: platOf(f.platform)[2], clarify: !!f.clarify, by: S.me, guest: S.guest, status: "moi", createdAt: nowISO(),
+            ...(f.project ? { kind: "episode", project: f.project.id, projectName: f.project.name, episode: f.project.ep } : {}) });
           S.form = { ...newForm(), voice: f.voice, platform: f.platform, standIn: f.standIn, castMode: f.castMode }; saveDraft();
           go("home"); const sent = Object.values(inputs).reduce((a, x) => a + x.files.length, 0);
           const ok = await fireCrew("Yêu cầu mới từ app: " + topic + ` (${styleName(f.style)}${sent ? ", " + sent + " tệp tư liệu" : ""}${board.length ? ", storyboard " + board.length + " ảnh, chỉ dựng" : ""})`);
@@ -1276,12 +1411,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       const kr = $("#kreload"); if (kr) kr.onclick = () => { K.refs = null; khoLoad(); render(); };
       const kb = $("#kbulk"); if (kb) kb.onclick = () => khoAskBulk();
     }
-    if (r === "du-an") {
-      const bindProj = () => document.querySelectorAll("[data-proj]").forEach(b => b.onclick = () => { S.proj = b.dataset.proj || null; S.draftFb = []; render(); window.scrollTo(0, 0); });
-      document.querySelectorAll("[data-pf]").forEach(b => b.onclick = () => { S.pf = b.dataset.pf; render(); });
-      const pq = $("#pq"); if (pq) pq.oninput = () => { S.pq = pq.value; const el = $("#plist"); if (el) { el.innerHTML = projList(); bindProj(); } };
-      bindProj();
-    }
+    if (r === "du-an") bindProj();
     if (r === "lib") {
       document.querySelectorAll("[data-folder]").forEach(b => b.onclick = () => { S.folder = b.dataset.folder || null; render(); window.scrollTo(0, 0); });
       document.querySelectorAll("[data-libv]").forEach(b => b.onclick = () => { const v = S.videos.find(x => x.id === b.dataset.libv); if (!v) return; if (v.video) watchVideo(v); else toast("Video này chưa có file để xem"); });
@@ -1339,7 +1469,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 
   // Bấm tab Thư viện lần nữa: về danh sách thư mục
   document.addEventListener("click", e => { if (e.target.closest('.tab[href="#lib"]') && S.folder) { S.folder = null; if (route() === "lib") { e.preventDefault(); render(); } } });
-  document.addEventListener("click", e => { if (e.target.closest('.tab[href="#du-an"]') && S.proj) { S.proj = null; if (route() === "du-an") { e.preventDefault(); render(); } } });
+  document.addEventListener("click", e => { if (e.target.closest('.tab[href="#du-an"]') && (S.proj || S.pform)) { S.proj = null; S.pform = null; if (route() === "du-an") { e.preventDefault(); render(); } } });
   // Gọi lại đoàn phim khi video đứng quá lâu (nút nằm trong vùng dự kiến, vùng này tự làm mới mỗi 30 giây)
   document.addEventListener("click", async e => { const b = e.target.closest("[data-revive]"); if (!b || !S.db) return;
     const v = S.videos.find(x => x.id === b.dataset.revive); if (!v) return; b.disabled = true;
@@ -1398,7 +1528,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     live(db.doc("app/styles"), d => { S.stylesDoc = d.exists ? d.data() : null; render(); });
     live(db.doc("app/models"), d => { S.modelsDoc = d.exists ? d.data() : null; });
     live(db.collection("characters").orderBy("updatedAt", "desc"), snap => { S.allChars = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
-    if (!S.guest) live(db.collection("feedback").orderBy("createdAt", "desc").limit(300), snap => { S.feedback = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
+    live(db.collection("projects").orderBy("updatedAt", "desc"), snap => { S.allProjects = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
     live(db.collection("styleRequests").orderBy("createdAt", "desc").limit(20), snap => { S.styleReqs = snap.docs.map(d => ({ id: d.id, ...d.data() })); render(); });
     live(db.doc("app/run"), d => { S.runDoc = d.exists ? d.data() : null; refreshLive(); });
     live(db.doc("app/stats"), d => { S.stats = d.exists ? d.data() : null; render(); });
