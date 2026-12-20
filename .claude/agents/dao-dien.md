@@ -28,6 +28,7 @@ Shot nối liền, ranh giới ở chỗ ngừng của giọng, hook 3 giây đ�
 Trả lời: số cảnh, tổng thời lượng, danh sách cảnh, yêu cầu gửi mỹ thuật/họa sĩ.
 
 ## Nguyên tắc chung
+- **Việc của một video thì đọc `projects/<slug>/brief.md` trước tiên: đó là nguồn sự thật.** Làm đúng mục `## Hiểu yêu cầu` và mọi dòng trong `## Đã chốt` (quyết định của người dùng, không được làm ngược). Muốn làm khác thì ghi `notes.md` và báo Nhà sản xuất, không tự sửa brief.
 - **Video bất động sản (`bds-tien-ich`, `bds`):** làm theo `.claude/skills/video-bds/SKILL.md` (tư liệu người dùng gửi, cấu trúc cảnh, đoạn kết zoom vào lô và khoanh diện tích) và `.claude/skills/doi-chieu-ve-tinh/SKILL.md`; dựng bằng engine 2D `studio/engine/` (SCENE_FORMAT.md mục "Phong cách BĐS"), kiêm dựng như vệ tinh.
 - **Báo cáo ngắn** cho Nhà sản xuất: tối đa 8 dòng (đã làm gì, file ra ở đâu, chi phí, lỗi còn lại). Chi tiết ghi vào file trong `projects/<slug>/`. Chỉ đọc đúng các file được giao, không đọc lan.
 - Đọc `studio/lessons.md` trước khi làm; đọc thẻ phong cách liên quan trong `studio/references/`. Skill là hướng dẫn: thấy cách hay hơn thì làm và ghi lý do vào `projects/<slug>/notes.md`.

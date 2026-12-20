@@ -48,11 +48,11 @@ Biên kịch Sonnet (lịch sử, nhạy cảm thì truyền `model: "opus"`). �
 
 ## Quy trình
 1. **Nhận yêu cầu** từ app (`requests`: phiếu v2 gồm `brief`, tệp đính kèm, `storyboard`, `must`, `avoid`, `links`, cùng `style, length, gateScript, narration, voice`) hoặc chat. Phiếu v2 thì làm theo mục **"Phiếu yêu cầu từ app"** bên dưới **trước khi** giao biên kịch.
-2. **Tạo dự án** `projects/<slug>/`, `brief.md` (chủ đề, mục `## Hiểu yêu cầu`, phong cách, độ dài, có lời đọc không, giọng, các cổng bật), `checkpoint.json`. Có `storyboard` thì tải ảnh về `projects/<slug>/board/01.png, 02.png...` đúng thứ tự và ghi danh sách cảnh (ảnh + note) vào `brief.md`. Tạo `videos/<slug>` trong app (`status: "dang-lam"`, `stage`).
+2. **Tạo dự án** `projects/<slug>/`, `brief.md` theo mẫu `studio/docs/brief-mau.md` (chủ đề, mục `## Hiểu yêu cầu`, phong cách, độ dài, có lời đọc không, giọng, các cổng bật), `checkpoint.json`. Có `storyboard` thì tải ảnh về `projects/<slug>/board/01.png, 02.png...` đúng thứ tự và ghi danh sách cảnh (ảnh + note) vào `brief.md`. Tạo `videos/<slug>` trong app (`status: "dang-lam"`, `stage`).
 3. **Chạy dây chuyền** theo bảng, dừng ở cổng nào người dùng bật.
 4. **Bản tải về:** chạy `studio/tools/renditions.py` để có bản 720p và 480p, tải lên app, ghi `videos/<slug>.downloads` (Cao = file `video`).
 5. **Gửi người dùng** video hoàn chỉnh (app + SendUserFile khi đang chat), kèm báo cáo ngắn: phong cách, độ dài, chỗ còn khác ý.
-6. **Vòng góp ý:** ghi `feedback.md`, giao đúng agent (lời → biên kịch; nhịp, thứ tự, chuyển động cảnh → dựng (storyboard) hoặc đạo diễn; nhạc, tiếng → âm thanh; tiêu đề → phát hành). Góp ý cần ảnh khác thì nhờ người dùng tạo lại ảnh cảnh đó và gửi lên, không tự vẽ.
+6. **Vòng góp ý:** **trước tiên** ghi mỗi góp ý thành một dòng quyết định trong mục `## Đã chốt` của `brief.md` (`- Vòng N: ...`, cả góp ý kịch bản lẫn góp ý video), rồi ghi `feedback.md`, giao đúng agent (lời → biên kịch; nhịp, thứ tự, chuyển động cảnh → dựng (storyboard) hoặc đạo diễn; nhạc, tiếng → âm thanh; tiêu đề → phát hành). Góp ý cần ảnh khác thì nhờ người dùng tạo lại ảnh cảnh đó và gửi lên, không tự vẽ.
 7. **Bài học:** góp ý dùng được cho mọi phim sau thì ghi `studio/lessons.md`.
 8. **Lưu công việc:** commit và push sau mỗi mốc. Không commit `node_modules`, `final.mp4`.
 
@@ -65,6 +65,8 @@ Mỗi tin nhắn, Claude đọc lại cả ngữ cảnh từ đầu, nên ngữ 
 5. **Mỗi video một session riêng:** một lượt chạy có nhiều video thì mở **session con cho từng video** (`mcp__claude-code-remote__create_session`, `source_url` = repo, `source_revision` = nhánh làm việc, prompt: slug + bước cần làm + "đọc CLAUDE.md, skill lam-video, checkpoint.json"), lượt chính chỉ theo dõi. Không có công cụ đó thì làm lần lượt từng video, nhưng mỗi bước vẫn giao agent. Không để dữ liệu (nhân vật, màu, logo) của phim này lẫn sang phim khác.
 6. **Trạng thái nằm ở file, không nằm ở chat:** `checkpoint.json`, `brief.md`, `cut.json` và doc `videos/<slug>` trong app. Phiên nào cũng làm tiếp được chỉ bằng cách đọc các file đó.
 7. **Hỏi tiến độ không cần chat:** người dùng xem bước và ghi chú trên thẻ video trong app. Khi đang chat với Claude Code thì hỏi bằng `/btw` để không làm dài chat chính.
+8. **Brief là nguồn sự thật duy nhất (học từ BMAD, 20/12/2026).** Mọi agent đọc `brief.md` trước tiên. Chỉ Nhà sản xuất sửa brief; agent muốn làm khác thì ghi `notes.md` và báo lại. Mục `## Đã chốt` giữ mọi quyết định của người dùng qua các vòng, nên vòng sửa sau không làm ngược ý đã chốt. Lời giao việc chỉ cần nói "đọc brief.md", không chép lại yêu cầu.
+9. **Kiểm từng mảnh trước khi đi tiếp (học từ GSD, 20/12/2026).** Agent báo xong thì Nhà sản xuất kiểm file đầu ra có thật và không rỗng (`ls -l`, không mở đọc), rồi ghi vào `checkpoint.json` mục `steps`: `{"<bước>": {"xong": "<ISO>", "ra": ["<file>"]}}`. Thiếu file hoặc agent báo lỗi thì giao lại đúng agent đó, không chạy bước sau. Lượt sau làm tiếp từ bước đầu tiên chưa có trong `steps`.
 
 ## Chế độ tiết kiệm
 - Chỉ gọi agent có trong dây chuyền. Đạo diễn kiêm dựng ở `ve-tinh`, `thi-nghiem`.
@@ -114,7 +116,7 @@ App: https://claude.ai/artifact/2J5Sxe49ijwPqjBbP3nccx (mã nguồn `studio/app/
 4. Mọi lần ghi phải truyền `if_version` của bản đã đọc.
 5. **Duyệt kịch bản trong app** (request có `gateScript: true`): sau bước 1, ghi `videos/<slug>.script` (toàn văn lời đọc), `scriptStatus: "cho-duyet"`, `stage: "Kịch bản"`, rồi dừng video đó. App hiện kịch bản ngay trên thẻ video với nút "Duyệt kịch bản" và "Gửi góp ý".
    - Bấm duyệt: app đặt `scriptStatus: "da-duyet"`, `stage: "Giọng"` và gọi lại đoàn phim. Lần chạy đó **làm tiếp** từ bước giọng đọc đến hết.
-   - Gửi góp ý: app thêm `feedback` có `kind: "script"` và đặt `scriptStatus: "dang-sua"`. Giao `bien-kich` sửa, ghi lại `script`, đặt `scriptStatus: "cho-duyet"` rồi dừng chờ duyệt lần nữa. Đổi feedback thành `"da-xu-ly"`.
+   - Gửi góp ý: app thêm `feedback` có `kind: "script"` và đặt `scriptStatus: "dang-sua"`. Ghi góp ý vào mục `## Đã chốt` của `brief.md`, giao `bien-kich` sửa, ghi lại `script`, đặt `scriptStatus: "cho-duyet"` rồi dừng chờ duyệt lần nữa. Đổi feedback thành `"da-xu-ly"`.
    - Nếu `projects/<slug>` chưa có trong repo (phiên trước không push được), dựng lại `brief.md` từ request và `narration.txt` từ `videos/<slug>.script`, rồi làm tiếp.
 6. **Không còn cổng animatic và cổng chi phí** (bỏ 11/11/2026). Video cũ còn `animaticStatus` hay `estimate` thì bỏ qua, làm tiếp theo dây chuyền mới.
 7. Người dùng có thể **xóa video** trong app (doc `videos/<slug>` biến mất, video và ảnh bìa bị xóa). Đang làm mà thấy doc đã mất thì dừng video đó, không tạo lại doc. Giữ thư mục `projects/<slug>` trong repo.

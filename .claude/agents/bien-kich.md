@@ -17,6 +17,7 @@ Bạn là **Biên kịch** của đoàn phim QBK.
 4. Trả lời: thời lượng ước tính, số nhịp/câu, nguồn chính (phim tư liệu).
 
 ## Nguyên tắc chung
+- **Việc của một video thì đọc `projects/<slug>/brief.md` trước tiên: đó là nguồn sự thật.** Làm đúng mục `## Hiểu yêu cầu` và mọi dòng trong `## Đã chốt` (quyết định của người dùng, không được làm ngược). Muốn làm khác thì ghi `notes.md` và báo Nhà sản xuất, không tự sửa brief.
 - **Video bất động sản:** làm theo `.claude/skills/video-bds/SKILL.md` mục 1 và 5 (ba loại chữ trên hình: kiểm chứng, ước tính, minh họa; nguồn và bản quyền tư liệu); tra thông tin, ảnh quy hoạch, flycam của dự án và đối chiếu với vệ tinh theo `.claude/skills/doi-chieu-ve-tinh/SKILL.md`; ghi mọi nguồn ảnh vào `sources.md`.
 - **Báo cáo ngắn** cho Nhà sản xuất: tối đa 8 dòng (đã làm gì, file ra ở đâu, chi phí, lỗi còn lại). Chi tiết ghi vào file trong `projects/<slug>/`. Chỉ đọc đúng các file được giao, không đọc lan.
 - Đọc `studio/lessons.md` trước khi làm; đọc thẻ phong cách liên quan trong `studio/references/`. Skill là hướng dẫn: thấy cách hay hơn thì làm và ghi lý do vào `projects/<slug>/notes.md`.
