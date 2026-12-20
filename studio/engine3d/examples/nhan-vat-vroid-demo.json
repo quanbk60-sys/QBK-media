@@ -1,0 +1,277 @@
+{
+ "style": "dien-anh-3d",
+ "fps": 30,
+ "captions": {
+  "lead": 0,
+  "items": [
+   {
+    "start": 4.3,
+    "end": 7.6,
+    "text": "Chào *Mai*! Mình là nhân vật VRoid nè"
+   }
+  ]
+ },
+ "sets": {
+  "pho": [
+   {
+    "type": "ground",
+    "material": "concrete",
+    "size": 80,
+    "tile": 3
+   },
+   {
+    "type": "road",
+    "length": 60,
+    "width": 7
+   },
+   {
+    "type": "building",
+    "at": [
+     -10,
+     0,
+     -6
+    ],
+    "size": [
+     8,
+     14,
+     10
+    ]
+   },
+   {
+    "type": "building",
+    "at": [
+     -10,
+     0,
+     8
+    ],
+    "size": [
+     8,
+     9,
+     12
+    ],
+    "color": "#e7d9c8"
+   },
+   {
+    "type": "building",
+    "at": [
+     10.5,
+     0,
+     -2
+    ],
+    "size": [
+     9,
+     18,
+     12
+    ],
+    "color": "#d9cdbd"
+   },
+   {
+    "type": "building",
+    "at": [
+     10.5,
+     0,
+     14
+    ],
+    "size": [
+     9,
+     11,
+     10
+    ]
+   },
+   {
+    "type": "lamp",
+    "at": [
+     -4.6,
+     0,
+     -3
+    ]
+   },
+   {
+    "type": "lamp",
+    "at": [
+     -4.6,
+     0,
+     7
+    ]
+   },
+   {
+    "type": "bench",
+    "at": [
+     -5.4,
+     0,
+     2
+    ],
+    "rot": [
+     0,
+     90,
+     0
+    ]
+   },
+   {
+    "type": "crate",
+    "at": [
+     5,
+     0,
+     4
+    ]
+   },
+   {
+    "type": "crate",
+    "at": [
+     5.5,
+     0,
+     4.7
+    ],
+    "s": 0.45
+   },
+   {
+    "type": "tree",
+    "at": [
+     5.6,
+     0,
+     -6
+    ],
+    "h": 5
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 4,
+   "set": "pho",
+   "time": "day",
+   "objects": [
+    {
+     "type": "actor",
+     "id": "na",
+     "vrm": "mau",
+     "look": {
+      "hair": "#6b3326",
+      "eyes": "#7a4a2a",
+      "top": "#f3b3c2",
+      "bottom": "#efe8da",
+      "shoes": "#f5f5f5"
+     },
+     "track": [
+      {
+       "t": 0,
+       "at": [
+        -3.9,
+        0,
+        -1.5
+       ]
+      },
+      {
+       "t": 2.7,
+       "at": [
+        -3.9,
+        0,
+        3.2
+       ]
+      },
+      {
+       "t": 2.95,
+       "act": "idle",
+       "expr": "neutral"
+      },
+      {
+       "t": 3.0,
+       "act": "wave",
+       "expr": "happy"
+      }
+     ]
+    }
+   ],
+   "move": {
+    "type": "follow",
+    "follow": "na",
+    "dist": 3.3,
+    "height": 1.4,
+    "angle": 12
+   }
+  },
+  {
+   "start": 4,
+   "end": 8,
+   "set": "pho",
+   "time": "day",
+   "objects": [
+    {
+     "type": "actor",
+     "id": "na",
+     "vrm": "mau",
+     "look": {
+      "hair": "#6b3326",
+      "eyes": "#7a4a2a",
+      "top": "#f3b3c2",
+      "bottom": "#efe8da",
+      "shoes": "#f5f5f5"
+     },
+     "at": [
+      -4.5,
+      0,
+      3.4
+     ],
+     "face": 55,
+     "act": "talk",
+     "expr": "happy",
+     "talk": true,
+     "track": [
+      {
+       "t": 3.55,
+       "act": "idle"
+      }
+     ]
+    },
+    {
+     "type": "actor",
+     "id": "mai",
+     "vrm": "mau",
+     "h": 1.5,
+     "look": {
+      "hair": "#1e1b22",
+      "eyes": "#2f2a3a",
+      "top": "#3f6fb5",
+      "bottom": "#2b3245",
+      "shoes": "#d9d9d9",
+      "skin": "#f1d2bd"
+     },
+     "at": [
+      -3.65,
+      0,
+      3.5
+     ],
+     "face": 305,
+     "expr": "surprised",
+     "track": [
+      {
+       "t": 1.6,
+       "expr": "happy"
+      },
+      {
+       "t": 2.2,
+       "act": "cheer"
+      },
+      {
+       "t": 3.3,
+       "act": "idle"
+      }
+     ]
+    }
+   ],
+   "move": {
+    "type": "push-in",
+    "target": [
+     -4.08,
+     1.1,
+     3.45
+    ],
+    "dist": 5.0,
+    "height": 1.35,
+    "angle": 0,
+    "amount": 0.18
+   }
+  }
+ ]
+}

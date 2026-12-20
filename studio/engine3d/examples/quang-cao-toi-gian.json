@@ -1,0 +1,609 @@
+{
+ "style": "quang-cao-25d",
+ "theme": "mini",
+ "fps": 30,
+ "watermark": "QUẢNG CÁO MINH HỌA",
+ "music": {
+  "synth": {
+   "bpm": 120,
+   "mood": "hype"
+  }
+ },
+ "shots": [
+  {
+   "start": 0,
+   "end": 1.6,
+   "bg": "dark",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ],
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.7,
+      0.25
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.5,
+       "s": 3.6,
+       "r": -14
+      },
+      {
+       "t": 1.6,
+       "x": 0.52,
+       "y": 0.48,
+       "s": 3.9,
+       "r": -6
+      }
+     ]
+    },
+    {
+     "type": "streak",
+     "y": 0.42,
+     "from": 0.35,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 1.6,
+   "end": 3.0,
+   "bg": "dark",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ],
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.31,
+      0.25
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.48,
+       "s": 3.2,
+       "r": 12
+      },
+      {
+       "t": 1.4,
+       "x": 0.48,
+       "y": 0.5,
+       "s": 3.5,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "type": "streak",
+     "y": 0.56,
+     "from": 0.2,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 3.0,
+   "end": 5.6,
+   "bg": "dark",
+   "sfx": [
+    {
+     "kind": "thud",
+     "t": 0.5
+    }
+   ],
+   "texts": [
+    {
+     "type": "bignum",
+     "text": "01|01",
+     "y": 0.2,
+     "size": 0.19,
+     "from": 0.4
+    },
+    {
+     "type": "case",
+     "x": 0.5,
+     "s": 0.5,
+     "keys": [
+      {
+       "t": 0,
+       "y": 0.64,
+       "o": 0
+      },
+      {
+       "t": 0.6,
+       "y": 0.5,
+       "o": 1
+      }
+     ],
+     "float": 0.006
+    },
+    {
+     "type": "txt",
+     "text": "SIÊU SALE ĐẦU NĂM",
+     "y": 0.665,
+     "size": 0.022,
+     "font": "bld",
+     "spaced": 0.22,
+     "cps": 14,
+     "from": 1.1
+    }
+   ]
+  },
+  {
+   "start": 5.6,
+   "end": 7.2,
+   "bg": "dark",
+   "texts": [
+    {
+     "type": "txt",
+     "text": "Tai nghe Pro",
+     "y": 0.15,
+     "size": 0.026,
+     "font": "bld"
+    },
+    {
+     "type": "bignum",
+     "text": "01|01",
+     "y": 0.2,
+     "size": 0.19,
+     "from": -1
+    },
+    {
+     "type": "case",
+     "x": 0.5,
+     "y": 0.5,
+     "s": 0.5,
+     "float": 0.006
+    },
+    {
+     "type": "txt",
+     "text": "SIÊU SALE ĐẦU NĂM",
+     "y": 0.665,
+     "size": 0.022,
+     "font": "bld",
+     "spaced": 0.22
+    },
+    {
+     "type": "flash",
+     "from": 1.35,
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "start": 7.2,
+   "end": 9.8,
+   "bg": "light",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ],
+   "texts": [
+    {
+     "type": "flash",
+     "from": -0.25,
+     "dur": 0.5
+    },
+    {
+     "type": "txt",
+     "text": "Tai nghe Pro",
+     "y": 0.13,
+     "size": 0.062,
+     "color": "#16161a",
+     "cps": 16,
+     "from": 0.2
+    },
+    {
+     "type": "case",
+     "s": 0.48,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.36,
+       "y": 0.5,
+       "sx": 0.38,
+       "sk": 6,
+       "r": -8
+      },
+      {
+       "t": 1.6,
+       "x": 0.5,
+       "y": 0.5,
+       "sx": 1,
+       "sk": 0,
+       "r": 0
+      }
+     ],
+     "float": 0.006
+    }
+   ]
+  },
+  {
+   "start": 9.8,
+   "end": 12.6,
+   "bg": "light",
+   "sfx": [
+    {
+     "kind": "pop",
+     "t": 0
+    }
+   ],
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "shadow": true,
+     "shadowAt": 0.9,
+     "float": 0.006,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.5,
+       "s": 0.55,
+       "o": 0
+      },
+      {
+       "t": 0.5,
+       "s": 0.66,
+       "o": 1
+      }
+     ]
+    },
+    {
+     "type": "txt",
+     "text": "Hộp sạc không dây",
+     "y": 0.15,
+     "size": 0.034,
+     "color": "#16161a",
+     "cps": 14,
+     "from": 0.6
+    }
+   ]
+  },
+  {
+   "start": 12.6,
+   "end": 15.2,
+   "bg": "light",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    }
+   ],
+   "texts": [
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.7,
+      0.3
+     ],
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.72,
+       "y": 0.62,
+       "s": 1.3
+      },
+      {
+       "t": 2.6,
+       "x": 0.7,
+       "y": 0.6,
+       "s": 1.42
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.31,
+      0.25
+     ],
+     "blur": 16,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.12,
+       "y": 0.66,
+       "s": 2.6
+      },
+      {
+       "t": 2.6,
+       "x": 0.15,
+       "y": 0.64,
+       "s": 2.75
+      }
+     ]
+    },
+    {
+     "type": "txt",
+     "text": "Âm thanh",
+     "sub": "chất lượng cao",
+     "subColor": "#4a4a52",
+     "y": 0.14,
+     "size": 0.055,
+     "color": "#16161a",
+     "from": 0.3,
+     "subAt": 0.5
+    }
+   ]
+  },
+  {
+   "start": 15.2,
+   "end": 18.6,
+   "bg": "deep",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    },
+    {
+     "kind": "tap",
+     "t": 1.6
+    }
+   ],
+   "texts": [
+    {
+     "type": "waves",
+     "y": 0.5,
+     "h": 0.3,
+     "keys": [
+      {
+       "t": 0,
+       "o": 0
+      },
+      {
+       "t": 0.4,
+       "o": 1
+      },
+      {
+       "t": 1.6,
+       "o": 1
+      },
+      {
+       "t": 2.3,
+       "o": 0
+      }
+     ]
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "float": 0.006,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.5,
+       "s": 0.7
+      },
+      {
+       "t": 3.4,
+       "s": 0.74
+      }
+     ]
+    },
+    {
+     "type": "txt",
+     "text": "CHỦ ĐỘNG",
+     "y": 0.12,
+     "size": 0.022,
+     "font": "bld",
+     "spaced": 0.2,
+     "color": "#e8ecf6",
+     "from": 1.7
+    },
+    {
+     "type": "txt",
+     "text": "KHỬ TIẾNG ỒN",
+     "y": 0.155,
+     "size": 0.04,
+     "from": 1.9
+    },
+    {
+     "type": "toggle",
+     "text": "Chống ồn",
+     "compact": true,
+     "y": 0.78,
+     "from": 0.3,
+     "at": 1.6
+    }
+   ]
+  },
+  {
+   "start": 18.6,
+   "end": 22.6,
+   "bg": "pink",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    },
+    {
+     "kind": "pop",
+     "t": 1.6
+    },
+    {
+     "kind": "pop",
+     "t": 1.95
+    },
+    {
+     "kind": "pop",
+     "t": 2.3
+    }
+   ],
+   "texts": [
+    {
+     "type": "shopphone",
+     "src": "product.png",
+     "name": "Tai nghe Pro",
+     "shop": "QBK Shop",
+     "big": "01.01",
+     "banner": "Siêu sale đầu năm",
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.6,
+       "s": 0.95,
+       "r": -4,
+       "o": 0
+      },
+      {
+       "t": 0.6,
+       "x": 0.5,
+       "y": 0.58,
+       "s": 1.05,
+       "r": 0,
+       "o": 1
+      },
+      {
+       "t": 4,
+       "x": 0.52,
+       "y": 0.6,
+       "s": 1.12
+      }
+     ]
+    },
+    {
+     "type": "txt",
+     "text": "ƯU ĐÃI 01.01",
+     "y": 0.1,
+     "size": 0.042,
+     "color": "#16161a",
+     "from": 1.2
+    },
+    {
+     "type": "vstack",
+     "x": 0.5,
+     "y": 0.2,
+     "from": 1.6,
+     "items": [
+      {
+       "icon": "ticket",
+       "color": "#ff3d68",
+       "title": "Voucher độc quyền",
+       "sub": "Ưu đãi riêng của shop"
+      },
+      {
+       "icon": "truck",
+       "color": "#2ec4c4",
+       "title": "Freeship",
+       "sub": "Ưu đãi vận chuyển"
+      },
+      {
+       "icon": "tag",
+       "color": "#1d1d22",
+       "title": "Giảm giá hấp dẫn",
+       "sub": "Siêu sale đầu năm 01.01"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 22.6,
+   "end": 27,
+   "bg": "end",
+   "sfx": [
+    {
+     "kind": "whoosh",
+     "t": 0
+    },
+    {
+     "kind": "chime",
+     "t": 1.4
+    }
+   ],
+   "texts": [
+    {
+     "type": "pill",
+     "text": "QBK Shop",
+     "y": 0.075,
+     "from": 0.6
+    },
+    {
+     "type": "bignum",
+     "text": "01|01",
+     "y": 0.12,
+     "size": 0.125
+    },
+    {
+     "type": "photo",
+     "src": "product.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "float": 0.006,
+     "keys": [
+      {
+       "t": 0,
+       "x": 0.5,
+       "y": 0.5,
+       "s": 0.6,
+       "o": 0
+      },
+      {
+       "t": 0.5,
+       "y": 0.43,
+       "s": 0.66,
+       "o": 1
+      }
+     ]
+    },
+    {
+     "type": "txt",
+     "text": "Tai nghe Pro",
+     "y": 0.64,
+     "size": 0.044,
+     "from": 0.6
+    },
+    {
+     "type": "txt",
+     "text": "SIÊU SALE ĐẦU NĂM",
+     "y": 0.695,
+     "size": 0.017,
+     "font": "bld",
+     "spaced": 0.2,
+     "color": "#e2e2e8",
+     "from": 0.8
+    },
+    {
+     "type": "btn",
+     "text": "SĂN DEAL NGAY",
+     "y": 0.735,
+     "from": 1.3,
+     "sub": "Voucher độc quyền · Freeship"
+    }
+   ]
+  }
+ ]
+}

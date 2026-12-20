@@ -1,1 +1,1 @@
-{"name":"qbk-engine3d","private":true,"type":"module","dependencies":{"three":"0.170.0"}}
+{"name":"qbk-engine3d","private":true,"type":"module","dependencies":{"@pixiv/three-vrm":"3.6.1","three":"0.170.0"}}
