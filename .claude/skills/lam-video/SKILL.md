@@ -44,7 +44,7 @@ Không dùng người que, không làm người thật.
 | ⛳ Cổng 2 | Người dùng duyệt video | |
 Ảnh người dùng gửi không đủ để kể hết lời (thiếu cảnh) thì **không tự tạo ảnh**: kéo dài cảnh gần nhất, hoặc hỏi lại (`can-hoi`) nếu thiếu nhiều. Ảnh sai tỉ lệ khung thì đặt giữa trên nền mờ của chính ảnh đó, không kéo méo. Không còn bước dự toán và mỹ thuật: mọi phong cách miễn phí (chỉ tốn hạn mức Claude).
 
-Phim bộ (request có `project`, `episode` > 1): dùng lại mã, nhân vật, bối cảnh của tập trước (skill `lemo-opuscar` mục 6), chỉ viết cảnh mới. Phim dài hơn 90 giây: chia render ra nhiều máy (skill `lemo-opuscar` mục 7, công cụ `studio/tools/lemo_range.mjs`).
+Phim bộ (request có `project`, `episode` > 1): dùng lại mã, nhân vật, bối cảnh của tập trước (skill `lemo-opuscar` mục 6), chỉ viết cảnh mới. Phim Lemo render bằng `studio/tools/lemo_range.mjs` (lưu từng khúc, bị dừng thì chạy lại là làm tiếp; skill `lemo-opuscar` mục 3 bước 5 và mục 7), lệnh chạy nền đặt `timeout: 7200000`.
 
 ## Model
 Biên kịch Sonnet (lịch sử, nhạy cảm thì truyền `model: "opus"`). Đạo diễn Opus. Dựng, âm thanh, kiểm định, phát hành, nghiên cứu mẫu Sonnet. Lồng tiếng Haiku.

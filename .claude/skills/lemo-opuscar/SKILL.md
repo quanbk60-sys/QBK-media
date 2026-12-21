@@ -31,7 +31,7 @@ export LIB=$HOME/lemo-opuscar PLAYWRIGHT_CHROME=<đường dẫn in ra>
    - **Tiếng Việt**: font trong STYLE.md thường thiếu dấu (IM Fell, Bodoni Moda). Thay bằng font OFL cùng tinh thần có đủ dấu: Cormorant Garamond, EB Garamond, VT323 (đủ dấu), Pinyon Script. Kiểm tra bằng fontTools trước khi dùng. Atlas ký tự của `ascii-crt` chỉ có ASCII: chữ Việt đặt từng ký tự lên lưới bằng `fillText`.
    - Phụ đề vẽ trong trang, đúng kiểu của phong cách (đề từ, chữ in lề, mảnh giấy, dòng LOG...), tránh vùng giao diện TikTok ở đáy (đặt khoảng y 1400–1650).
 4. **Xem thử + cổng hình mẫu (bắt buộc, 21/12/2026)**: `cd $LIB && node core/render/still.mjs <dự án>/lemo <8–12 mốc giây> --size 1080x1920 --q ch=a --out <dự án>/qa/stills-<vòng>`, ghép tờ tiếp xúc (`$LIB/.venv/bin/python $LIB/core/render/sheet.py <dự án>/qa/sheet-<vòng>.jpg <dự án>/qa/stills-<vòng>/*.jpg --cols 4`). Giao `kiem-dinh` (session con mới, không phải người vẽ) chấm theo `.claude/agents/kiem-dinh.md` mục "Cổng hình mẫu". **Chỉ sang bước 5 khi ĐẠT** (từ 8/10, không hạng mục 0 điểm). Không đạt thì sửa đúng cảnh lỗi rồi chấm lại, tối đa 2 vòng.
-5. **Render**: `node core/render/video.mjs <dự án>/lemo --size 1080x1920 --fps 24 --workers 4 --q ch=a --out <dự án>/lemo/out/ch-a.mp4` và `node core/render/events.mjs ... --out out/ev-a.json` cho sự kiện âm thanh. Phim dài hơn 90 giây: chia render ra nhiều máy theo mục 7 bên dưới.
+5. **Render theo khúc (21/12/2026)**: từ thư mục repo chạy `node studio/tools/lemo_range.mjs <dự án>/lemo --size 1080x1920 --fps 24 --workers 4 --q ch=a --out <dự án>/lemo/out/ch-a.mp4` (thêm `--capture canvas` nếu phong cách đã qua phép thử ở mục 8). Lệnh này lưu từng khúc 400 khung; bị dừng giữa chừng thì **chạy lại đúng lệnh đó** là làm tiếp, không mất khúc đã xong. Chạy nền bằng `run_in_background` với `timeout: 7200000` (mặc định chỉ 30 phút: ngày 21/12 phim ma bị dừng ở 2400/3167 khung và mất trắng 34 phút). Không dùng `core/render/video.mjs` cho phim thật nữa. Sự kiện âm thanh vẫn lấy bằng `node core/render/events.mjs ... --out out/ev-a.json`.
 6. **Âm thanh**: **không dùng tiếng làm từ nhiễu** (bút lông, dao khắc, burin, giấy, gõ phím nghe sẹt sẹt, người dùng đã chê), dù STYLE.md có gợi ý. `mix.py` trong dự án dùng `$LIB/core/audio/sfx.py` cho tiếng có cao độ theo `window.EV`, nền nhạc theo bảng nhạc cụ của STYLE.md, giọng cao hơn nền khoảng 10 dB. Chạy bằng `$LIB/.venv/bin/python`.
 7. **Ghép và master**: nối các chương (`ffmpeg concat`), rồi `sh $LIB/core/render/mux.sh video.mp4 mix.wav final.mp4 24` (−14 LUFS). Phong cách nét mảnh, giấy, pixel: không thêm grain.
    - Container cloud có ffmpeg 6.1 nên `mux.sh` từ chối chạy. Khi đó chuẩn hóa `mix.wav` hai lượt `loudnorm` (I=−14, TP=−1,5) ra wav mới, rồi ghép với video bằng `libx264 -crf 20` + `aac 192k` và cắt đúng độ dài (`-t`). Đo lại bằng `ebur128` và so độ dài hình/tiếng. Xem `projects/hanh-trinh-chu-in/notes.md`.
@@ -52,15 +52,13 @@ Request có `project` (dự án nhiều tập trong collection `projects` của 
 - Cuối tập: commit `projects/<slug>/lemo/` (không commit `lemo/out/`, video, wav) và ghi `videos/<slug>.files` như cũ, để tập sau dùng tiếp. Ghi trong `notes.md` tập này dùng lại mã của tập nào.
 - Cổng hình mẫu vẫn chấm đủ, vì cảnh mới vẫn có thể xấu.
 
-## 7. Chia render ra nhiều máy (phim dài hơn 90 giây, 21/12/2026)
-Hình ra y hệt render một máy (cùng cách mã hóa với `video.mjs`), chỉ nhanh hơn.
-1. Đẩy mã phim lên nhánh làm việc trước (phiên phụ lấy mã từ repo).
-2. Tổng khung = `round(DUR × 24)`. Chia 3–4 khoảng đều nhau theo số khung.
-3. Mở mỗi khoảng một phiên con (`mcp__claude-code-remote__create_session`, `source_url` repo, `source_revision` = commit vừa đẩy). Lời giao: cài Lemo theo mục 1, chạy `node studio/tools/lemo_range.mjs projects/<slug>/lemo --from <a> --to <b> --size 1080x1920 --fps 24 --workers 4 --q ch=a --out /tmp/seg-<k>.mp4`, tải `/tmp/seg-<k>.mp4` lên kho app, ghi id vào `videos/<slug>.segments[k]`, báo tối đa 3 dòng. Phiên phụ không viết mã, không sửa gì khác.
-4. Phiên chính tự render khoảng đầu bằng cùng lệnh, chờ đủ đoạn (đọc `videos/<slug>.segments`, cập nhật heartbeat mỗi 10 phút), tải các đoạn về, nối `ffmpeg -f concat -safe 0 -i list.txt -c copy video.mp4`, kiểm số khung bằng `ffprobe -count_frames` đúng bằng tổng khung, rồi trộn tiếng như mục 3 bước 6–7.
-5. Phiên phụ lỗi, không tải được đoạn lên app, hoặc quá 40 phút chưa xong: phiên chính tự render bù khoảng đó bằng cùng lệnh. Không có `create_session` thì render một máy như cũ.
+## 7. Render dài không mất tiến độ (21/12/2026)
+- Luôn render bằng `studio/tools/lemo_range.mjs` (mục 3 bước 5). Các khúc nằm ở `<out>.parts/`, khúc chỉ được giữ khi đủ khung; xong hết mới nối và kiểm tổng số khung.
+- Lệnh chạy nền bị dừng (hết giờ, máy khởi động lại trong cùng phiên): ghi một dòng log "Render bị dừng ở khúc …, làm tiếp", rồi chạy lại đúng lệnh cũ. Đổi kích thước, fps, `--q` hay cách chụp thì công cụ tự bỏ khúc cũ.
+- Chia render ra nhiều máy KHÔNG dùng: lượt chạy của đoàn phim không có công cụ mở phiên phụ (thử ngày 21/12).
 
 ## 8. Chụp khung nhanh hơn (chỉ dùng sau khi đo, 21/12/2026)
-`lemo_range.mjs --capture canvas` lấy ảnh thẳng từ canvas thay vì chụp màn hình. Chỉ dùng khi trang vẽ mọi thứ vào một canvas đúng 1080×1920 (không có chữ, ảnh HTML đè lên). Lần đầu với mỗi phong cách:
-- Render cùng 48 khung hai cách: `--capture screenshot` và `--capture canvas`, ghi thời gian.
-- So hình: `ffmpeg -i a.mp4 -i b.mp4 -lavfi ssim -f null -`. Chỉ dùng cách canvas khi SSIM tổng ≥ 0,995, soi mắt 3 khung không thấy khác, và nhanh hơn rõ rệt. Ghi kết quả (phong cách, giây/khung hai cách, SSIM) vào `studio/lessons.md` để lần sau khỏi đo lại.
+Lần đầu dùng mỗi phong cách, sau cổng hình mẫu và trước khi render cả phim, chạy `sh studio/tools/lemo_capture_test.sh <dự án>/lemo --size 1080x1920 --q ch=a` (khoảng 2–3 phút). Công cụ render 96 khung đầu bằng hai cách, in thời gian, SSIM và kết luận.
+- "DÙNG": soi mắt 3 khung của hai cách, giống nhau thì render với `--capture canvas`.
+- "KHÔNG DÙNG": render như thường.
+- Ghi kết quả (phong cách, giây hai cách, SSIM, kết luận) vào `studio/lessons.md` để lần sau khỏi đo lại.
