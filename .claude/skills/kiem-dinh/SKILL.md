@@ -7,6 +7,9 @@ description: Kiểm định chất lượng video QBK trước khi giao người
 
 Ghi `projects/<slug>/qa.md` gồm bảng `Hạng mục | Kết quả (ĐẠT/LỖI) | Chi tiết | Giao cho`. Kết luận chung: **ĐẠT** hoặc **CẦN SỬA**.
 
+## 0. Cổng hình mẫu trước render → `dao-dien` (21/12/2026)
+Phong cách vẽ bằng code: chấm 8–12 khung tĩnh **trước khi render cả phim**, bằng session con khác người vẽ, theo bảng chấm trong `.claude/agents/kiem-dinh.md` mục "Cổng hình mẫu". Đạt khi từ 8/10 và không hạng mục nào 0 điểm; tối đa 2 vòng sửa, vẫn kém thì hỏi người dùng thay vì render. Ghi `qa/cham-<vòng>.md`.
+
 ## 1. Nội dung, sử liệu → `bien-kich`
 - Mỗi câu khẳng định trong `narration.txt` phải có dòng tương ứng trong `sources.md`, trạng thái "Đã xác nhận" hoặc "Hư cấu".
 - Không có số liệu, ngày tháng hay trích dẫn nào nằm ngoài `sources.md`.

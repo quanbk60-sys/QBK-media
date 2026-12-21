@@ -38,10 +38,13 @@ Không dùng người que, không làm người thật.
 | ⛳ Cổng 1 | Kịch bản nếu người dùng bật | như trái |
 | 2 Giọng | `long-tieng` nếu có lời | `long-tieng` |
 | 3 Dựng | `dung-phim`: `storyboard.json` rồi `storyboard_build.py` (lồng tiếng từng cảnh, mỗi cảnh dài đúng bằng lời, `reveal` vẽ tay hoặc hiện thẳng, `move` theo ghi chú, nhạc `music.py`, ghép `assemble.py`). **Không vẽ thêm, không sửa nội dung ảnh** (chỉ cắt khung cho vừa tỉ lệ, chỉnh màu đồng đều) | `dao-dien` → `scene.json` / `scene3d.json` → `render.mjs` / `render3d.mjs` |
+| ⛳ 3a Cổng hình mẫu | (không cần: ảnh là của người dùng) | **Trước khi render cả phim**: `kiem-dinh` (session con khác người vẽ) chấm 8–12 khung tĩnh theo `.claude/agents/kiem-dinh.md` mục "Cổng hình mẫu"; chỉ render khi từ 8/10. Áp dụng cả phong cách Lemo (`engine: "lemo"`, xem skill `lemo-opuscar`) |
 | 4 Kiểm định | `kiem-dinh` (thứ tự cảnh, khớp lời với ảnh, phụ đề) | `kiem-dinh` (nguồn, phụ đề) |
 | 5 Phát hành | `phat-hanh` | `phat-hanh` |
 | ⛳ Cổng 2 | Người dùng duyệt video | |
 Ảnh người dùng gửi không đủ để kể hết lời (thiếu cảnh) thì **không tự tạo ảnh**: kéo dài cảnh gần nhất, hoặc hỏi lại (`can-hoi`) nếu thiếu nhiều. Ảnh sai tỉ lệ khung thì đặt giữa trên nền mờ của chính ảnh đó, không kéo méo. Không còn bước dự toán và mỹ thuật: mọi phong cách miễn phí (chỉ tốn hạn mức Claude).
+
+Phim bộ (request có `project`, `episode` > 1): dùng lại mã, nhân vật, bối cảnh của tập trước (skill `lemo-opuscar` mục 6), chỉ viết cảnh mới. Phim dài hơn 90 giây: chia render ra nhiều máy (skill `lemo-opuscar` mục 7, công cụ `studio/tools/lemo_range.mjs`).
 
 ## Model
 Biên kịch Sonnet (lịch sử, nhạy cảm thì truyền `model: "opus"`). Đạo diễn Opus. Dựng, âm thanh, kiểm định, phát hành, nghiên cứu mẫu Sonnet. Lồng tiếng Haiku.
