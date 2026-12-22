@@ -309,9 +309,14 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       <div class="tiles two"><button class="btn" data-animfb="${esc(v.id)}">Gửi góp ý</button><button class="btn ok" data-animok="${esc(v.id)}">Duyệt, bắt đầu quay</button></div></details>`;
   // Dự toán thời gian: số phút của từng bước STEPS theo phong cách, ước lượng từ các video đã làm (mốc 45 giây).
   // Đoàn phim có thể ghi đè bảng bằng app/stats.etaMinutes[style]; ghi videos/<id>.stageStartedAt (lúc bắt đầu bước hiện tại) và .eta (giờ dự kiến xong, ISO) thì app dùng số đó.
-  const ETA_MIN = { storyboard: [8, 4, 10, 5], "ve-tinh": [8, 4, 20, 5], "thi-nghiem": [8, 4, 25, 5], "dien-anh-3d": [8, 4, 70, 5], "quang-cao-25d": [8, 4, 6, 5], "chibi-dan-chuyen": [8, 4, 5, 5], _: [8, 4, 15, 5] };
+  const ETA_MIN = { storyboard: [8, 4, 10, 5], "ve-tinh": [8, 4, 20, 5], "thi-nghiem": [8, 4, 25, 5], "dien-anh-3d": [8, 4, 70, 5], "quang-cao-25d": [8, 4, 6, 5], "chibi-dan-chuyen": [8, 4, 5, 5], lemo: [8, 6, 22, 12], _: [8, 4, 15, 5] };
+  // "lemo" dùng cho mọi phong cách engine lemo, khớp theo nhật ký 5 phim 11–12/2026 (49 đến 182 giây, làm 55 đến 112 phút; riêng thanh-giong 36 phút vì chủ yếu cắt từ ảnh có sẵn).
   const ETA_SCALE = [0, 0.5, 1, 0]; // bước nào dài ra theo độ dài phim
-  const etaTable = (style, len) => { const base = S.stats?.etaMinutes?.[style] || ETA_MIN[style] || ETA_MIN._, k = (+len || 45) / 45;
+  const engineOf = id => (styles().find(s => s[0] === id) || [])[4] || "";
+  // Đoàn phim tự chọn độ dài: lấy độ dài giữa (trung vị) của các phim đã xong cùng phong cách, chưa có thì cùng engine, chưa có nữa thì 45 giây
+  const typicalLen = style => { const med = ok => { const a = S.videos.filter(v => ["cho-duyet", "da-duyet", "da-dang"].includes(v.status) && +v.duration > 0 && ok(v)).map(v => +v.duration).sort((x, y) => x - y); return a.length ? Math.round(a[a.length >> 1]) : 0; };
+    const eng = engineOf(style); return med(v => v.style === style) || (eng === "lemo" && med(v => engineOf(v.style) === eng)) || 45; };
+  const etaTable = (style, len) => { const eng = engineOf(style), base = S.stats?.etaMinutes?.[style] || ETA_MIN[style] || S.stats?.etaMinutes?.[eng] || (eng === "lemo" && ETA_MIN.lemo) || ETA_MIN._, k = (+len || 45) / 45;
     return STEPS.map((_, i) => Math.round((base[i] || 0) * (1 + (k - 1) * ETA_SCALE[i]))); };
   const etaTotal = (style, len) => etaTable(style, len).reduce((a, b) => a + b, 0);
   const minsSince = iso => { const t = Date.parse(iso || ""); return isNaN(t) ? null : (Date.now() - t) / 6e4; };
@@ -321,7 +326,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
   function etaInfo(v) {
     if (!(v.status === "dang-lam" || v.status === "dang-sua")) return null;
     if (waitingUser(v)) return { wait: true };
-    const tbl = etaTable(v.style, v.duration || v.length);
+    const tbl = etaTable(v.style, v.duration || v.length || S.requests.find(q => q.id === v.request)?.length || typicalLen(v.style));
     const idx = stepOf(v);
     const cur = tbl[idx] || 3, since = minsSince(v.stageStartedAt || v.updatedAt) ?? 0;
     let left = Math.max(2, cur - since) + tbl.slice(idx + 1).reduce((a, b) => a + b, 0);
@@ -329,7 +334,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     const crewEta = Date.parse(v.eta || ""), fromCrew = !isNaN(crewEta);
     if (fromCrew) left = (crewEta - Date.now()) / 6e4;
     const quiet = minsSince(v.updatedAt) ?? 0, revived = minsSince(v.reviveAt);
-    const stale = (quiet > 30 && quiet > cur + 20) || (fromCrew && left < -20);
+    const stale = (quiet > 30 && quiet > Math.min(cur, 40) + 20) || (fromCrew && left < -20);
     return { left, end: new Date(Date.now() + Math.max(0, left) * 6e4), quiet, stale, fromCrew, revivedRecently: revived != null && revived < 15 && revived < quiet };
   }
   // Trạng thái lượt chạy thật của đoàn phim: hỏi tác vụ (get_trigger → phiên mới nhất) rồi hỏi phiên đó (get_session) mỗi 30 giây.
@@ -742,7 +747,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
         ${platOf(f.platform)[2] === "16:9" ? `<span class="small">Khung ngang 16:9.</span>` : ""}`);
     return `${head}<form id="newf" class="col" style="gap:14px">${s1}${s2}${s3}${s4}${s5}${s6}${s7}
       <div class="row between" style="padding:0 4px"><label for="clarify" style="font-size:14px">Hỏi lại mình nếu yêu cầu chưa rõ<br><span class="small">Câu hỏi hiện ở Trang chủ</span></label><input id="clarify" type="checkbox" ${f.clarify ? "checked" : ""} style="width:22px;height:22px;accent-color:var(--red);flex-shrink:0"></div>
-      <p class="small" style="text-align:center;margin:0">Thời gian làm ước tính: <b id="etav">khoảng ${dur(etaTotal(f.style, f.lenAuto ? 45 : lenV))}</b>, chưa tính lúc chờ bạn duyệt. Không gọi dịch vụ trả phí nào.</p>
+      <p class="small" style="text-align:center;margin:0">Thời gian làm ước tính: <b id="etav">khoảng ${dur(etaTotal(f.style, f.lenAuto ? typicalLen(f.style) : lenV))}</b>${f.lenAuto ? ` nếu phim dài cỡ ${fmtLen(typicalLen(f.style))}` : ""}, chưa tính lúc chờ bạn duyệt. Không gọi dịch vụ trả phí nào.</p>
       <button class="btn primary big" type="submit" ${S.db && !busy.has("newf") ? "" : "disabled"}>Giao cho đoàn phim</button>
       ${S.db ? "" : `<p class="small">Không kết nối được cơ sở dữ liệu của app, nên chưa gửi được yêu cầu.</p>`}
     </form>`;
@@ -875,9 +880,11 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
   const epVideo = (p, n) => S.videos.find(x => x.project === p.id && +x.episode === n);
   const epReq = (p, n) => S.requests.find(x => x.project === p.id && +x.episode === n && x.kind === "episode" && x.status !== "huy");
   const epDone = v => !!v && (v.status === "da-duyet" || v.status === "da-dang");
+  // Kịch bản tập do đoàn phim ghi ở projects/<id>.eps[n].script. Nhãn "Cảnh 1:" chỉ để chia cảnh, bỏ đi để không bị đọc thành lời; mỗi cảnh một đoạn, cách nhau một dòng trống như ô Kịch bản của phiếu.
+  const epScript = t => { const x = String(t || "").trim(), re = /^Cảnh\s+\d+\s*[:.]\s*/i; return x.split("\n").some(l => re.test(l.trim())) ? x.split("\n").map(l => l.trim().replace(re, "")).filter(Boolean).join("\n\n") : x; };
   function epPlan(p) {
     const N = Math.max(1, +p.episodes || 1), list = [];
-    for (let n = 1; n <= N; n++) { const e = (p.eps || []).find(x => +x.n === n) || {}; list.push({ n, title: e.title || "", summary: e.summary || "", v: epVideo(p, n), r: epReq(p, n) }); }
+    for (let n = 1; n <= N; n++) { const e = (p.eps || []).find(x => +x.n === n) || {}; list.push({ n, title: e.title || "", summary: e.summary || "", script: epScript(e.script), v: epVideo(p, n), r: epReq(p, n) }); }
     const next = list.find(e => !e.v && !e.r) || null, busy = list.find(e => (e.v || e.r) && !epDone(e.v));
     return { list, next, busy, done: list.filter(e => epDone(e.v)).length };
   }
@@ -935,6 +942,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
       : `<span class="small">${p.bibleStatus === "sua" ? "Đoàn phim đang sửa theo góp ý của bạn." : "Đoàn phim đang viết nhân vật, thế giới và tóm tắt từng tập. Xong sẽ hiện ở đây để bạn duyệt."}</span>${reviveBtnP(p)}`}</section>`;
     const epRow = e => { const st = e.v ? (STATUS[e.v.status] || ["?", "p-mute"]) : e.r ? ["Đã gửi đoàn phim", "p-work"] : ["Chưa làm", "p-mute"];
       return `<div class="ep"><div class="row between" style="align-items:flex-start;gap:8px"><span class="col" style="gap:2px;min-width:0"><b style="font-size:14px">Tập ${e.n}${e.title ? ": " + esc(e.title) : ""}</b>${e.summary ? `<span class="small">${esc(e.summary)}</span>` : ""}</span><span class="pill ${st[1]}">${esc(st[0].split(" · ")[0])}</span></div>
+        ${e.script && !e.v ? `<details class="dl"><summary>Kịch bản tập này${e.r ? "" : " (gửi kèm khi bấm Làm tập)"}</summary><div class="copybox" style="font-size:14px;max-height:300px;overflow:auto">${esc(e.script)}</div></details>` : ""}
         ${e.v ? `<details class="dl" ${e.v.status === "cho-duyet" || e.v.status === "dang-lam" || e.v.status === "dang-sua" ? "open" : ""}><summary>${e.v.status === "cho-duyet" ? "Xem và duyệt tập này" : "Chi tiết tập"}</summary>${videoCard(e.v)}</details>` : ""}</div>`; };
     const nx = pl.next, mk = !ok ? "Duyệt kịch bản tổng trước khi làm tập 1." : !nx ? "Đã làm đủ các tập." : pl.busy ? `Duyệt xong tập ${pl.busy.n} rồi làm tập ${nx.n}.` : "";
     return `<div class="row"><button class="back" data-proj="" aria-label="Về danh sách dự án" style="background:none;border:0;cursor:pointer">${svg("back")}</button><div style="min-width:0;flex:1"><h1 style="font-size:30px">${esc(p.name)}</h1><p class="sub">${esc(styleName(p.style))} · ${esc(p.episodes)} tập × ${esc(p.epMinutes)} phút · ${esc(platOf(p.platform)[1])}</p></div><button class="btn sm" data-pedit>Cài đặt</button></div>
@@ -993,12 +1001,12 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     const len = Math.round((+p.epMinutes || 3) * 60), label = `Tập ${e.n}${e.title ? ": " + e.title : ""}`;
     if (styleInputs(p.style).some(s => s.required)) {
       S.form = { ...newForm(), style: p.style, voice: p.voice || "", platform: p.platform || "tiktok", lenAuto: false, length: len, gate: p.gateEp !== false, clarify: false,
-        brief: `${label} của dự án "${p.name}".${e.summary ? " " + e.summary : ""}`, project: { id: p.id, name: p.name, ep: e.n } };
+        brief: `${label} của dự án "${p.name}".${e.summary ? " " + e.summary : ""}`, script: e.script || "", project: { id: p.id, name: p.name, ep: e.n } };
       saveDraft(); go("new"); toast("Phong cách này cần bạn gửi tư liệu cho tập này"); return;
     }
     try {
       await S.db.collection("requests").add({ v: 3, kind: "episode", project: p.id, projectName: p.name, episode: e.n, topic: `${p.name} · ${label}`, brief: e.summary || "", style: p.style, inputs: {}, storyboard: [], reveal: "",
-        script: "", must: "", avoid: "", links: "", gateScript: p.gateEp !== false, narration: true, voice: p.voice || curVoice(),
+        script: e.script || "", must: "", avoid: "", links: "", gateScript: p.gateEp !== false, narration: true, voice: p.voice || curVoice(),
         audio: { narration: true, voice: p.voice || curVoice(), music: "auto", musicNote: "" }, length: len, lengthAuto: false, platform: p.platform || "tiktok", aspect: platOf(p.platform)[2],
         clarify: false, by: S.me, guest: S.guest, status: "moi", createdAt: nowISO() });
       await S.db.doc("projects/" + p.id).update({ updatedAt: nowISO() }).catch(() => {});
