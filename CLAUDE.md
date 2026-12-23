@@ -5,7 +5,7 @@ Repo này là **đoàn phim thu nhỏ**, tổ chức như một xưởng phim th
 ## Bắt đầu
 - Làm video: `/lam-video <chủ đề>`. Skill `.claude/skills/lam-video` (quy trình v3): **4 phong cách**, mỗi phong cách một **dây chuyền** chỉ gọi đúng các agent cần, có **cổng duyệt** (kịch bản, dự toán, animatic) trước các bước tốn tiền.
 - Phong cách: `storyboard` (Storyboard · ảnh của bạn: người dùng tự tạo ảnh từng cảnh bên Gemini, gửi qua app, đoàn phim chỉ dựng; `anime-tinh`, `giay-gap` cũng làm theo cách này), `ve-tinh` (Vệ tinh · địa lý), `thi-nghiem` (Thí nghiệm 3D · khoa học), `bds` (Giới thiệu bất động sản: ảnh thật dự án, cảnh quay cầm tay, `studio/tools/bds_build.py`), `bds-tien-ich` (BĐS · bản đồ tiện ích). Video BĐS theo skill `video-bds`. Phong cách khác học sau qua `nghien-cuu-mau`.
-- 9 agent trong `.claude/agents/`: bien-kich, du-toan, dao-dien, long-tieng, am-thanh, dung-phim, kiem-dinh, phat-hanh, nghien-cuu-mau.
+- 10 agent trong `.claude/agents/`: bien-kich, du-toan, dao-dien, chi-dao-vo-thuat (phim có đánh nhau), long-tieng, am-thanh, dung-phim, kiem-dinh, phat-hanh, nghien-cuu-mau.
 - **Tiết kiệm token:** Nhà sản xuất chỉ điều phối; mỗi bước, mỗi nhóm cảnh, mỗi video giao một session con (agent hoặc session mới); agent báo cáo tối đa 8 dòng; trạng thái nằm trong file và app, không nằm trong chat.
 - Đoàn phim làm **trọn video** rồi gửi người dùng duyệt; góp ý chuyển về đúng agent; bài học chung ghi `studio/lessons.md`.
 - 10 gói phong cách 2D (`"style"` trong scene.json) và 4 phong cách engine3d (`thi-nghiem`, `dien-anh-3d`, `quang-cao-25d`, `chibi-dan-chuyen`), gợi ý theo thể loại trong skill `lam-video`.

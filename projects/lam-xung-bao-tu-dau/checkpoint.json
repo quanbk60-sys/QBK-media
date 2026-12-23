@@ -1,0 +1,7 @@
+{"slug": "lam-xung-bao-tu-dau", "stage": "xong", "request": "coqbv7e9xod0wzfvvd9k", "style": "lemo-thuy-mac",
+ "tts": {"model": "gemini-3.8-flash-tts", "voice": "Bodi", "tempo": 1.2, "duration_raw": 214.36, "duration_trimmed": 203.74, "duration": 169.8, "phrases": 152},
+ "render": {"engine": "lemo ink-wash", "size": "1080x1920", "fps": 24, "frames": 4118, "segments": 4, "patches": ["1170-1490 (thanh đao dời phải 60px)", "3730-3896 (chữ chùa Lục Hòa xuống dưới tháp)"], "minutes": 75},
+ "final": {"file": "output/final.mp4", "duration": 171.58, "lufs": -14.1, "peak_dbfs": -1.1, "size_mb": 137.7},
+ "app": {"file": "output/app.mp4", "size_mb": 13.5},
+ "renditions": [{"label": "Cao", "res": "1080p", "mb": 13.5, "file": "output/renditions/final-1080.mp4"}, {"label": "Vừa", "res": "720p", "mb": 11.0, "file": "output/renditions/final-720.mp4"}, {"label": "Nhẹ", "res": "480p", "mb": 6.2, "file": "output/renditions/final-480.mp4"}],
+ "thumb": "output/thumb.jpg"}

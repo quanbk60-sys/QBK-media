@@ -1,0 +1,4 @@
+{"stage": "cho-duyet", "round": 1, "video": "output/final.mp4", "thumb": "output/thumbnail.png",
+ "tts": {"model": "gemini-3.8-flash-tts", "voice": "Bodi", "tempo": 1.2, "duration_orig": 57.0, "duration": 47.51, "phrases": 33, "usage": {"promptTokenCount": 236, "candidatesTokenCount": 1425}},
+ "render": {"engine": "lemo ink-wash", "size": "1080x1920", "fps": 24, "frames": 1181, "seconds": 1202},
+ "final": {"duration": 49.21, "lufs": -14.0, "size_mb": 11.2, "photos": {"2592.png": "canh 4", "2593.png": "canh 6"}}}

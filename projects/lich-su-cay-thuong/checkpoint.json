@@ -1,0 +1,4 @@
+{"slug": "lich-su-cay-thuong", "stage": "kiem-dinh",
+ "tts": {"model": "gemini-3.8-flash-tts", "voice": "Bodi", "tempo": 1.2, "duration_orig": 139.93, "duration": 116.61, "phrases": 91},
+ "render": {"engine": "lemo ink-wash", "size": "1080x1920", "fps": 24, "frames": 2842, "segments": 4, "seconds": 2504},
+ "final": {"duration": 118.42, "lufs": -14.0, "peak_dbfs": -1.3, "size_mb": 68.1}}

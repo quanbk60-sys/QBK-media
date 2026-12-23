@@ -1,0 +1,3 @@
+@font-face{font-family:"Cormorant VN";font-style:italic;font-weight:300 700;src:url(CormorantGaramond-Italic.ttf)}
+/* chữ Hán phồn thể: LXGW WenKai TC (OFL), subset từ Google Fonts; giữ tên "MaShan" như mẫu Lâm Xung */
+@font-face{font-family:"MaShan";src:url(WenKaiTC-sub.woff2) format("woff2")}
