@@ -87,7 +87,9 @@ Các con số khung bên dưới tính ở 24 hình/giây. Số nào ghi "(đề
 - Vẫn phải có đòn tay chân xen giữa. Hai người chỉ đứng bắn sáng thì không phải trận đánh.
 
 ## Rút ra từ đoạn thử "Một Chén Trà" 14 giây (23/12/2026)
-- Mặt nhân vật 3D phóng to lên thì hỏng: người dùng chê hai lần. **Cận mặt phải vẽ tay riêng**; 3D chỉ dùng từ cỡ nửa người trở ra.
+- Mặt nhân vật 3D phóng to lên thì hỏng: người dùng chê hai lần. Mặt vẽ bằng mã cũng bị chê xấu. **Cận mặt phải dùng tranh nhân vật đã vẽ hoàn chỉnh**, gửi ảnh tĩnh cho người dùng duyệt trước, rồi mới cho tóc, vải, mưa cử động; 3D chỉ dùng từ cỡ nửa người trở ra.
+- Duyệt tranh xong thì sửa nhân vật 3D theo tranh: viền áo, băng đô, màu mắt, màu da, lông mày. Cắt cận mặt từ đúng tranh đã duyệt để vẫn là một người.
+- Cho tranh cử động thì tách lớp: dải lụa, đuôi tóc, thân. Lớp sau phải được vẽ lấn xuống dưới lớp trước, không thì hở mép khi bay.
 - Khung vẽ phải khớp nhân vật lúc đánh: cùng kiểu tóc, băng trán, áo, màu. Tóc vẽ thành mảng ôm đầu với vài lọn to nhỏ khác nhau. Gai nhọn đều nhau thì thành lông nhím.
 - Người trúng đòn nặng ngã **ra sau** theo hướng lực, lưng chạm đất trước. Xem lại chiều xoay vì chỉ sai một dấu là người treo lơ lửng.
 - Cảnh kết: một cảnh rộng thấy kẻ thua nằm, rồi mới tới cận mặt người thắng thở ra.
