@@ -1,0 +1,132 @@
+{
+  "aspect": "9:16",
+  "attachments": [],
+  "audio": {
+    "music": "auto",
+    "musicNote": "",
+    "narration": true,
+    "voice": "Bodi"
+  },
+  "avoid": "",
+  "brief": "Làm Video về Trần Quốc Tuấn\nẢnh và kịch bản mình gửi chỉ là tham khảo. Làm thật chi tiết. Các ảnh mình gửi chỉnh sửa cho hợp kích thước khung tiktok, bỏ các nhãn gemini trên ảnh đi",
+  "by": null,
+  "clarify": true,
+  "createdAt": "2026-12-01T18:41:00.207Z",
+  "gateScript": false,
+  "guest": false,
+  "inputs": {
+    "anh": {
+      "auto": false,
+      "files": [
+        {
+          "id": "bb8670d090c5262e43411b25f8b0b009",
+          "name": "3271.png",
+          "note": "",
+          "size": 7142862,
+          "type": "image/png"
+        },
+        {
+          "id": "f2febfbca65641dab72c3bf1af313c66",
+          "name": "3272.png",
+          "note": "",
+          "size": 6715398,
+          "type": "image/png"
+        },
+        {
+          "id": "2258a10f169f29c7672eecb6d1d42e36",
+          "name": "3273.png",
+          "note": "",
+          "size": 7702868,
+          "type": "image/png"
+        },
+        {
+          "id": "b9605b9430aba019c9b80ae4536d0d0a",
+          "name": "3274.png",
+          "note": "",
+          "size": 6679224,
+          "type": "image/png"
+        },
+        {
+          "id": "24040b26e67a6b2ab617f655ec67287e",
+          "name": "3275.png",
+          "note": "",
+          "size": 8579887,
+          "type": "image/png"
+        },
+        {
+          "id": "b680ec57f22f3017292dd9e9bb6c9185",
+          "name": "3276.png",
+          "note": "",
+          "size": 7427996,
+          "type": "image/png"
+        },
+        {
+          "id": "d4a1246988df1ae6cdcf4ea847230389",
+          "name": "3277.png",
+          "note": "",
+          "size": 7324417,
+          "type": "image/png"
+        },
+        {
+          "id": "2f10f7ab69f8959c9307662e5661729b",
+          "name": "3278.png",
+          "note": "",
+          "size": 7757268,
+          "type": "image/png"
+        },
+        {
+          "id": "d9b8a8b1e66af3e10ced7cf5e46a19df",
+          "name": "3279.png",
+          "note": "",
+          "size": 7812844,
+          "type": "image/png"
+        },
+        {
+          "id": "f9adc2b903a47750ce2d173785e0aafe",
+          "name": "3280.jpg",
+          "note": "",
+          "size": 1488472,
+          "type": "image/jpeg"
+        },
+        {
+          "id": "aa1b617993c01f4c6e47aadc5befcd7f",
+          "name": "3282.jpg",
+          "note": "",
+          "size": 1443729,
+          "type": "image/jpeg"
+        },
+        {
+          "id": "45fbb74dc551ed628826a5876ed754ca",
+          "name": "3284.jpg",
+          "note": "",
+          "size": 1301013,
+          "type": "image/jpeg"
+        }
+      ],
+      "label": "Ảnh tư liệu",
+      "required": false,
+      "text": ""
+    },
+    "video": {
+      "auto": true,
+      "files": [],
+      "label": "Video",
+      "required": false,
+      "text": ""
+    }
+  },
+  "length": null,
+  "lengthAuto": true,
+  "links": "",
+  "must": "",
+  "narration": true,
+  "platform": "tiktok",
+  "reveal": "",
+  "script": "",
+  "status": "moi",
+  "storyboard": [],
+  "style": "lemo-thuy-mac",
+  "topic": "Làm Video về Trần Quốc Tuấn",
+  "v": 3,
+  "voice": "Bodi"
+}

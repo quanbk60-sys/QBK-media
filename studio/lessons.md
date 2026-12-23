@@ -71,3 +71,10 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - **Bỏ video AI và họa sĩ, không gọi API Gemini tạo ảnh/video** (người dùng chốt 11/11/2026). Phong cách mới `storyboard`: người dùng tự tạo ảnh từng cảnh bên Gemini, tải lên app theo thứ tự (`requests.storyboard`), đoàn phim giữ nguyên ảnh, chỉ dựng (lời, phụ đề, chuyển động máy nhẹ, nhạc). Thiếu ảnh thì nhờ người dùng tạo thêm, không tự tạo. Mục Xưởng AI trong app đã gỡ.
 - **Kiểm định phải chấm đẹp xấu trước khi render** (người dùng, 21/12/2026). Tập 1 "Kiếm Không Rút" ghi "kiểm định đạt" nhưng người dùng chê quá xấu: nhân vật nhỏ, nhìn nghiêng suốt, 2/3 khung trống, nền tường trơn, nét trẻ con, kiếm là thanh màu cứng. Người dùng nói "đa số mắc lỗi". Từ nay mọi phong cách vẽ bằng code qua **cổng hình mẫu** (`.claude/agents/kiem-dinh.md`): người kiểm khác người vẽ chấm 8–12 khung theo bảng, từ 8/10 mới render, chấm khắt khe, báo thật chỗ yếu.
 - **Nhanh mà vẫn đẹp** (người dùng, 21/12/2026): phim Lemo 60 giây mất khoảng 40 phút (27 phút viết mã), phim 3 phút gần 2 tiếng (render ~0,9 khung/giây trên máy 4 nhân). Phim bộ dùng lại mã tập trước; phim dài chia render ra nhiều máy; không giảm khung hình hay độ phân giải để chạy nhanh.
+
+## Cảnh đánh nhau (người dùng, 23/12/2026)
+- Biên đạo hai người cùng lúc, có bảng đòn trước khi dựng. Ghép động tác quay riêng từng người thì không có qua lại.
+- Đỡ xong giữ dính 4 đến 8 khung rồi tay đó trả đòn luôn. Hai người luôn trong tầm với.
+- Mỗi cú đá ghi rõ bị gì chặn, chân đi trước hay sau người đỡ. Áo, dây, tóc nặng và có giới hạn.
+- Khớp dáng với video mẫu chưa đủ đẹp: phải có lực dồn, nhanh chậm, đổi góc máy, khung chạm rõ.
+- Xem hình động cạnh mẫu ở tốc độ thật và chậm. Gửi bản thử dưới 15 giây sớm. Lỗi tự thấy thì sửa trước khi gửi.
