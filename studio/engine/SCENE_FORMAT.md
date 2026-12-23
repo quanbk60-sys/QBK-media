@@ -291,7 +291,7 @@ Phim tài liệu cắt dán giấy kiểu Vox. Cách kể và luật bố cục:
 
 - Nền mặc định là giấy báo cũ (cột chữ mờ, vết cà phê, vân giấy). Phụ đề in trên dải giấy xé, font Oswald. Chuyển cảnh mặc định `cut`; thêm `"transition": "tear"` (tờ giấy xé lên).
 - Mọi phần tử chuyển động kiểu stop-motion 12 hình/giây, rung nhẹ khi đã nằm yên (`still: true` để tắt). Thuộc tính chung: `x`, `y` (tâm), `rotate`, `scale`, `alpha`, `from`, `to`, `exit: "fade"`, `enter` (`slide` · `drop` · `pop` · `stamp` · `fade` · `none`), `enterDur`, `dir` (cho `slide`: `left`/`right`/`up`/`down`, mặc định theo phía của `x`), `seed` (đổi hình mép cắt).
-- Tiếng giấy tự động khi mỗi mảnh vào cảnh (`paper`, `tape`, `thud`, `tap`, `scribble`). Tắt cả phim: `"paperSfx": false`; tắt một phần tử: `"sfx": false`.
+- Tiếng giấy khi mỗi mảnh vào cảnh (`paper`, `tape`, `thud`, `tap`, `scribble`) mặc định **tắt**. Bật cả phim: `"paperSfx": true`; khi đã bật, tắt một phần tử: `"sfx": false`.
 - Font: `QBKHead` (Oswald Bold, chữ cô đặc), `QBKType` (IBM Plex Mono, chữ đánh máy). Cả hai có đủ dấu tiếng Việt.
 
 | Phần tử (`type`) | Thuộc tính |
