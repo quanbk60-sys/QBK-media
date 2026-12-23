@@ -5,6 +5,7 @@ Viết bằng lời của đoàn phim sau khi xem và đọc. Không chép hình
 ## Đã xem gì, đã đọc gì
 | Nguồn | Xem động hay chỉ đọc | Học được |
 |---|---|---|
+| Hoạt hình tu tiên "Phàm nhân tu tiên", đoạn kiếm trận trong một clip cắt ghép trên Bilibili, khoảng 11 giây | **Xem động một phần** | Kiếm khổng lồ, sét, nhịp tối rồi nổ |
 | Phim kiếm hiệp 1971 "The Flying Dragon Mountain" (Commons, công cộng), trận kiếm cuối, khoảng 40 giây | **Xem động** | Cách giữ thế đối đầu rồi bùng nổ |
 | Đẩy tay Thái Cực họ Trần (Commons), 4 giây | **Xem động** | Dính tay, mượn lực, quật ngã |
 | Bài Túy quyền biểu diễn (Commons), xem hai đoạn ngắn, không xem hết 1 phút 42 | **Xem động một phần** | Thân đổ để lấy đà |
@@ -15,7 +16,7 @@ Viết bằng lời của đoàn phim sau khi xem và đọc. Không chép hình
 | Bài phân tích hình ảnh "Demon Slayer"; đội hiệu ứng "Avatar: The Last Airbender" (2024) | Chỉ đọc | Nhịp vung kiếm, phép đi theo thân người |
 | Bài dạy diễn hoạt kiếm của Animation Mentor | Chỉ đọc | Lưỡi kiếm gặp sức cản |
 
-**Chưa xem động được cảnh tu tiên nào.** Phần tu tiên bên dưới dựng từ bài đọc và suy luận, chưa kiểm bằng phim thử. Kho Commons không có clip loại này.
+**Tu tiên mới xem động được khoảng 11 giây.** Trang Bilibili đòi đăng nhập sau chừng một phút nên dừng ở đó. Phần tu tiên bên dưới ghi rõ ý nào thấy tận mắt, ý nào từ bài đọc hoặc tự đề xuất. Chưa kiểm bằng phim thử.
 
 Các con số khung bên dưới tính ở 24 hình/giây. Số nào ghi "(đề xuất)" là đoàn phim tự đặt để thử, không phải đo từ phim.
 
@@ -57,6 +58,14 @@ Các con số khung bên dưới tính ở 24 hình/giây. Số nào ghi "(đề
 - Cảnh ngắn vẫn phải rõ: 16 đến 28 khung một cảnh, chèn cận bàn tay hoặc bàn chân làm nhịp gõ.
 
 ### Tu tiên (chưa kiểm bằng phim thử)
+**Kiếm trận, thấy tận mắt trong clip "Phàm nhân tu tiên"**
+- Tương phản kích cỡ: kiếm cao như cột nhà chạy suốt khung, người chỉ bằng đốt ngón tay ở xa. Cột kiếm gần lướt nhanh, người xa gần như đứng yên, nên thấy rộng và sâu.
+- Mỗi bên một màu: kiếm xanh vàng, trời và địch đỏ sẫm. Nhìn màu biết phép của ai.
+- Trước đòn lớn, hình tối gần như đen khoảng nửa giây, chỉ còn vài tia ở góc, rồi cận khóe miệng người ra chiêu. Sau đó mới nổ.
+- Thứ tự cảnh của một đòn: mặt người ra chiêu, tối, góc từ dưới nhìn dọc thân kiếm lên chỗ nổ, một khoảnh khắc nhòe toàn khung, mặt người, rồi cảnh thật rộng thấy sét giáng và mọi người bị ép gập xuống. Mỗi cảnh khoảng nửa giây đến 2 giây.
+- Mặt luôn chịu ánh sáng của phép: nửa mặt vàng, nửa mặt tối, tia sét chạy sau lưng.
+- Sét nối từ kiếm sang kiếm nên cả trận là một cái lồng, không phải nhiều tia rời.
+
 **Bay**
 - Bay có sức nặng: trước khi bay phải nhún, vạt áo xẹp xuống rồi mới bung. Đáp thì gối chùng, bụi hoặc lá tỏa ra.
 - Người đứng trên kiếm hay ngọn trúc phải lắc và giữ thăng bằng. Đứng vững quá thì ra dán hình. Lý An bỏ gần hết ba ngày quay đầu vì diễn viên trông như bị treo chứ không phải bay.
