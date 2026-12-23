@@ -1,6 +1,7 @@
 // Procedural props. Each draws with origin at its anchor (ground-centre for objects, centre for icons).
 // Signature: (ctx, p = params, t = seconds) — must only use the Recorder-compatible Canvas API.
 import {color} from './math.mjs';
+import {NEWS_PROPS} from './news-props.mjs';
 
 const INK = '#2A2723';
 function poly(ctx, pts, fill, w = 5, stroke = INK) { ctx.beginPath(); pts.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.closePath(); if (fill) { ctx.fillStyle = color(fill); ctx.fill(); } if (w) { ctx.lineWidth = w; ctx.strokeStyle = stroke; ctx.stroke(); } }
@@ -331,6 +332,7 @@ export const PROPS = {
     ring(220, 11, '#E85D04', 0); ring(165, 9, '#FF9F1C', 1.3); ring(105, 8, '#FFE066', 2.1);
     ctx.restore();
   },
+  ...NEWS_PROPS,
 };
 // ---- đạo cụ phong cách ty-phu (cảnh vẽ thay khoảnh khắc không có ảnh tự do) ----
 // Ô tối chữ nhật (nửa dưới ô hình khi ghép ảnh + cảnh vẽ). Neo = giữa cạnh trên. p.w (1080), p.h (540), p.fill, p.line (vàng, 0 tắt)

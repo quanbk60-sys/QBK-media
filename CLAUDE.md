@@ -10,6 +10,9 @@ Repo này là **đoàn phim thu nhỏ**, tổ chức như một xưởng phim th
 - Đoàn phim làm **trọn video** rồi gửi người dùng duyệt; góp ý chuyển về đúng agent; bài học chung ghi `studio/lessons.md`.
 - 10 gói phong cách 2D (`"style"` trong scene.json) và 4 phong cách engine3d (`thi-nghiem`, `dien-anh-3d`, `quang-cao-25d`, `chibi-dan-chuyen`), gợi ý theo thể loại trong skill `lam-video`.
 - Phong cách `ty-phu` (Tỉ phú · ảnh thật): ô ảnh/clip thật có giấy phép, tiêu đề cố định, bộ đếm tài sản; engine `studio/engine/lib/typhu.mjs`, thẻ `studio/references/ty-phu-anh-that/card.md`.
+- Làm video: `/lam-video <chủ đề>` hoặc "làm video tiếp theo". Skill `.claude/skills/lam-video` điều phối 9 agent trong `.claude/agents/`: bien-kich, long-tieng, dao-dien, hoa-si, dung-phim, kiem-dinh, phat-hanh, nghien-cuu-mau, san-trend.
+- Quy trình v2: đoàn phim làm **trọn video** rồi gửi người dùng duyệt. Người dùng chỉ ra các điểm cần sửa, Nhà sản xuất chuyển về đúng agent, làm lại và gửi lại. Góp ý dùng được cho mọi video sau được ghi vào `studio/lessons.md`.
+- 11 gói phong cách (`"style"` trong scene.json), gợi ý theo thể loại trong skill `lam-video`.
 - Agent được tự sáng tạo ngoài skill, ghi lý do vào `notes.md`. Luật cứng giữ nguyên.
 
 ## App QBK Studio
@@ -20,6 +23,8 @@ Repo này là **đoàn phim thu nhỏ**, tổ chức như một xưởng phim th
 - `studio/engine3d/`: engine 3D chân thật (three.js trong Chromium, miễn phí) cho `thi-nghiem`, `dien-anh-3d` (khối thế vai đổi được, 15 kiểu camera viết bằng code, hậu kỳ điện ảnh), `quang-cao-25d` (quảng cáo sản phẩm, nhạc theo phách) và `chibi-dan-chuyen` (nhân vật chibi Bin dẫn chuyện, cảnh phẳng). Cảnh anime có nhân vật đi: `phong-canh.mjs`. Xem `README.md` trong đó.
 - `studio/tools/`: `tts.py` (Gemini TTS), `align.py` (căn phụ đề), `retime.py` (đổi tốc độ giọng), `analyze_ref.py` (phân tích mẫu), `cutout.py` (xóa nền ảnh ngoài), `satmap.py` + `satgrid.py` (ảnh vệ tinh Esri), `osrm.py` (tuyến đường, km, phút), `georef.py` (nắn ảnh quy hoạch khớp vệ tinh; skill `doi-chieu-ve-tinh`), `bds_build.py` (dựng video `bds` từ `bds.json`), `camwalk.py` (cảnh quay cầm tay từ ảnh), `music.py` (nhạc nền tự sáng tác), `commons.py` (ảnh Wikimedia), `tiktok.py` (đọc link TikTok), `genimage.py` (ảnh Gemini có phí, trần trong `studio/budget.json`, sổ chi `studio/costs.jsonl`), `keyout.py` (xóa nền magenta), `genvideo.py` (video Gemini Omni, chỉ chạy trong trần dự toán đã duyệt), `estimate.py` (dự toán chi phí), `assemble.py` (ghép phim, animatic, phụ đề, hòa âm), `renditions.py` (bản tải về Cao/Vừa/Nhẹ cho app).
 - `studio/ai-art/`: thư viện hình AI dùng lại cho nhiều video (tranh nền, vật thể đã xóa nền).
+- `studio/engine/`: engine hoạt hình (Node + @napi-rs/canvas + ffmpeg). `render.mjs`, `catalog.mjs`, `SCENE_FORMAT.md`. Lần đầu chạy `npm ci` trong thư mục này.
+- `studio/tools/`: `tts.py` (Gemini TTS), `align.py` (căn phụ đề), `retime.py` (đổi tốc độ giọng), `analyze_ref.py` (phân tích mẫu), `cutout.py` (xóa nền ảnh ngoài), `satmap.py` + `satgrid.py` (ảnh vệ tinh Esri), `commons.py` (ảnh Wikimedia), `clips.py` (video thật có giấy phép tự do để ghép vào phim, phần tử `clip`), `tiktok.py` (đọc link TikTok).
 - `studio/references/`: thư viện mẫu tham khảo (thẻ kiến thức về phong cách). Người dùng gửi mẫu thì agent `nghien-cuu-mau` học theo skill `hoc-mau`.
 - `studio/topics.md`: danh sách chủ đề. `studio/lessons.md`: bài học từ góp ý (mọi agent đọc trước khi làm).
 - `projects/<slug>/`: mỗi video một thư mục (brief, script, sources, audio, scene.json, output, publish, checkpoint).

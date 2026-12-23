@@ -56,3 +56,12 @@ test('bds elements draw with a tilted view and keep labels inside the frame', as
   for (const r of labels) assert.ok(r.x0 >= L.M - 1 && r.x1 <= 1080 - L.M + 1, `label ${r.id} inside margins`);
   assert.ok(!(labels[0].x0 < labels[1].x1 && labels[0].x1 > labels[1].x0 && labels[0].y0 < labels[1].y1 && labels[0].y1 > labels[1].y0) || labels[1].mode === 'center*', 'labels avoid each other');
 });
+
+test('clip elements need an existing file, a credit and known tone/frame', () => {
+  const sh = el => ({cast: {}, shots: [{start: 0, end: 1, elements: [{type: 'clip', ...el}]}]});
+  validate(sh({path: 'a.mp4', credit: 'x · CC0 · Wikimedia Commons'})); // no base: file check skipped
+  assert.throws(() => validate(sh({path: 'a.mp4'})), /credit/);
+  assert.throws(() => validate(sh({path: 'a.mp4', credit: 'x', tone: 'neon'})), /tone/);
+  assert.throws(() => validate(sh({path: 'a.mp4', credit: 'x', frame: 'oval'})), /frame/);
+  assert.throws(() => validate({base: os.tmpdir(), ...sh({path: 'missing-qbk.mp4', credit: 'x'})}), /missing clip/);
+});

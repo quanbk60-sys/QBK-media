@@ -88,6 +88,9 @@ Phong cách `bds` (Giới thiệu bất động sản, người dùng gửi tọ
 | Bán hàng, giới thiệu sản phẩm, khuyến mãi theo ngày (11.11, 12.12, Tết), affiliate | `quang-cao-25d`: **dựng bằng `studio/engine3d/`** với `"style": "quang-cao-25d"`. Sản phẩm là ảnh người dùng gửi (`product` + `src`, nên xóa nền bằng `studio/tools/cutout.py`) hoặc chai, hũ, hộp vẽ bằng code. Giá, voucher, lời khen sản phẩm **chỉ lấy từ người dùng**, không bịa; sản phẩm hư cấu thì để `"watermark": "QUẢNG CÁO MINH HỌA"`. Nhạc `music.synth` để hình nhảy theo phách. Xem README mục "Quảng cáo sản phẩm 2.5D", thẻ `studio/references/quang-cao-25d/card.md` |
 | Mẹo hay, hướng dẫn từng bước, giới thiệu công cụ hoặc ứng dụng, kỹ năng | `chibi-dan-chuyen`: **dựng bằng `studio/engine3d/`** với `"style": "chibi-dan-chuyen"`, mọi shot có `"bg"` (cảnh phẳng, dựng nhanh). Nhân vật Bin (`presenter`) đứng dưới, đổi tư thế theo lời đọc; nội dung ở nửa trên (`window`, `card`, `chips`, `stepnum`). Phụ đề tối đa 4 từ mỗi cụm. Xem README mục "Chibi dẫn chuyện", thẻ `studio/references/chibi-dan-chuyen/card.md` |
 Phong cách `ty-phu` (Tỉ phú · ảnh thật; tỉ phú, doanh nhân, "thất bại → thành công"): biên kịch theo cấu trúc 5 nhịp trong `studio/references/ty-phu-anh-that/card.md`, đạo diễn dựng bằng engine 2D (`"style": "ty-phu"`, mục "Phong cách tỉ phú" trong SCENE_FORMAT.md). Chỉ ảnh và clip có giấy phép tự do, đúng sự kiện và đúng năm, ghi nguồn dưới ảnh (`studio/tools/commons.py`); khoảnh khắc không có ảnh tự do thì vẽ người que gắn chip "Minh họa". Đây là video tư liệu về người thật bằng ảnh thật có giấy phép, không tạo hình giả người thật.
+| Tin tức, công nghệ, kinh tế, giải thích sự kiện, tiểu sử doanh nhân | `ban-tin` (bản tin vẽ tay; xem `studio/references/ai-beat-tin-tuc/card.md`, demo `projects/_demo-ban-tin/build_scene.py`) |
+| Địa lý, chiến trận có địa điểm thật, công trình, dự án (ảnh vệ tinh + ảnh thật, không người que) | `ve-tinh` (cần mạng tới Esri và upload.wikimedia.org; xem `studio/references/ve-tinh-anh-that/card.md`) |
+Đạo diễn được chọn khác nếu hợp chủ đề hơn, nhưng phải ghi lý do vào `notes.md`. Nên xen kẽ phong cách giữa các video liền nhau để kênh không đơn điệu.
 
 ## Video bất động sản (`bds`)
 Người dùng gửi **tọa độ dự án** (lat, lon hoặc link Google Maps), **ảnh dự án** và thông tin. Không có tọa độ thật thì hỏi, không tự tìm rồi đoán: geocoder hay ra dự án khác trùng tên.
@@ -174,3 +177,7 @@ Mục tiêu: hiểu đúng ý người dùng **trước** khi viết, để kị
 - Vệ tinh: engine 2D `studio/engine/render.mjs` + `lib/geo.mjs`, `studio/tools/satmap.py`, `satgrid.py`, `commons.py`. Phim mẫu `projects/bach-dang-ve-tinh/`.
 - Thí nghiệm 3D: `studio/engine3d/render3d.mjs`. Phim mẫu `projects/lam-da-co-dai/`.
 - Chung: `tts.py`, `align.py`, `retime.py`, `estimate.py`, `tiktok.py` (tải mẫu khi học phong cách). `studio/lessons.md` (bài học).
+- Engine `studio/engine/`: `render.mjs`, `catalog.mjs`, `SCENE_FORMAT.md`. Video mẫu 9 phong cách: `studio/engine/examples/styles/`.
+- `studio/tools/`: `tts.py`, `align.py`, `retime.py` (đổi tốc độ giọng và co giãn cả scene theo), `cutout.py`, `clips.py` (tìm và tải video thật có giấy phép tự do từ Wikimedia Commons, NASA, Internet Archive, Pexels; chèn vào phim bằng phần tử `clip`, xem skill `phan-canh` mục "Video thật").
+- `studio/topics.md` (chủ đề), `studio/lessons.md` (bài học).
+- Phim mẫu: `projects/rua-va-tho/` (đầy đủ quy trình), `projects/bach-dang-938/`.
