@@ -19,3 +19,4 @@
 | [Quảng cáo sản phẩm 2.5D](quang-cao-25d/card.md) | `quang-cao-25d` (engine3d: sân khấu tối, đèn rọi, sản phẩm nổi, chữ số khổng lồ, voucher, nút CTA, nhạc tổng hợp theo phách) | Bán hàng, khuyến mãi, affiliate | Cắt nhanh theo nhạc ở đoạn quảng cáo | Đã làm · thiếu cảnh bung linh kiện |
 | [Chibi dẫn chuyện](chibi-dan-chuyen/card.md) | `chibi-dan-chuyen` (engine3d cảnh phẳng: nhân vật Bin SVG, cửa sổ app, thẻ ảnh, nhãn) | Mẹo, hướng dẫn, giới thiệu công cụ | Cảnh dài, đồ họa bật theo lời đọc | Đã làm · thiếu thanh tiến trình số chạy |
 | Slide "Stickman Video Director" (ảnh, đầu cuộc trò chuyện) | 10 phong cách A1–B4 của skill gốc | Đa thể loại | | Tham khảo cho các gói phong cách |
+| [Võ thuật nhiều lối đánh](vo-thuat/card.md) | mọi phong cách có cảnh đánh | Kiếm hiệp, kiếm Nhật, Thái Cực, Túy quyền, Hồng Kông, tu tiên | Tĩnh, bùng, tĩnh | Bài học cho `chi-dao-vo-thuat` · phần tu tiên chưa kiểm bằng phim thử |
