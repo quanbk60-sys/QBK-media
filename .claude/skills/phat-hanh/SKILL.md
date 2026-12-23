@@ -11,6 +11,7 @@ description: Chuẩn bị bộ đăng bài cho TikTok và YouTube Shorts từ vi
 ## Ảnh bìa (`output/thumbnail.png`, 1080×1920)
 Trích một khung hình đẹp nhất (nhân vật chính rõ mặt, hành động cao trào) bằng ffmpeg từ `final.mp4`, hoặc dùng khung hình đẹp nhất của họa sĩ trong `keys/` (anime). Thêm chữ lớn 2–4 từ nếu hợp (ffmpeg drawtext với font trong `studio/engine/fonts/`).
 Chữ trên ảnh bìa phải đọc được khi thu nhỏ: ≤4 từ, cỡ 160 trở lên, màu tương phản.
+Video phong cách `cat-dan`: dựng ảnh bìa theo mục 5 của skill `tai-lieu-cat-dan` (chủ thể halftone lớn, tối đa 2 khối chữ 3 chữ trên dải đỏ hoặc vàng, một vòng bút đỏ).
 
 ## `publish.md`
 1. **5 tiêu đề** (≤60 ký tự), mỗi cái một kiểu: câu hỏi, con số, nghịch lý, cảm xúc, thẳng thắn. **Không giật tít sai sự thật.**

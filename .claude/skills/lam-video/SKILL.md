@@ -1,6 +1,7 @@
 ---
 name: lam-video
 description: Đoàn phim QBK. Từ một yêu cầu, làm trọn video 9:16 hoặc 16:9 (TikTok, Reels, YouTube) theo các phong cách trong app (Storyboard · ảnh của bạn, Vệ tinh, Thí nghiệm 3D, BĐS...). Phong cách storyboard: người dùng tự tạo ảnh từng cảnh bên Gemini và gửi lên, đoàn phim chỉ dựng. Không gọi API Gemini tạo ảnh hay video. Gửi người dùng duyệt và sửa theo góp ý. Dùng khi người dùng nói "làm video", "/lam-video <chủ đề>", "làm video tiếp theo", hoặc gửi góp ý cho một video đã làm.
+description: Đoàn phim QBK. Từ một chủ đề, làm trọn video hoạt hình 9:16 (TikTok, YouTube Shorts) vẽ 100% bằng code với 12 gói phong cách, có giọng đọc tiếng Việt, phụ đề, âm thanh và bộ đăng bài, rồi gửi người dùng duyệt và sửa theo góp ý. Dùng khi người dùng nói "làm video", "/lam-video <chủ đề>", "làm video tiếp theo", hoặc gửi góp ý cho một video đã làm.
 ---
 
 # /lam-video: Nhà sản xuất điều phối đoàn phim (quy trình v3, 10/11/2026)
@@ -89,6 +90,7 @@ Phong cách `bds` (Giới thiệu bất động sản, người dùng gửi tọ
 | Mẹo hay, hướng dẫn từng bước, giới thiệu công cụ hoặc ứng dụng, kỹ năng | `chibi-dan-chuyen`: **dựng bằng `studio/engine3d/`** với `"style": "chibi-dan-chuyen"`, mọi shot có `"bg"` (cảnh phẳng, dựng nhanh). Nhân vật Bin (`presenter`) đứng dưới, đổi tư thế theo lời đọc; nội dung ở nửa trên (`window`, `card`, `chips`, `stepnum`). Phụ đề tối đa 4 từ mỗi cụm. Xem README mục "Chibi dẫn chuyện", thẻ `studio/references/chibi-dan-chuyen/card.md` |
 Phong cách `ty-phu` (Tỉ phú · ảnh thật; tỉ phú, doanh nhân, "thất bại → thành công"): biên kịch theo cấu trúc 5 nhịp trong `studio/references/ty-phu-anh-that/card.md`, đạo diễn dựng bằng engine 2D (`"style": "ty-phu"`, mục "Phong cách tỉ phú" trong SCENE_FORMAT.md). Chỉ ảnh và clip có giấy phép tự do, đúng sự kiện và đúng năm, ghi nguồn dưới ảnh (`studio/tools/commons.py`); khoảnh khắc không có ảnh tự do thì vẽ người que gắn chip "Minh họa". Đây là video tư liệu về người thật bằng ảnh thật có giấy phép, không tạo hình giả người thật.
 | Tin tức, công nghệ, kinh tế, giải thích sự kiện, tiểu sử doanh nhân | `ban-tin` (bản tin vẽ tay; xem `studio/references/ai-beat-tin-tuc/card.md`, demo `projects/_demo-ban-tin/build_scene.py`) |
+| Vụ án, bí ẩn có thật, lịch sử, tiền và quyền lực, thảm họa (phim tài liệu kiểu Vox, ảnh thật cắt dán, không người que) | `cat-dan`: **làm theo skill `tai-lieu-cat-dan`** (lời kể kiểu Fern, mỗi nhịp một shot, ảnh Wikimedia). Cần mạng tới upload.wikimedia.org; phim mẫu `projects/_demo-cat-dan/` |
 | Địa lý, chiến trận có địa điểm thật, công trình, dự án (ảnh vệ tinh + ảnh thật, không người que) | `ve-tinh` (cần mạng tới Esri và upload.wikimedia.org; xem `studio/references/ve-tinh-anh-that/card.md`) |
 Đạo diễn được chọn khác nếu hợp chủ đề hơn, nhưng phải ghi lý do vào `notes.md`. Nên xen kẽ phong cách giữa các video liền nhau để kênh không đơn điệu.
 

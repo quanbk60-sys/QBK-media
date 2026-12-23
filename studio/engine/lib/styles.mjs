@@ -3,7 +3,8 @@
 // Use in scene.json: "style": "bang-phan". List: node catalog.mjs
 import {COLORS, rng} from './math.mjs';
 import {paintTyPhuBg} from './typhu.mjs';
-import {paintPaper, paintProgress} from './news.mjs';
+import {paintPaper as paintNewsPaper, paintProgress} from './news.mjs';
+import {paintPaper} from './collage.mjs';
 
 export const STYLES = {
   'giay-muc':   { stroke: 'wobble', boil: true, transition: 'fade', hand: true,label: 'Giấy mực', genres: 'ngụ ngôn, lịch sử VN, kể chuyện', bg: '#F3EADB', deco: 'none', ink: '#2A2723', body: '#FFFFFF',
@@ -47,6 +48,9 @@ export const STYLES = {
   'ban-tin':    { stroke: 'sketch', drawMode: 'stroke', hand: false, transition: 'cut', label: 'Bản tin vẽ tay', genres: 'tin tức, công nghệ, kinh tế, giải thích sự kiện (nền giấy, icon nét mảnh, thẻ ảnh dán băng keo, phụ đề karaoke)', bg: '#F1EDE3', deco: 'paper-news', ink: '#1C1C1E', body: '#FFFFFF', lineScale: 0.9,
                  palette: {red: '#FC5636', navy: '#2464EC', gold: '#F0B429', green: '#3E9B5F', water: '#9DB7E8', waterDeep: '#2464EC', paper: '#F1EDE3', sky: '#DCE4F2'},
                  caption: {color: '#232326', stroke: '#F8F4EC'}, captionFont: '{size}px QBKCaption', captionKaraoke: '#F0553A', captionSize: 46, captionY: 1340, captionMaxWidth: 700, progress: true, titleFont: 'Hand'},
+  'cat-dan':   { stroke: 'clean', drawMode: 'pop', hand: false, transition: 'cut', label: 'Cắt dán tài liệu', genres: 'tài liệu, vụ án, bí ẩn, lịch sử, tiền và quyền lực, thảm họa (ảnh thật halftone cắt dán trên giấy báo, kiểu Vox)', bg: '#E6DCC6', deco: 'newsprint', ink: '#1B1916', body: '#EFE8D8', lineScale: 1.1,
+                 palette: {red: '#D7261E', gold: '#F2C230', navy: '#2B2B2B', green: '#6B6A5E', paper: '#E6DCC6', sky: '#D6C4A0'},
+                 captionBox: 'paper', captionFont: '{size}px QBKHead', caption: {color: '#1B1916', stroke: 'rgba(0,0,0,0)'}, titleFont: 'Sans'},
 };
 STYLES['ty-phu'] = { stroke: 'clean', drawMode: 'pop', hand: false, transition: 'cut', label: 'Tỉ phú · ảnh thật', genres: 'tỉ phú, doanh nhân, thất bại → thành công, thương vụ (ô ảnh/clip thật trên, tiêu đề cố định vàng, nền navy)', bg: '#1F3150', deco: 'typhu', ink: '#FFFFFF', body: '#1F3150', lineScale: 1.1,
   palette: {red: '#FF5A4E', navy: '#5B8BD9', gold: '#F5C842', green: '#4CC38A', paper: '#1F3150', sky: '#0B111C'},
@@ -76,7 +80,8 @@ export function paintBackground(ctx, st, W, H, frameNo) {
     case 'frame': ctx.lineWidth = 14; ctx.strokeStyle = '#B23A2E'; ctx.strokeRect(24, 24, W - 48, H - 48); ctx.lineWidth = 4; ctx.strokeStyle = '#3B2414'; ctx.strokeRect(46, 46, W - 92, H - 92);
       for (let i = 0; i < 900; i++) { ctx.fillStyle = `rgba(90,60,30,${(r() * 0.05).toFixed(3)})`; ctx.fillRect(r() * W, r() * H, 2, 2); } break;
     case 'typhu': paintTyPhuBg(ctx, W, H); break;
-    case 'paper-news': paintPaper(ctx, W, H); break;
+    case 'paper-news': paintNewsPaper(ctx, W, H); break;
+    case 'newsprint': paintPaper(ctx, W, H, 'newsprint', 1); break;
     case 'vignette': { const g = ctx.createRadialGradient(W / 2, H * 0.45, H * 0.2, W / 2, H * 0.45, H * 0.75); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.55)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); break; }
   }
 }
