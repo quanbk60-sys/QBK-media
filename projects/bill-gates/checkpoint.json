@@ -1,0 +1,63 @@
+{
+ "slug": "bill-gates",
+ "request": "zv9efpvbg74mm07q2avd",
+ "style": "ty-phu",
+ "stage": "Kiểm định",
+ "aspect": "9:16",
+ "platform": "tiktok",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "model": "gemini-3.8-flash-tts",
+  "tempo": 1.2,
+  "duration_s": 177.44,
+  "orig_s": 212.92,
+  "tempo_note": "ffmpeg atempo on narration-orig.wav (pitch preserved)"
+ },
+ "length": 179.7,
+ "duration": 179.7,
+ "output": "output/final.mp4",
+ "thumbnail": "output/thumb.jpg",
+ "app": "output/app.mp4 (12,7 MB)",
+ "title": "Cuộc đời Bill Gates: từ máy teletype ở trường học đến Microsoft",
+ "downloads": [
+  {
+   "label": "Cao",
+   "res": "1080p",
+   "mb": 12.7,
+   "file": "output/renditions/final-1080.mp4"
+  },
+  {
+   "label": "Vừa",
+   "res": "720p",
+   "mb": 8.5,
+   "file": "output/renditions/final-720.mp4"
+  },
+  {
+   "label": "Nhẹ",
+   "res": "480p",
+   "mb": 5.5,
+   "file": "output/renditions/final-480.mp4"
+  }
+ ],
+ "loudness": "-14.5 LUFS, -1.0 dBTP (app.mp4: -14.6 LUFS)",
+ "scenes": 34,
+ "photos": 25,
+ "photoScenes": 23,
+ "clips": 5,
+ "clipSources": 4,
+ "cards": 6,
+ "timeline": false,
+ "netWorth": {
+  "value": "≈ 121 tỉ USD, hạng 17",
+  "source": "Bloomberg Billionaires Index",
+  "date": "2026-11-18",
+  "crossCheck": "Forbes ≈ 121,2 tỉ USD, hạng 17 (11/2026)"
+ },
+ "qa": "ĐẠT",
+ "publish": "publish.json",
+ "report": "179,7 s kể chi tiết cuộc đời Bill Gates 1955 – nay: mở bằng máy tính Windows bạn bật mỗi ngày (1,4 tỉ thiết bị Windows 10/11 mỗi tháng), kết bằng câu hỏi nhân vật tiếp theo. 34 cảnh: 5 clip Bill Gates thật (Nhà Trắng 2016 PD; ITU 2015, Stanford 2018, Modi 2024 CC BY), 23 cảnh ảnh Commons (25 ảnh), 6 thẻ chữ Minh họa; không thang năm; giọng Bodi 1,2x; nhạc cinematic tự sáng tác; −14,5 LUFS. Tài sản ≈ 121 tỉ USD theo Bloomberg 18/11/2026.",
+ "scriptCheck": "34 câu, 34 dòng nguồn; móc Windows ở câu 1–2, dòng đời chi tiết câu 3–32, kết hỏi bình luận câu 34; tài sản theo Bloomberg 18/11/2026; không câu trích; vụ kiện và ly hôn nêu sự kiện có nguồn.",
+ "round": 1,
+ "master": "output/final.mp4 (70,7 MB, quá 15 MB: tải lên app bằng output/app.mp4)"
+}

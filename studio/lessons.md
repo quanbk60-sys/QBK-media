@@ -35,6 +35,13 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Diện tích tự đo trên vệ tinh phải ghi "≈ … m²*, đo ước tính". Km, phút ghi "ước tính OSRM". *(bds-can-tho)*
 - Người dùng gửi thêm ảnh hoặc video: làm theo skill `video-bds` (phân loại, dùng đúng cảnh, làm lại đúng cảnh đó). *(người dùng, 10/11/2026)*
 
+## Phong cách tỉ phú (`ty-phu`)
+- Video mẫu (TikTok 1,6 triệu lượt xem) dùng **ảnh báo chí, clip truyền hình, ảnh AI giả cảnh thật và ảnh sai năm**. QBK **không làm theo**: chỉ dùng ảnh và clip có giấy phép tự do, đúng sự kiện, đúng năm, có dòng ghi nguồn. Khoảnh khắc không có ảnh tự do thì vẽ bằng code và gắn nhãn "Minh họa". *(Học mẫu tỉ phú, 16/11/2026)*
+- Tài sản tỉ phú thay đổi từng ngày: luôn ghi "theo Forbes/Bloomberg, ngày …". Câu trích của nhân vật phải có nguồn gốc (phỏng vấn, sách, ngày); không có thì bỏ. *(Học mẫu tỉ phú)*
+- API Commons báo 429 thì `commons.py` tự đọc wikitext thô của trang File: (`index.php?action=raw`) để lấy tác giả, ngày, giấy phép. *(Học mẫu tỉ phú)*
+- Người dùng muốn **ảnh thật thay minh họa ở mọi chỗ có ảnh tự do**, kể cả khoảnh khắc thất bại (ảnh chụp webcast, ảnh tên lửa trên bệ đúng lần phóng, ghi rõ ngày chụp thật). Chỉ vẽ "Minh họa" khi thật sự không có ảnh. Video tỉ phú kể tới hiện tại dài khoảng 2 phút là được. *(Elon Musk 2008, vòng 1, 17/11/2026)*
+- upload.wikimedia.org hay báo 429 với ảnh gốc và cỡ thumbnail lạ: tải thumbnail cỡ chuẩn (960, 1280 px) bằng curl, nghỉ vài giây giữa các file. *(Elon Musk 2008 vòng 2)*
+
 ## Phong cách phải khác nhau thật (người dùng, 09/11/2026)
 - "Các phong cách giống hệt nhau, chỉ khác nền" là lỗi. Mỗi phong cách có ngữ pháp riêng (nét, cách tô, cách hiện hình, chuyển cảnh, phụ đề), xem SCENE_FORMAT.md, mục "Ngữ pháp phong cách". Đạo diễn còn phải đổi cả bố cục và nhịp cho hợp phong cách.
 - Học mẫu thì xem **từng khung của đoạn cần học** (trích dày, 2 khung mỗi giây) trước khi dựng, rồi dựng đúng trình tự cảnh, bảng màu và kiểu chữ của mẫu. Bản quảng cáo đầu dựng theo ấn tượng chung (sân khấu tông cam) nên bị chê "khác bản mẫu quá". *(Người dùng, 16/12/2026)*

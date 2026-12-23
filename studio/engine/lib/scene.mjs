@@ -12,6 +12,15 @@ import {getStyle, paintBackground, paintOverlay} from './styles.mjs';
 import {GEO_TYPES, validateGeo, drawGeo, sampleView, project, credit, preloadGeo, shade} from './geo.mjs';
 import {prepareBds} from './bds.mjs';
 import {GROUND_TYPES, preloadOverlays, preloadClips, prepareClips} from './tienich.mjs';
+import {TP_TYPES, validateTyPhu, drawTyPhu, preloadTyPhu, prepareTyPhu, paintHeadline} from './typhu.mjs';
+import {validateClip, prepareClip, drawClip, closeClips} from './clip.mjs';
+import {NEWS_TYPES, validateNews, drawNews, preloadNews, karaokeCaption} from './news.mjs';
+import {COLLAGE_TYPES, validateCollage, drawCollage, preloadCollage, collageSfx, paperCaption, tearTransition} from './collage.mjs';
+export {closeClips};
+
+// Vài tên phần tử trùng nhau giữa các gói phong cách (clip, counter, headline, timeline...): phong cách của phim quyết định gói nào vẽ.
+const own = (s, e) => { const k = pack(s); return k === 'phu' ? TP_TYPES.includes(e.type) || e.type === 'clip' : k === 'tin' ? NEWS_TYPES.includes(e.type) || e.type === 'clip' : k === 'dan' ? COLLAGE_TYPES.includes(e.type) || e.type === 'clip' : false; };
+const pack = s => /^bds/.test(s.style || '') || s.style === 've-tinh' ? 'dat' : s.style === 'ban-tin' ? 'tin' : s.style === 'cat-dan' ? 'dan' : 'phu';
 
 const ROOT = path.dirname(path.dirname(new URL(import.meta.url).pathname));
 GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/PatrickHand-Regular.ttf'), 'Hand');
@@ -19,6 +28,9 @@ GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/NotoSans.ttf'), 'Sans');
 GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/InterDisplay-Black.otf'), 'QBKBlack');
 GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/InterDisplay-ExtraBoldItalic.otf'), 'QBKItalic');
 GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/Inter-Bold.otf'), 'QBKBold');
+GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/Mali-Bold.ttf'), 'QBKCaption');
+GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/Oswald-Bold.ttf'), 'QBKHead');
+GlobalFonts.registerFromPath(path.join(ROOT, 'fonts/IBMPlexMono-Medium.ttf'), 'QBKType');
 
 export function loadScene(file) {
   const base = path.dirname(path.resolve(file));
@@ -32,10 +44,11 @@ export function loadScene(file) {
   s.styleDef = getStyle(s.style);
   // blurband layout: draw a 16:9 band; render.mjs places it in the middle of the 9:16 frame over a blurred enlarged copy
   if (s.styleDef.layout === 'blurband') { s.outHeight = s.height; s.height = Math.round(s.width * 9 / 16 / 2) * 2; }
-  s.captionStyle = {y: cap.y ?? (s.outHeight ? s.height - 62 : Math.round(s.height * 0.73)), size: cap.size ?? (s.outHeight ? 46 : 58), color: cap.color || '#2A2723', maxWidth: s.width - 120};
+  s.captionStyle = {y: cap.y ?? s.styleDef.captionY ?? (s.outHeight ? s.height - 62 : Math.round(s.height * 0.73)), size: cap.size ?? s.styleDef.captionSize ?? (s.outHeight ? 46 : 58), color: cap.color || '#2A2723', maxWidth: cap.maxWidth ?? s.styleDef.captionMaxWidth ?? s.width - 120};
   s.captionItems = items.map(c => ({start: c.start + lead, end: c.end + lead, text: c.text}));
   if (!s.duration) s.duration = Math.max(...s.shots.map(x => x.end), ...s.captionItems.map(c => c.end + 0.4), 1);
   validate(s);
+  collageSfx(s);
   return s;
 }
 
@@ -51,7 +64,11 @@ export function validate(s) {
       if (e.type === 'actor') { if (!s.cast[e.cast]) err(`${where}: unknown cast "${e.cast}"`); for (const k of e.acting || []) { if (k.pose && !POSES[k.pose]) err(`${where}: unknown pose "${k.pose}"`); if (k.expr && !EXPR[k.expr]) err(`${where}: unknown expr "${k.expr}"`); } }
       else if (e.type === 'prop') { if (!PROPS[e.name]) err(`${where}: unknown prop "${e.name}"`); }
       else if (e.type === 'text') { if (!e.text) err(`${where}: text required`); }
-      else if (validateGeo(s, e, where, err)) {}
+      else if (!own(s, e) && validateGeo(s, e, where, err)) {}
+      else if (pack(s) === 'phu' && validateTyPhu(s, e, where, err)) {}
+      else if (pack(s) === 'tin' && validateNews(s, e, where, err)) {}
+      else if (pack(s) === 'dan' && validateCollage(s, e, where, err)) {}
+      else if (pack(s) !== 'dat' && validateClip(s, e, where, err)) { e.y ??= e.full === true ? 960 : 820; }
       else if (e.type === 'image') { if (!fs.existsSync(path.join(s.base, e.path))) err(`${where}: missing image ${e.path}`); }
       else err(`${where}: unknown type "${e.type}"`);
     }
@@ -93,7 +110,7 @@ function transform(e, t) {
 const images = new Map();
 async function img(s, p) { const { loadImage } = await import('@napi-rs/canvas'); const f = path.join(s.base, p); if (!images.has(f)) images.set(f, await loadImage(f)); return images.get(f); }
 
-export async function preloadImages(s) { await preloadGeo(s); await preloadOverlays(s); await preloadClips(s); for (const sh of s.shots) for (const e of sh.elements || []) if (e.type === 'image') await img(s, e.path); }
+export async function preloadImages(s) { const k = pack(s); await preloadGeo(s); await preloadOverlays(s); if (k === 'dat') await preloadClips(s); if (k === 'phu') await preloadTyPhu(s); if (k === 'tin') await preloadNews(s); if (k === 'dan') await preloadCollage(s); for (const sh of s.shots) for (const e of sh.elements || []) if (e.type === 'image') await img(s, e.path); }
 
 function recordElement(s, e, t, sceneT) {
   const R = new Recorder(); const {x, y, sc, rot} = transform(e, t);
@@ -156,8 +173,15 @@ function tiltGround(ctx, s, sh, view, t, deg) {
 export function makeRenderer(s) {
   const cv = createCanvas(s.width, s.height), ctx = cv.getContext('2d');
   const events = []; let lastContact = new Map();
+  const shotAt = T => s.shots.find(x => T >= x.start && T < x.end) || s.shots.at(-1);
+  // async part of a frame: decode the video frames that clip elements show at time T (call before frame(T))
+  async function prepareNewClips(T) {
+    if (pack(s) === 'dat') return;
+    const sh = shotAt(T), t = T - sh.start;
+    for (const e of sh.elements || []) if (e.type === 'clip' && t >= (e.from ?? 0) && (e.to === undefined || t < e.to)) await prepareClip(s, e, t);
+  }
   function frame(T) {
-    const sh = s.shots.find(x => T >= x.start && T < x.end) || s.shots.at(-1);
+    const sh = shotAt(T);
     const t = T - sh.start;
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     const ST = s.styleDef, fno = Math.round(T * s.fps); ST._fno = fno;
@@ -172,10 +196,14 @@ export function makeRenderer(s) {
     if (tiltDeg > 0.5) tiltGround(ctx, s, sh, view, t, tiltDeg); // lớp mặt đất chiếu phối cảnh, đặt s._tilt cho phần tử đứng
     for (const [idx, e] of (sh.elements || []).entries()) {
       if (t < (e.from ?? 0) || (e.to !== undefined && t >= e.to)) continue;
+      if (pack(s) === 'phu' && TP_TYPES.includes(e.type)) { ctx.save(); drawTyPhu(ctx, e, t, s, sh.end - sh.start); ctx.restore(); continue; }
       if (s._tilt && GROUND_TYPES.has(e.type)) continue;
-      if (GEO_TYPES.includes(e.type)) { ctx.save(); drawGeo(ctx, e, t, s, view, sh.end - sh.start); ctx.restore(); continue; }
+      if (!own(s, e) && GEO_TYPES.includes(e.type)) { ctx.save(); drawGeo(ctx, e, t, s, view, sh.end - sh.start); ctx.restore(); continue; }
+      if (pack(s) === 'dan' && COLLAGE_TYPES.includes(e.type)) { ctx.save(); drawCollage(ctx, e, t, s); ctx.restore(); continue; }
       if (e.geo) { e._view = view; e._s = s; }
       if (e.draw && (ST.drawMode === 'pop' || ST.drawMode === 'fade') && !e._dm) { const at = e.draw.at ?? e.from ?? 0; e._dm = true; e.enter = e.enter || ST.drawMode; e.enterDur = e.enterDur || (ST.drawMode === 'pop' ? 0.45 : 0.7); e.from = Math.max(e.from ?? 0, at); delete e.draw; }
+      if (pack(s) === 'tin' && NEWS_TYPES.includes(e.type)) { drawNews(ctx, e, t, s); continue; }
+      if (e.type === 'clip') { drawClip(ctx, e, t, s, transform(e, t), sh.end - sh.start); continue; }
       if (e.type === 'image') {
         const im = images.get(path.join(s.base, e.path)); const {x, y, sc, rot, a} = transform(e, t); const w = (e.w || im.width) * sc, h = w * im.height / im.width;
         ctx.save(); ctx.globalAlpha = a; ctx.translate(x, y); ctx.rotate(rot); ctx.drawImage(im, -w / 2, -h / 2, w, h); ctx.restore(); continue;
@@ -198,7 +226,7 @@ export function makeRenderer(s) {
     s._tilt = null;
     if (pen) { const [px, py] = ctx.getTransform().transformPoint ? [ctx.getTransform().a * pen[0] + ctx.getTransform().e, ctx.getTransform().d * pen[1] + ctx.getTransform().f] : pen; drawHand(ctx, pen[0], pen[1], T, 1, py > s.captionStyle.y - 470); }
     ctx.setTransform(1, 0, 0, 1, 0, 0);
-    paintOverlay(ctx, ST, s.width, s.height, fno);
+    ST._progress = T / s.duration; paintOverlay(ctx, ST, s.width, s.height, fno);
     const cr = sh.credit ?? s.credit ?? (s._sat && sh.elements?.some(e => e.type === 'satmap' || e.type === 'globe') ? s._sat.credit : null); if (cr) credit(ctx, s, cr);
     // shot transition (style grammar): drawn over the first `td` seconds of every shot except the first
     const tr = sh.transition ?? ST.transition, td = sh.transitionDur ?? ST.transitionDur ?? 0.45;
@@ -210,12 +238,18 @@ export function makeRenderer(s) {
       else if (tr === 'scan') { const y = H * ease(k); ctx.fillStyle = bgc; ctx.fillRect(0, y, W, H - y); ctx.strokeStyle = ST.ink; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
       else if (tr === 'iris') { ctx.fillStyle = '#000'; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.arc(W / 2, H * 0.45, Math.hypot(W, H) * 0.6 * ease(k), 0, Math.PI * 2, true); ctx.fill('evenodd'); }
       else if (tr === 'page') { const x = W * (1 - ease(k)) * 1.3; ctx.fillStyle = bgc; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(W, 0); ctx.lineTo(W, H); ctx.lineTo(x - 260, H); ctx.closePath(); ctx.fill(); ctx.globalAlpha = 0.25; ctx.strokeStyle = '#000'; ctx.lineWidth = 18; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x - 260, H); ctx.stroke(); }
+      else if (tr === 'tear') { ctx.restore(); ctx.save(); tearTransition(ctx, s, k); }
       else if (tr === 'smudge') { const r = rng(fno); ctx.globalAlpha = 1 - k; ctx.fillStyle = bgc; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = (1 - k) * 0.5; ctx.fillStyle = ST.ink; for (let i = 0; i < 40; i++) ctx.fillRect(r() * W, r() * H, 80 + r() * 200, 3); }
       ctx.restore();
     }
+    // fixed headline (style ty-phu or any scene with "headline"): above transitions, under captions
+    const hl = sh.headline ?? s.headline; if (hl) paintHeadline(ctx, s, hl);
     // captions (screen space)
     const cue = s.captionItems.find(c => T >= c.start && T < c.end);
-    if (cue && ST.captionBox) { const st = s.captionStyle; const cy = ST.captionOnBar ? s.height - 190 : st.y, fs = ST.captionBox === 'intertitle' ? st.size * 0.9 : st.size;
+    if (cue && ST.captionKaraoke) { const st = s.captionStyle, k = (T - cue.start) / Math.max(0.2, (cue.end - cue.start) * 0.92);
+      karaokeCaption(ctx, cue.text, s.width / 2, st.y, k, {size: st.size, hi: ST.captionKaraoke, ink: s.captions?.color || ST.caption?.color, maxW: s.width - 80}); }
+    if (cue && ST.captionBox === 'paper') paperCaption(ctx, s, cue, s.captionStyle.size, s.captionStyle.y);
+    else if (cue && ST.captionBox) { const st = s.captionStyle; const cy = ST.captionOnBar ? s.height - 190 : st.y, fs = ST.captionBox === 'intertitle' ? st.size * 0.9 : st.size;
       ctx.font = ST.captionFont ? ST.captionFont.replace('{size}', fs) : `600 ${fs}px Sans`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       const tw = ctx.measureText(cue.text).width, bw = tw + fs * 1.1, bh = fs * 1.7; ctx.save(); ctx.translate(s.width / 2, cy);
       if (ST.captionBox === 'note') { ctx.rotate(((cue.start * 7) % 3 - 1) * 0.015); ctx.fillStyle = '#FFF2A8'; ctx.shadowColor = 'rgba(0,0,0,.18)'; ctx.shadowBlur = 8; ctx.shadowOffsetY = 4; ctx.fillRect(-bw / 2, -bh / 2, bw, bh); ctx.shadowBlur = 0; ctx.fillStyle = '#1F2A44'; }
@@ -226,22 +260,25 @@ export function makeRenderer(s) {
       ctx.fillText(shown, ST.captionTypewriter ? -tw / 2 + ctx.measureText(shown).width / 2 : 0, 2); ctx.restore(); }
     else
     if (cue) { const st = s.captionStyle; ctx.font = ST.captionFont ? ST.captionFont.replace('{size}', st.size) : `600 ${st.size}px Sans`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-      ctx.lineWidth = ST.captionStrokeW ?? 10; ctx.lineJoin = 'round'; ctx.strokeStyle = ST.caption?.stroke || 'rgba(243,234,219,.9)'; const cy = ST.captionOnBar ? s.height - 190 : st.y; const fill = (s.captions?.color) || ST.caption?.color || st.color;
+      // over a full-frame video clip: white text, dark outline (paper-coloured outline would glow on footage)
+      const onVideo = sh.elements?.some(e => e.type === 'clip' && e.full && t >= (e.from ?? 0) && (e.to === undefined || t < e.to));
+      ctx.lineWidth = ST.captionStrokeW ?? 10; ctx.lineJoin = 'round'; ctx.strokeStyle = onVideo ? 'rgba(10,10,10,.85)' : ST.caption?.stroke || 'rgba(243,234,219,.9)'; const cy = ST.captionOnBar ? s.height - 190 : st.y; const fill = (s.captions?.color) || (onVideo ? '#FFFFFF' : ST.caption?.color || st.color);
       if (ST.captionHighlight) { // word by word, the longest word (the keyword) in highlight colour
         const text = ST.captionWords ? cue.text.toUpperCase() : cue.text, words = text.split(' '), sp = ctx.measureText(' ').width;
         // keyword: a word written *like this* in the captions file, otherwise the longest non-filler word
         const STOP = new Set(['ĐƯỢC','THÌ','LÀ','VÀ','CỦA','NHỮNG','MỘT','CÁC','CHO','VỚI','NÀY','ĐÓ','KHI','ĐÃ','SẼ','ĐANG','RỒI','CŨNG','NHƯNG','MÀ','NÊN','VÌ','BẠN','NÓ','TA','RA','VÀO','LÊN','XUỐNG','HẲN','RẤT','CÒN','NHƯ','TỪ','TRONG','TRÊN','DƯỚI','ĐỂ','CÓ']);
         const bare = w => w.replace(/[^\p{L}\p{N}]/gu, '');
-        let key = words.findIndex(w => /^\*.*\*[.,!?:;]*$/.test(w));
+        const keys = new Set(words.map((w, i) => /^\*.*\*[.,!?:;]*$/.test(w) ? i : -1).filter(i => i >= 0)); // nhiều từ *…* liền nhau = cụm từ khóa
+        let key = keys.size ? [...keys][0] : -1;
         if (key < 0) key = words.reduce((k, w, i) => { const sc = x => STOP.has(bare(x)) ? 0 : bare(x).length; return sc(w) > sc(words[k]) ? i : k; }, 0);
         words.forEach((w, i) => { words[i] = w.replace(/\*/g, ''); });
         const ws = words.map(w => ctx.measureText(w).width);
         let x = s.width / 2 - (ws.reduce((a, b) => a + b, 0) + sp * (words.length - 1)) / 2; ctx.textAlign = 'left';
-        words.forEach((w, i) => { ctx.strokeText(w, x, cy); ctx.fillStyle = i === key && words.length > 1 ? ST.captionHighlight : fill; ctx.fillText(w, x, cy); x += ws[i] + sp; });
+        words.forEach((w, i) => { ctx.strokeText(w, x, cy); ctx.fillStyle = (i === key || keys.has(i)) && words.length > 1 ? ST.captionHighlight : fill; ctx.fillText(w, x, cy); x += ws[i] + sp; });
       } else { ctx.strokeText(cue.text, s.width / 2, cy); ctx.fillStyle = fill; ctx.fillText(cue.text, s.width / 2, cy); } }
     return {drawing};
   }
-  const prepare = async T => { await prepareBds(s, T); await prepareClips(s, T); };
+  const prepare = async T => { await prepareBds(s, T); if (pack(s) === 'dat') await prepareClips(s, T); await prepareTyPhu(s, T); await prepareNewClips(T); };
   return {cv, ctx, frame, prepare, events};
 }
 

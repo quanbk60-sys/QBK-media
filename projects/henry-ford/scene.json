@@ -1,0 +1,1379 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 146.6,
+ "textFollowsCamera": true,
+ "headline": "CUỘC ĐỜI *HENRY FORD*\nTỪ TRANG TRẠI ĐẾN *MODEL T*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.0,
+    "end": 6.27,
+    "text": "Ngày 30 tháng 7 năm 1863, Henry Ford chào đời ở một *trang* trại tại Michigan, nước Mỹ."
+   },
+   {
+    "start": 6.27,
+    "end": 10.41,
+    "text": "Năm 1879, mười sáu tuổi, ông rời nhà lên *Detroit* học nghề thợ máy."
+   },
+   {
+    "start": 10.41,
+    "end": 15.84,
+    "text": "Tháng 4 năm 1888, ông *cưới* Clara Bryant, con gái một nhà nông trong vùng."
+   },
+   {
+    "start": 15.84,
+    "end": 19.9,
+    "text": "Năm 1891, ông vào làm *kỹ* sư ở Edison Illuminating Company, công ty điện tại Detroit."
+   },
+   {
+    "start": 19.9,
+    "end": 26.68,
+    "text": "Năm 1893, ông lên kỹ sư trưởng; cùng năm, con trai duy nhất *Edsel* chào đời."
+   },
+   {
+    "start": 26.68,
+    "end": 31.48,
+    "text": "Ngoài giờ làm, ông tự *chế* một chiếc xe trong nhà kho sau căn nhà thuê ở phố Bagley."
+   },
+   {
+    "start": 31.48,
+    "end": 36.86,
+    "text": "Ngày 4 tháng 6 năm 1896, chiếc *Quadricycle* dùng bốn bánh xe đạp lần đầu chạy thử trên phố Detroit."
+   },
+   {
+    "start": 36.86,
+    "end": 42.44,
+    "text": "Tháng 8 năm 1899, ông cùng các nhà đầu tư lập *Detroit* Automobile Company."
+   },
+   {
+    "start": 42.44,
+    "end": 46.98,
+    "text": "Công ty làm ra khoảng hai *mươi* chiếc xe, rồi đầu năm 1901 thì ngừng hoạt động."
+   },
+   {
+    "start": 46.98,
+    "end": 52.52,
+    "text": "Tháng 11 năm 1901, ông lập Henry Ford Company, nhưng tháng 3 năm 1902 đã *rời* đi."
+   },
+   {
+    "start": 52.52,
+    "end": 54.9,
+    "text": "Công ty ấy sau đổi tên thành *Cadillac*."
+   },
+   {
+    "start": 54.9,
+    "end": 59.43,
+    "text": "Ngày 16 tháng 6 năm 1903, ở tuổi 39, ông lập *Ford* Motor Company."
+   },
+   {
+    "start": 59.43,
+    "end": 62.86,
+    "text": "Ngày 1 tháng 10 năm 1908, Model *T* ra đời."
+   },
+   {
+    "start": 62.86,
+    "end": 66.34,
+    "text": "Từ năm 1910, xe được làm tại nhà máy mới *Highland* Park."
+   },
+   {
+    "start": 66.34,
+    "end": 69.02,
+    "text": "Năm 1913, dây *chuyền* lắp ráp di động bắt đầu chạy ở đây."
+   },
+   {
+    "start": 69.02,
+    "end": 72.69,
+    "text": "Thời gian lắp một chiếc xe giảm từ hơn mười hai tiếng xuống chín mươi ba *phút*."
+   },
+   {
+    "start": 72.69,
+    "end": 78.74,
+    "text": "Ngày 5 tháng 1 năm 1914, công ty trả công nhân *năm* đô la một ngày, hơn gấp đôi mức cũ."
+   },
+   {
+    "start": 78.74,
+    "end": 82.1,
+    "text": "Năm 1917, ông bắt đầu xây khu nhà máy *River* Rouge ở Dearborn."
+   },
+   {
+    "start": 82.1,
+    "end": 88.01,
+    "text": "Năm 1919, con trai Edsel lên làm *chủ* tịch, và gia đình Ford mua lại toàn bộ cổ phần của các cổ đông khác."
+   },
+   {
+    "start": 88.01,
+    "end": 93.39,
+    "text": "Từ năm 1920, tờ báo Dearborn Independent của ông đăng loạt bài *bài* Do Thái."
+   },
+   {
+    "start": 93.39,
+    "end": 97.29,
+    "text": "Năm 1927, ông công khai *xin* lỗi, và cuối năm đó tờ báo đóng cửa."
+   },
+   {
+    "start": 97.29,
+    "end": 101.6,
+    "text": "Tháng 5 năm 1927, chiếc Model T thứ mười lăm *triệu* xuất xưởng, khép lại dòng xe này."
+   },
+   {
+    "start": 101.6,
+    "end": 108.04,
+    "text": "Tháng 12 năm 1927, Model *A* mới ra mắt; năm 1928, khu River Rouge hoàn thành."
+   },
+   {
+    "start": 108.04,
+    "end": 116.15,
+    "text": "Ông phản đối *công* đoàn. Ngày 26 tháng 5 năm 1937, lực lượng an ninh của Ford tấn công những người vận động công đoàn UAW ở River Rouge."
+   },
+   {
+    "start": 116.15,
+    "end": 122.9,
+    "text": "Sau cuộc đình công tháng 4 năm 1941, ngày 20 tháng 6, Ford ký *hợp* đồng đầu tiên với công đoàn UAW."
+   },
+   {
+    "start": 122.9,
+    "end": 128.52,
+    "text": "Tháng 5 năm 1943, Edsel *qua* đời; Henry, khi ấy 79 tuổi, trở lại ghế chủ tịch."
+   },
+   {
+    "start": 128.52,
+    "end": 132.83,
+    "text": "Tháng 9 năm 1945, ông trao ghế chủ tịch cho cháu nội Henry Ford *II*."
+   },
+   {
+    "start": 132.83,
+    "end": 138.85,
+    "text": "Ngày 7 tháng 4 năm 1947, Henry Ford *qua* đời tại dinh thự Fair Lane ở Dearborn, thọ 83 tuổi."
+   },
+   {
+    "start": 138.85,
+    "end": 144.2,
+    "text": "Chiếc Quadricycle năm 1896 của ông nay được *trưng* bày ở bảo tàng The Henry Ford tại Dearborn."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 6.47,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/the-triumph-of-an-idea-birthplace-of-henry-ford.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.2,
+     "credit": "Nơi Henry Ford chào đời, Dearborn (sách 1934) · R. H. Graves · PD"
+    },
+    {
+     "type": "chip",
+     "text": "30/7/1863",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 0,
+     "dur": 0.01
+    }
+   ]
+  },
+  {
+   "start": 6.47,
+   "end": 10.61,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/the-triumph-of-an-idea-henry-ford-as-a-youth.png",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.2,
+     "credit": "Henry Ford thời trẻ (sách 1934) · R. H. Graves · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1879 · 16 tuổi",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 10.61,
+   "end": 16.04,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-1888.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.25,
+     "credit": "Henry Ford, 1888 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "11/4/1888",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "CƯỚI CLARA BRYANT",
+      "size": 44
+     }
+    }
+   ]
+  },
+  {
+   "start": 16.04,
+   "end": 20.1,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "EDISON ILLUMINATING CO.",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Công ty điện · Detroit",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "1891 · KỸ SƯ",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "1891",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 20.1,
+   "end": 26.88,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/edsel-bryant-ford.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.15,
+     "credit": "Edsel Ford, 1921 · Frank Moore Studio (LOC) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1893",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Kỹ sư trưởng",
+     "x": 1040,
+     "y": 50,
+     "align": "right",
+     "bg": "dark",
+     "size": 30,
+     "from": 0.3
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 2.0,
+     "enter": "pop",
+     "params": {
+      "text": "EDSEL FORD (1893–1943)",
+      "size": 42
+     }
+    }
+   ]
+  },
+  {
+   "start": 26.88,
+   "end": 31.68,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/1896-ford-quadricycle-runabout-14454150721.jpg",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "kenburns": 1.2,
+     "credit": "Chiếc Quadricycle 1896 (ảnh bảo tàng 2014) · Sicnag · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "58 Bagley Avenue",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 31.68,
+   "end": 37.06,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/fordquadricycle.jpg",
+     "focus": [
+      0.45,
+      0.55
+     ],
+     "kenburns": 1.15,
+     "credit": "Henry Ford trên Quadricycle (ảnh khoảng 1910) · Spooner & Wells · PD"
+    },
+    {
+     "type": "chip",
+     "text": "4/6/1896",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 1,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 37.06,
+   "end": 42.64,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/detroit-automobile-company-delivery-truck-1900.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.1,
+     "credit": "Xe giao hàng Detroit Automobile Co., 1900 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "8/1899",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "DETROIT AUTOMOBILE CO.",
+      "size": 44
+     }
+    }
+   ]
+  },
+  {
+   "start": 42.64,
+   "end": 47.18,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/detroit-automobile-company-delivery-truck-1900.jpg",
+     "focus": [
+      0.55,
+      0.55
+     ],
+     "kenburns": 1.3,
+     "credit": "Xe giao hàng Detroit Automobile Co., 1900 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1/1901",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 20,
+     "prefix": "≈ ",
+     "suffix": " CHIẾC",
+     "label": "Detroit Automobile Company, 1899–1901",
+     "from": 0.2,
+     "dur": 2.0,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 47.18,
+   "end": 52.72,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "h",
+     "paths": [
+      {
+       "path": "photos/henry-ford-1902-full-cropped.jpg",
+       "focus": [
+        0.5,
+        0.1
+       ],
+       "credit": "Henry Ford, 1902 · khuyết danh · PD"
+      },
+      {
+       "path": "photos/henry-ford-and-barney-oldfield-with-old-999-1902.jpg",
+       "focus": [
+        0.72,
+        0.5
+       ],
+       "credit": "Ford (đứng) và xe đua 999, 1902 · khuyết danh · PD"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "11/1901 → 3/1902",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "HENRY FORD COMPANY",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 52.72,
+   "end": 55.1,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/1903-cadillac-model-a-01.jpg",
+     "focus": [
+      0.3,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Cadillac Model A 1903 (ảnh bảo tàng 2014) · James Case · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Cadillac · 1902",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 55.1,
+   "end": 59.63,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-model-a-10hp-1903.jpg",
+     "focus": [
+      0.45,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Ford Model A 1903 (ảnh 2013) · Charles01 · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "16/6/1903",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "FORD MOTOR COMPANY",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "39 tuổi",
+     "x": 540,
+     "y": 830,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 1.2
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 2,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 59.63,
+   "end": 63.06,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-model-t-advertisement.jpg",
+     "focus": [
+      0.5,
+      0.22
+     ],
+     "kenburns": 1.1,
+     "credit": "Quảng cáo Model T, tạp chí Life 10/1908 · The Henry Ford · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1/10/1908",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 3,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 63.06,
+   "end": 66.54,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-motor-company-detroit-michigan.jpg",
+     "focus": [
+      0.62,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Nhà máy Ford Highland Park, 1910–1920 · Detroit Publishing Co. · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Highland Park · 1910",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 66.54,
+   "end": 69.22,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/assembly-line-at-the-ford-motor-company-s-highland-park-plan.jpg",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Nhà máy Highland Park, 1913 · Library of Congress · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1913",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 4,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 69.22,
+   "end": 72.89,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-assembly-line-1913.jpg",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Dây chuyền lắp magneto, 1913 · NARA · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Hơn 12 giờ → 93 phút",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "counter",
+     "start": 720,
+     "value": 93,
+     "suffix": " PHÚT",
+     "label": "Lắp một chiếc xe · 1913–1914",
+     "from": 0.3,
+     "dur": 2.6,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 72.89,
+   "end": 78.94,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/change-of-work-shift-at-ford-motor-company.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.12,
+     "credit": "Đổi ca ở nhà máy Ford, thập niên 1910 · Detroit Publishing Co. · PD"
+    },
+    {
+     "type": "chip",
+     "text": "5/1/1914",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 5,
+     "suffix": " USD / NGÀY",
+     "label": "Hơn gấp đôi mức cũ (2,34 USD)",
+     "from": 1.0,
+     "dur": 1.0,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "start": 78.94,
+   "end": 82.3,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/river-rouge-postcard-crop.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Bưu thiếp River Rouge, khoảng 1930–1945 · Tichnor Brothers · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Khởi công 1917",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 82.3,
+   "end": 88.21,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "h",
+     "paths": [
+      {
+       "path": "photos/henry-ford-1919.jpg",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "credit": "Henry Ford, khoảng 1919 · Fred Hartsook · PD"
+      },
+      {
+       "path": "photos/edsel-bryant-ford.jpg",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "credit": "Edsel Ford, 1921 · Frank Moore Studio (LOC) · PD"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "1919",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "EDSEL LÀM CHỦ TỊCH",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Gia đình Ford nắm toàn bộ cổ phần",
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.4
+    }
+   ]
+  },
+  {
+   "start": 88.21,
+   "end": 93.59,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/dearborn-independent-1927-06-11-a.jpg",
+     "focus": [
+      0.5,
+      0.1
+     ],
+     "kenburns": 1.08,
+     "credit": "Bìa Dearborn Independent, 11/6/1927 · khuyết danh · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1920–1927",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 93.59,
+   "end": 97.49,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-2-9-27-lccn2016842846.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.15,
+     "credit": "Henry Ford, 9/2/1927 · National Photo Co. (LOC) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1927",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "CÔNG KHAI XIN LỖI",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Báo đóng cửa cuối 1927",
+     "x": 540,
+     "y": 1010,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 1.8
+    }
+   ]
+  },
+  {
+   "start": 97.49,
+   "end": 101.8,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/ford-model-t-serial-no-15-000-000-built-may-1927.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.12,
+     "credit": "Model T số 15.000.000, 5/1927 (ảnh 2017) · Jackdude101 · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "5/1927",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 15,
+     "suffix": " TRIỆU",
+     "label": "Chiếc Model T, 1908–1927",
+     "from": 0.6,
+     "dur": 1.4,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 101.8,
+   "end": 108.24,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "v",
+     "paths": [
+      {
+       "path": "photos/1928-ford-model-a-tudor-55-a.jpg",
+       "focus": [
+        0.5,
+        0.55
+       ],
+       "credit": "Ford Model A 1928 (ảnh 2018) · Vauxford · CC BY-SA 4.0"
+      },
+      {
+       "path": "photos/river-rouge-postcard-crop.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Bưu thiếp River Rouge, khoảng 1930–1945 · Tichnor Brothers · PD"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "12/1927",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "River Rouge · 1928",
+     "x": 40,
+     "y": 590,
+     "from": 3.0,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 5,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 108.24,
+   "end": 116.35,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/labor-strike-ford-motor-company-walter-reuther-fifth-from-th.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Người của UAW ở River Rouge, 26/5/1937 · James R. Kilpatrick (NARA) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "26/5/1937",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 116.35,
+   "end": 123.1,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-at-the-construction-site-for-the-willow-run-bombe.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.1,
+     "credit": "Henry Ford, 1941 · The Henry Ford · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "20/6/1941",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.5,
+     "enter": "pop",
+     "params": {
+      "text": "HỢP ĐỒNG ĐẦU TIÊN VỚI UAW",
+      "size": 40
+     }
+    }
+   ]
+  },
+  {
+   "start": 123.1,
+   "end": 128.72,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-et-son-fils-edsel-pacific-btv1b531952268.jpg",
+     "focus": [
+      0.55,
+      0.4
+     ],
+     "kenburns": 1.15,
+     "credit": "Henry Ford và Edsel, 1928 · Pacific & Atlantic (BnF) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "5/1943",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 128.72,
+   "end": 133.03,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/henry-ford-ii-yale-race-cropped.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.12,
+     "credit": "Henry Ford II, 1940 · Associated Press · PD"
+    },
+    {
+     "type": "chip",
+     "text": "9/1945",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "HENRY FORD II",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 133.03,
+   "end": 139.05,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/fair-lane.jpg",
+     "focus": [
+      0.62,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Dinh thự Fair Lane, Dearborn (ảnh 2024) · w_lemay · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "7/4/1947",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 6,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 139.05,
+   "end": 144.4,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/1896-ford-quadricycle-runabout-14454150721.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.15,
+     "credit": "Quadricycle 1896 ở bảo tàng The Henry Ford (ảnh 2014) · Sicnag · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "The Henry Ford · Dearborn",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 144.4,
+   "end": 146.6,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/first-and-ten-millionth-ford.jpg",
+     "focus": [
+      0.6,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Ford với Model T thứ 10 triệu và Quadricycle, 4/6/1924 · Detroit Publishing Co. · PD"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.0,
+     "enter": "pop",
+     "params": {
+      "text": "HENRY FORD · 1863–1947",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1863,
+      1896,
+      1903,
+      1908,
+      1913,
+      1927,
+      1947
+     ],
+     "labels": [
+      "sinh",
+      "xe đầu",
+      "Ford Co.",
+      "Model T",
+      "dây chuyền",
+      "Model A",
+      "mất"
+     ],
+     "at": 6,
+     "dur": 0.01
+    }
+   ]
+  }
+ ]
+}

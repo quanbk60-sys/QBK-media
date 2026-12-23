@@ -1,0 +1,45 @@
+{
+ "slug": "jensen-huang",
+ "request": "9r7r9cc2ad7ayfqmpnbf",
+ "style": "ty-phu",
+ "stage": "Kiểm định",
+ "aspect": "9:16",
+ "voice": "Bodi",
+ "tts": {
+  "tempo": 1.2,
+  "duration_s": 176.31,
+  "tempo_note": "ffmpeg atempo on narration-orig.wav (211,56 s gốc, pitch preserved)"
+ },
+ "length": 179.0,
+ "duration": 179.0,
+ "output": "output/final.mp4",
+ "thumbnail": "output/thumb.jpg",
+ "title": "Cuộc đời Jensen Huang: từ rửa bát ở Denny's đến NVIDIA",
+ "qa": "ĐẠT",
+ "publish": "publish.json",
+ "downloads": [
+  {
+   "label": "Cao",
+   "res": "1080p",
+   "mb": 13.6,
+   "file": "output/renditions/final-1080.mp4"
+  },
+  {
+   "label": "Vừa",
+   "res": "720p",
+   "mb": 10.7,
+   "file": "output/renditions/final-720.mp4"
+  },
+  {
+   "label": "Nhẹ",
+   "res": "480p",
+   "mb": 7.0,
+   "file": "output/renditions/final-480.mp4"
+  }
+ ],
+ "master": "output/final.mp4 (65 MB, quá 15 MB; bản tải lên app: renditions/final-1080.mp4 13,4 MB)",
+ "report": "157,7 s kể cuộc đời Jensen Huang 1963 → 12/11/2026 theo thời gian, giọng Bodi 1,2x dí dỏm, 23 ảnh Commons + 3 clip thật CC BY, 4 thẻ chữ Minh họa, nhạc tự sáng tác, −15,2 LUFS.",
+ "scriptCheck": "32 câu, 32 dòng nguồn; nguồn lệch dùng cách nói an toàn; không câu trích; tài sản một con số có ngày (Forbes 12/11/2026).",
+ "round": 1,
+ "upload": "output/final-app.mp4"
+}

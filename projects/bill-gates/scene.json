@@ -1,0 +1,1717 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 179.64,
+ "textFollowsCamera": true,
+ "headline": "CUỘC ĐỜI *BILL GATES*\nTỪ CẬU HỌC SINH ĐẾN *MICROSOFT*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.0,
+    "end": 5.6,
+    "text": "Mỗi ngày, bạn bật máy tính, thấy logo *Windows* hiện lên, rồi mở Word, Excel để bắt đầu làm việc."
+   },
+   {
+    "start": 5.6,
+    "end": 11.3,
+    "text": "Theo Microsoft, đầu năm 2022, Windows 10 và Windows 11 chạy trên hơn *1,4* tỉ thiết bị mỗi tháng."
+   },
+   {
+    "start": 11.3,
+    "end": 14.86,
+    "text": "Tất cả bắt đầu từ một cậu bé mê máy tính tên *Bill* Gates."
+   },
+   {
+    "start": 14.86,
+    "end": 18.57,
+    "text": "Ông sinh ngày 28 tháng 10 năm *1955* ở Seattle, bang Washington."
+   },
+   {
+    "start": 18.57,
+    "end": 27.99,
+    "text": "Năm 1968, ở trường tư Lakeside, cậu bé mười ba tuổi được ngồi trước chiếc máy *teletype* nối với máy tính, mua bằng tiền hội các bà mẹ bán đồ cũ."
+   },
+   {
+    "start": 27.99,
+    "end": 31.45,
+    "text": "Ở đó, ông cùng đàn anh *Paul* Allen và vài người bạn lập nhóm lập trình của trường."
+   },
+   {
+    "start": 31.45,
+    "end": 39.11,
+    "text": "Năm 1972, hai người lập *Traf-O-Data*, làm máy đọc số liệu đếm xe cho kỹ sư giao thông; công ty thất bại, nhưng là bài học đầu tiên."
+   },
+   {
+    "start": 39.11,
+    "end": 41.94,
+    "text": "Năm 1973, ông vào Đại học *Harvard*."
+   },
+   {
+    "start": 41.94,
+    "end": 48.25,
+    "text": "Số tháng 1 năm 1975 của tạp chí Popular Electronics đăng trang bìa máy tính *Altair* 8800."
+   },
+   {
+    "start": 48.25,
+    "end": 52.98,
+    "text": "Gates và Allen viết ngôn ngữ *BASIC* cho chiếc máy này và bán cho hãng MITS ở Albuquerque."
+   },
+   {
+    "start": 52.98,
+    "end": 58.99,
+    "text": "Ngày 4 tháng 4 năm 1975, hai người lập *Micro-Soft*, sau này là Microsoft, và ông bỏ học Harvard để theo công ty."
+   },
+   {
+    "start": 58.99,
+    "end": 64.33,
+    "text": "Ngày 1 tháng 1 năm 1979, công ty chuyển về *Bellevue*, sát quê nhà Seattle."
+   },
+   {
+    "start": 64.33,
+    "end": 68.7,
+    "text": "Năm 1980, *IBM* cần một hệ điều hành cho chiếc máy tính cá nhân đầu tiên của họ."
+   },
+   {
+    "start": 68.7,
+    "end": 74.72,
+    "text": "Microsoft mua lại 86-DOS của hãng Seattle Computer Products, đổi tên thành *MS-DOS*, cấp phép cho IBM, nhưng vẫn giữ quyền bán cho các hãng khác."
+   },
+   {
+    "start": 74.72,
+    "end": 81.78,
+    "text": "Ngày 12 tháng 8 năm 1981, máy *IBM* PC ra mắt, và các hãng làm máy tương thích sau đó đều mua giấy phép của Microsoft."
+   },
+   {
+    "start": 81.78,
+    "end": 88.72,
+    "text": "Ngày 20 tháng 11 năm 1985, *Windows* 1.0 lên kệ với giá 100 đô la."
+   },
+   {
+    "start": 88.72,
+    "end": 93.83,
+    "text": "Ngày 13 tháng 3 năm 1986, Microsoft lên sàn chứng khoán với giá *21* đô la một cổ phiếu."
+   },
+   {
+    "start": 93.83,
+    "end": 97.4,
+    "text": "Năm sau, ở tuổi *31*, ông trở thành tỉ phú trẻ nhất thời bấy giờ."
+   },
+   {
+    "start": 97.4,
+    "end": 101.88,
+    "text": "Năm 1994, ông cưới *Melinda* French, một nhân viên Microsoft, ở Hawaii."
+   },
+   {
+    "start": 101.88,
+    "end": 110.11,
+    "text": "Năm 1995, Forbes lần đầu xếp ông *giàu* nhất thế giới với 12,9 tỉ đô la; cùng năm, Windows 95 bán hơn một triệu bản chỉ trong bốn ngày."
+   },
+   {
+    "start": 110.11,
+    "end": 114.77,
+    "text": "Ngày 18 tháng 5 năm 1998, Bộ Tư pháp Mỹ kiện Microsoft vì hành vi *độc* quyền."
+   },
+   {
+    "start": 114.77,
+    "end": 118.97,
+    "text": "Tháng 1 năm 2000, ông nhường ghế giám đốc điều hành cho *Steve* Ballmer."
+   },
+   {
+    "start": 118.97,
+    "end": 124.77,
+    "text": "Tháng 6 năm đó, tòa ra lệnh *chia* đôi Microsoft, nhưng năm 2001 tòa phúc thẩm hủy lệnh này, và hai bên dàn xếp."
+   },
+   {
+    "start": 124.77,
+    "end": 129.64,
+    "text": "Cũng năm 2000, hai vợ chồng lập *Quỹ* Bill và Melinda Gates, dồn sức cho y tế toàn cầu."
+   },
+   {
+    "start": 129.64,
+    "end": 134.69,
+    "text": "Tháng 6 năm *2008*, ông thôi làm việc toàn thời gian ở Microsoft để lo cho quỹ."
+   },
+   {
+    "start": 134.69,
+    "end": 140.03,
+    "text": "Năm 2010, ông cùng vợ và Warren Buffett khởi xướng *Giving* Pledge, kêu gọi các tỉ phú cam kết cho đi phần lớn tài sản."
+   },
+   {
+    "start": 140.03,
+    "end": 145.01,
+    "text": "Ngày 22 tháng 11 năm 2016, Tổng thống Obama trao cho hai vợ chồng *Huân* chương Tự do của Tổng thống."
+   },
+   {
+    "start": 145.01,
+    "end": 148.9,
+    "text": "Năm 2018, người bạn *Paul* Allen qua đời vì ung thư, ở tuổi 65."
+   },
+   {
+    "start": 148.9,
+    "end": 151.99,
+    "text": "Tháng 3 năm 2020, ông rời *hội* đồng quản trị Microsoft."
+   },
+   {
+    "start": 151.99,
+    "end": 155.71,
+    "text": "Năm 2021, sau 27 năm chung sống, ông và Melinda *ly* hôn."
+   },
+   {
+    "start": 155.71,
+    "end": 162.74,
+    "text": "Ngày 8 tháng 5 năm 2025, ông tuyên bố sẽ cho đi gần như *toàn* bộ tài sản qua Quỹ Gates, và quỹ sẽ đóng cửa vào cuối năm 2045."
+   },
+   {
+    "start": 162.74,
+    "end": 169.04,
+    "text": "Theo Bloomberg ngày 18 tháng 11 năm 2026, tài sản của ông còn khoảng *121* tỉ đô la, đứng thứ 17 thế giới."
+   },
+   {
+    "start": 169.04,
+    "end": 174.57,
+    "text": "Lần tới khi bật máy tính, hãy nhớ: tất cả bắt đầu từ một chiếc máy *teletype* ở trường học năm 1968."
+   },
+   {
+    "start": 174.57,
+    "end": 177.44,
+    "text": "Bạn muốn video tiếp theo mình làm về nhân vật nào? Để lại dưới *bình* luận nhé."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 5.8,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/building92microsoft.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Tòa 92, trụ sở Microsoft, Redmond (ảnh 2016) · Coolcaesar · CC BY-SA 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.8,
+     "enter": "pop",
+     "params": {
+      "text": "WINDOWS · WORD · EXCEL",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 5.8,
+   "end": 11.5,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/itu-mid.mp4",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "seek": 0.0,
+     "credit": "Bill Gates nhận giải ITU 150, 5/2015 · ITU · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "2022",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 1.4,
+     "suffix": " TỈ",
+     "label": "Thiết bị chạy Windows 10/11 mỗi tháng",
+     "from": 1.6,
+     "dur": 1.6,
+     "size": 120,
+     "decimals": 1,
+     "prefix": "> "
+    }
+   ]
+  },
+  {
+   "start": 11.5,
+   "end": 15.06,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/stanford-close.mp4",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "seek": 0.0,
+     "credit": "Bill Gates tại Stanford, 2/12/2018 · Stanford Precourt Institute · CC BY 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "BILL GATES",
+      "size": 56,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 15.06,
+   "end": 18.77,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "28/10/1955",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Seattle · bang Washington",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "WILLIAM HENRY GATES III",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 18.77,
+   "end": 28.19,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "h",
+     "paths": [
+      {
+       "path": "photos/lakeside-school-seattle-upper-campus-red-square.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Trường Lakeside (ảnh 2020) · Ragesoss · CC BY-SA 4.0"
+      },
+      {
+       "path": "photos/teletype-model-33-48930224272.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Teletype 33 (ảnh 2019) · stiefkind · CC0"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "1968",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 2.0,
+     "enter": "pop",
+     "params": {
+      "text": "MÁY TELETYPE Ở TRƯỜNG LAKESIDE",
+      "size": 40,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Gates 13 tuổi",
+     "x": 540,
+     "y": 835,
+     "align": "center",
+     "bg": "gold",
+     "size": 28,
+     "from": 4.0
+    }
+   ]
+  },
+  {
+   "start": 28.19,
+   "end": 31.65,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/paul-allen-and-bill-gates-at-lakeside-school-in-1970.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Paul Allen (trái) và Bill Gates ở Lakeside, 1970 · Bruce Burgess · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1968 – 1970",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "PAUL ALLEN & BILL GATES",
+      "size": 44
+     }
+    }
+   ]
+  },
+  {
+   "start": 31.65,
+   "end": 39.31,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/traf-o-data-computer.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Máy Traf-O-Data (ảnh 2007) · Michael Holley · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1972",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "TRAF-O-DATA",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Thất bại · bài học đầu tiên",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 4.2
+    }
+   ]
+  },
+  {
+   "start": 39.31,
+   "end": 42.14,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2014-04-03-harvard-yard-cambridge-ma.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Harvard Yard (ảnh 2014) · Gunnar Klack · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "1973",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "ĐẠI HỌC HARVARD",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 42.14,
+   "end": 48.45,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/altair-8800-smithsonian-museum.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.18,
+     "credit": "Altair 8800, Bảo tàng Smithsonian (ảnh 2003) · Ed Uthman · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1/1975",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 2.6,
+     "enter": "pop",
+     "params": {
+      "text": "ALTAIR 8800",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 48.45,
+   "end": 53.18,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/altair-basic-sign.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.2,
+     "credit": "Mã nguồn Altair BASIC, 1975 (ảnh 2007) · Michael Holley · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1975",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.4,
+     "enter": "pop",
+     "params": {
+      "text": "ALTAIR BASIC → MITS",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 53.18,
+   "end": 59.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/micro-soft-altair-basic-interpreter-source-tape-1975-compute.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Băng giấy BASIC của Micro-soft, 1975 (ảnh 2013) · Michael Hicks · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "4/4/1975",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "MICRO-SOFT",
+      "size": 56,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Bỏ học Harvard",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 3.8
+    }
+   ]
+  },
+  {
+   "start": 59.19,
+   "end": 64.53,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "ALBUQUERQUE → BELLEVUE",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Microsoft về gần quê nhà Seattle",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "chip",
+     "text": "1/1/1979",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 64.53,
+   "end": 68.9,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/183-mnactec-terrassa-exposicio-l-enigma-de-l-ordinador-ibm-p.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "IBM PC 5150 (1981), bảo tàng MNACTEC (ảnh 2026) · Enric · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "1980",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "IBM CẦN HỆ ĐIỀU HÀNH",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 68.9,
+   "end": 74.92,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/86-dos-running-assembler-and-hex2bin-screenshot.png",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.08,
+     "credit": "Màn hình 86-DOS, bản 1981 (chạy giả lập) · Retron · PD"
+    },
+    {
+     "type": "chip",
+     "text": "1981",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "86-DOS → MS-DOS",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Giữ quyền bán cho hãng khác",
+     "x": 540,
+     "y": 980,
+     "align": "center",
+     "bg": "gold",
+     "size": 28,
+     "from": 3.8
+    }
+   ]
+  },
+  {
+   "start": 74.92,
+   "end": 81.98,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/192-mnactec-terrassa-exposicio-l-enigma-de-l-ordinador-l-uni.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Máy IBM PC và phần mềm Microsoft, bảo tàng MNACTEC (ảnh 2026) · Enric · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "12/8/1981",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "IBM PC RA MẮT",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Máy tương thích cũng mua giấy phép Microsoft",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 26,
+     "from": 3.6
+    }
+   ]
+  },
+  {
+   "start": 81.98,
+   "end": 88.92,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-with-tandy-2000-running-windows-1-0-1984.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates với bản thử Windows 1.0, 11/1984 · Tandy (quảng cáo Byte) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "20/11/1985",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 100,
+     "suffix": " USD",
+     "label": "Giá Windows 1.0",
+     "from": 2.8,
+     "dur": 1.2,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 88.92,
+   "end": 94.03,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "MICROSOFT LÊN SÀN",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Ngày 13/3/1986",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "chip",
+     "text": "13/3/1986",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 21,
+     "suffix": " USD",
+     "label": "Giá mỗi cổ phiếu khi IPO",
+     "from": 1.6,
+     "dur": 1.2,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 94.03,
+   "end": 97.6,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "TỈ PHÚ Ở TUỔI 31",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Trẻ nhất thời bấy giờ",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "chip",
+     "text": "1987",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 31,
+     "suffix": " TUỔI",
+     "label": "Tỉ phú trẻ nhất khi đó",
+     "from": 0.8,
+     "dur": 1.0,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 97.6,
+   "end": 102.08,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/remy-steinegger-world-economic-forum-melinda-french-gates-bi.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Melinda và Bill Gates, Davos (ảnh 30/1/2009) · Remy Steinegger / WEF · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1994",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "KẾT HÔN · HAWAII",
+      "size": 48,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 102.08,
+   "end": 110.31,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-world-economic-forum-annual-meeting-davos-1997.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates tại Davos, 1997 · World Economic Forum · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1995",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 12.9,
+     "suffix": " TỈ USD",
+     "label": "Forbes: người giàu nhất thế giới",
+     "from": 1.2,
+     "dur": 1.4,
+     "size": 110,
+     "decimals": 1
+    },
+    {
+     "type": "chip",
+     "text": "Windows 95: hơn 1 triệu bản trong 4 ngày",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "gold",
+     "size": 26,
+     "from": 5.0
+    }
+   ]
+  },
+  {
+   "start": 110.31,
+   "end": 114.97,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-united-states-v-microsoft.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates khai trong vụ kiện, 27/8/1998 · Bộ Tư pháp Mỹ · PD"
+    },
+    {
+     "type": "chip",
+     "text": "18/5/1998",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "MỸ KIỆN MICROSOFT ĐỘC QUYỀN",
+      "size": 42,
+      "fill": "#FF5A4E",
+      "color": "#FFFFFF",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 114.97,
+   "end": 119.17,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "h",
+     "paths": [
+      {
+       "path": "photos/bill-gates-cropped.jpg",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "credit": "Gates, 6/8/2001 · Demokratska Stranka · GFDL"
+      },
+      {
+       "path": "photos/ballmer-ponders-windows-7-3952644038.jpg",
+       "focus": [
+        0.8,
+        0.7
+       ],
+       "credit": "Ballmer (ảnh 2009) · S. Jurvetson · CC BY 2.0"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "1/2000",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "CEO MỚI: STEVE BALLMER",
+      "size": 44,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 119.17,
+   "end": 124.97,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "LỆNH CHIA ĐÔI MICROSOFT",
+      "size": 52,
+      "fill": "#FF5A4E",
+      "color": "#FFFFFF",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Tòa sơ thẩm · tháng 6/2000",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "2001: PHÚC THẨM HỦY LỆNH",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "2000 – 2001",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "chip",
+     "text": "Hai bên dàn xếp",
+     "x": 540,
+     "y": 850,
+     "align": "center",
+     "bg": "gold",
+     "size": 30,
+     "from": 3.8
+    }
+   ]
+  },
+  {
+   "start": 124.97,
+   "end": 129.84,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-melinda-gates-foundation-visitor-center-seattle-washing.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Quỹ Gates, Seattle (ảnh 2015) · Jacklee · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "2000",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "QUỸ BILL & MELINDA GATES",
+      "size": 44,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Y tế toàn cầu",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.8
+    }
+   ]
+  },
+  {
+   "start": 129.84,
+   "end": 134.89,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-world-economic-forum-annual-meeting-davos-2008.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.04,
+     "credit": "Bill Gates tại Davos, 24/1/2008 · Remy Steinegger / WEF · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "6/2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "RỜI TOÀN THỜI GIAN",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 134.89,
+   "end": 140.23,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-in-2010.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates, 22/4/2010 · Bộ Tài chính Mỹ · PD"
+    },
+    {
+     "type": "chip",
+     "text": "2010",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "GIVING PLEDGE",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Cùng Melinda Gates và Warren Buffett",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 26,
+     "from": 3.0
+    }
+   ]
+  },
+  {
+   "start": 140.23,
+   "end": 145.21,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/pmf-medal.mp4",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "seek": 0.0,
+     "credit": "Lễ trao Huân chương Tự do, 22/11/2016 · Nhà Trắng (Thư viện Obama) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "22/11/2016",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 2.4,
+     "enter": "pop",
+     "params": {
+      "text": "HUÂN CHƯƠNG TỰ DO",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 145.21,
+   "end": 149.1,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/paul-g-allen-cropped.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.1,
+     "credit": "Paul Allen · Miles Harris · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "15/10/2018",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "PAUL ALLEN · 1953 – 2018",
+      "size": 44
+     }
+    }
+   ]
+  },
+  {
+   "start": 149.1,
+   "end": 152.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-2020-01.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates, 14/9/2020 · The Times of India · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "3/2020",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "RỜI HĐQT MICROSOFT",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 152.19,
+   "end": 155.91,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "LY HÔN",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Sau 27 năm chung sống",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "chip",
+     "text": "2021",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 155.91,
+   "end": 162.94,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/bill-gates-at-the-european-commission-2025-p067383-987995-cr.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Bill Gates ở Brussels, 25/6/2025 · Bogdan Hoyaux / © EU (dùng lại, ghi nguồn)"
+    },
+    {
+     "type": "chip",
+     "text": "8/5/2025",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "CHO ĐI GẦN NHƯ TOÀN BỘ TÀI SẢN",
+      "size": 38,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Quỹ Gates đóng cửa: 31/12/2045",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "gold",
+     "size": 30,
+     "from": 4.4
+    }
+   ]
+  },
+  {
+   "start": 162.94,
+   "end": 169.24,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/visit-of-bill-gates-chair-of-the-gates-foundation-and-founde.jpg",
+     "focus": [
+      0.3,
+      0.0
+     ],
+     "kenburns": 1.06,
+     "credit": "Bill Gates ở Brussels, 21/10/2026 · Lukasz Kobus / © EU (dùng lại, ghi nguồn)"
+    },
+    {
+     "type": "chip",
+     "text": "Bloomberg · 18/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "counter",
+     "value": 121,
+     "suffix": " TỈ USD",
+     "label": "Theo Bloomberg, 18/11/2026 · hạng 17 thế giới",
+     "from": 2.0,
+     "dur": 1.6,
+     "size": 110,
+     "prefix": "≈ "
+    }
+   ]
+  },
+  {
+   "start": 169.24,
+   "end": 174.77,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/modi-garden.mp4",
+     "focus": [
+      0.3,
+      0.5
+     ],
+     "seek": 0.0,
+     "credit": "Bill Gates và Thủ tướng Modi, 29/3/2024 · Narendra Modi · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Từ 1968 đến hôm nay",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 174.77,
+   "end": 179.64,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/itu-close.mp4",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "seek": 0.0,
+     "credit": "Bill Gates nhận giải ITU 150, 5/2015 · ITU · CC BY 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "VIDEO TIẾP THEO LÀ AI?",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 965,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "ĐỂ LẠI DƯỚI BÌNH LUẬN",
+      "size": 44
+     }
+    }
+   ]
+  }
+ ]
+}

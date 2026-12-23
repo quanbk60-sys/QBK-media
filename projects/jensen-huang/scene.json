@@ -1,0 +1,1826 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 178.9,
+ "textFollowsCamera": true,
+ "headline": "CUỘC ĐỜI *JENSEN HUANG*\nTỪ RỬA BÁT ĐẾN *NVIDIA*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.0,
+    "end": 4.66,
+    "text": "Ngày 17 tháng 2 năm 1963, Jensen Huang chào đời ở Đài *Loan*."
+   },
+   {
+    "start": 4.66,
+    "end": 8.97,
+    "text": "Năm tuổi, cả nhà sang Thái Lan; chín tuổi, cậu cùng anh trai được gửi sang *Mỹ*."
+   },
+   {
+    "start": 8.97,
+    "end": 13.4,
+    "text": "Họ hàng tưởng chọn được trường nội trú xịn ở Kentucky, nào ngờ đó là trường cho thiếu niên *cá* biệt."
+   },
+   {
+    "start": 13.4,
+    "end": 18.53,
+    "text": "Việc đầu tiên của cậu ở Mỹ: *cọ* nhà vệ sinh mỗi ngày, bù lại học được bóng bàn."
+   },
+   {
+    "start": 18.53,
+    "end": 24.27,
+    "text": "Cậu dạy bạn cùng phòng đọc chữ, đổi lại được dạy tập tạ. Thương vụ đầu tiên, quá *sòng* phẳng."
+   },
+   {
+    "start": 24.27,
+    "end": 28.91,
+    "text": "Cả nhà đoàn tụ ở Oregon; mười lăm tuổi, cậu đi làm ở quán *Denny's*: rửa bát, dọn bàn, chạy bàn."
+   },
+   {
+    "start": 28.91,
+    "end": 33.74,
+    "text": "Năm 1978, cậu giành hạng *ba* đôi trẻ ở giải bóng bàn Mỹ Mở rộng."
+   },
+   {
+    "start": 33.74,
+    "end": 36.4,
+    "text": "Học vượt, cậu tốt nghiệp trung học năm mười *sáu* tuổi."
+   },
+   {
+    "start": 36.4,
+    "end": 40.35,
+    "text": "Ở Đại học bang Oregon, bạn cùng nhóm thí nghiệm Lori Mills sau này thành *vợ* ông."
+   },
+   {
+    "start": 40.35,
+    "end": 45.35,
+    "text": "Năm 1984 ra trường, ông thiết kế *chip* cho AMD, rồi LSI Logic."
+   },
+   {
+    "start": 45.35,
+    "end": 49.99,
+    "text": "Vừa làm vừa học buổi tối, năm 1992 ông lấy bằng thạc sĩ ở *Stanford*."
+   },
+   {
+    "start": 49.99,
+    "end": 56.84,
+    "text": "Năm 1993, ông cùng hai kỹ sư Chris Malachowsky và Curtis Priem bàn chuyện lập công ty ở đâu? Lại là một quán *Denny's*."
+   },
+   {
+    "start": 56.84,
+    "end": 61.87,
+    "text": "Ngày 5 tháng 4 năm 1993, *NVIDIA* ra đời; Jensen ba mươi tuổi, làm giám đốc điều hành."
+   },
+   {
+    "start": 61.87,
+    "end": 65.71,
+    "text": "Tên công ty lấy từ chữ Latin invidia, nghĩa là *ghen* tị. Tự tin chưa!"
+   },
+   {
+    "start": 65.71,
+    "end": 69.98,
+    "text": "Năm 1995, chip đầu tay NV1 đi khác số đông, và bán *ế*."
+   },
+   {
+    "start": 69.98,
+    "end": 74.19,
+    "text": "Công ty cắt giảm mạnh, có lúc chỉ còn tiền trả lương khoảng một *tháng*."
+   },
+   {
+    "start": 74.19,
+    "end": 79.55,
+    "text": "Dù hợp đồng chip cho máy chơi game đổ bể, *Sega* vẫn đầu tư năm triệu đô để NVIDIA sống tiếp."
+   },
+   {
+    "start": 79.55,
+    "end": 83.46,
+    "text": "Năm 1997, RIVA 128 bán khoảng một *triệu* chiếc trong bốn tháng."
+   },
+   {
+    "start": 83.46,
+    "end": 87.41,
+    "text": "Tháng 1 năm 1999, NVIDIA lên *sàn* với giá mười hai đô một cổ phiếu."
+   },
+   {
+    "start": 87.41,
+    "end": 93.28,
+    "text": "Tháng 10, GeForce 256 ra mắt, được quảng bá là *GPU* đầu tiên trên thế giới."
+   },
+   {
+    "start": 93.28,
+    "end": 99.5,
+    "text": "Năm 2006, NVIDIA công bố *CUDA*, để GPU không chỉ vẽ game mà còn làm toán cho nhà khoa học."
+   },
+   {
+    "start": 99.5,
+    "end": 105.62,
+    "text": "Năm 2012, mạng nơ-ron *AlexNet* chạy trên hai card GTX 580 thắng lớn ở cuộc thi nhận dạng ảnh ImageNet."
+   },
+   {
+    "start": 105.62,
+    "end": 109.8,
+    "text": "Năm 2016, Jensen tự tay mang chiếc DGX-1 đầu tiên đến OpenAI. Giám đốc kiêm luôn *giao* hàng."
+   },
+   {
+    "start": 109.8,
+    "end": 114.73,
+    "text": "Ngày 30 tháng 5 năm 2023, giá trị NVIDIA lần đầu chạm một *nghìn* tỷ đô."
+   },
+   {
+    "start": 114.73,
+    "end": 119.63,
+    "text": "Năm 2024, ông ra mắt chip *Blackwell*, nối tiếp H100."
+   },
+   {
+    "start": 119.63,
+    "end": 125.34,
+    "text": "Tháng 9 năm 2024 ở New York, ông dự cuộc gặp các lãnh đạo công nghệ với Thủ tướng Ấn Độ Narendra *Modi*."
+   },
+   {
+    "start": 125.34,
+    "end": 130.41,
+    "text": "Năm 2025, NVIDIA là công ty đầu tiên đạt bốn nghìn tỷ, rồi *năm* nghìn tỷ đô."
+   },
+   {
+    "start": 130.41,
+    "end": 136.19,
+    "text": "Áo khoác da đen thành đồng phục của ông; năm 2026, một chiếc được bán *đấu* giá 960 nghìn đô."
+   },
+   {
+    "start": 136.19,
+    "end": 141.26,
+    "text": "Đầu tháng 11 năm 2026, báo chí Mỹ đưa tin ông là mục tiêu của một chiến dịch *tình* báo nước ngoài."
+   },
+   {
+    "start": 141.26,
+    "end": 145.87,
+    "text": "Ngày 8 tháng 11, Jensen gửi *thư* cho nhân viên, thừa nhận đã không chung thủy với vợ và xin lỗi."
+   },
+   {
+    "start": 145.87,
+    "end": 151.93,
+    "text": "Cùng ngày, hội đồng quản trị mở cuộc *điều* tra độc lập, cho biết chưa thấy dấu hiệu bí mật quốc gia hay bí mật của NVIDIA bị lộ."
+   },
+   {
+    "start": 151.93,
+    "end": 161.33,
+    "text": "Ngày 11 tháng 11, báo Wall Street Journal dẫn *nguồn* tin cho biết ông có hai mối quan hệ ngoài hôn nhân, trong đó một người bị quan chức Mỹ nghi có liên hệ với tình báo Trung Quốc; NVIDIA không xác nhận."
+   },
+   {
+    "start": 161.33,
+    "end": 165.29,
+    "text": "Ngày 12 tháng 11, NVIDIA thông báo ông *từ* chức sau 33 năm, không nêu lý do."
+   },
+   {
+    "start": 165.29,
+    "end": 168.15,
+    "text": "Giám đốc tài chính Colette *Kress* tạm thời điều hành công ty."
+   },
+   {
+    "start": 168.15,
+    "end": 172.05,
+    "text": "Theo *Forbes*, cuối ngày hôm đó, tài sản của ông khoảng 143 tỷ đô."
+   },
+   {
+    "start": 172.05,
+    "end": 176.1,
+    "text": "Còn quán Denny's ở San Jose giờ có tấm *biển* ghi: NVIDIA ra đời ở đây."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.86,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jen-hsun-huang-headshot-15313247387.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.18,
+     "credit": "Jensen Huang, ảnh 2014 · NVIDIA Corporation · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "17/2/1963 · Đài Loan",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 0,
+     "dur": 0.01
+    }
+   ]
+  },
+  {
+   "start": 4.86,
+   "end": 9.17,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 300,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "1963 · ĐÀI LOAN",
+      "size": 52
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 520,
+     "from": 0.9,
+     "enter": "pop",
+     "params": {
+      "text": "≈ 5 TUỔI · THÁI LAN",
+      "size": 52
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 740,
+     "from": 2.0,
+     "enter": "pop",
+     "params": {
+      "text": "9 TUỔI · SANG MỸ",
+      "size": 56,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 9.17,
+   "end": 13.6,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/obi-sign-01.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Biển trường Oneida Baptist Institute (ảnh 2010) · Principal01 · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Kentucky · 1973",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "ONEIDA BAPTIST INSTITUTE",
+      "size": 40
+     }
+    }
+   ]
+  },
+  {
+   "start": 13.6,
+   "end": 18.73,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/obi-sign-01.jpg",
+     "focus": [
+      0.4,
+      0.45
+     ],
+     "kenburns": 1.35,
+     "credit": "Biển trường Oneida Baptist Institute (ảnh 2010) · Principal01 · PD"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "VIỆC ĐẦU TIÊN: CỌ NHÀ VỆ SINH",
+      "size": 40,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Bù lại: học được bóng bàn",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
+    }
+   ]
+  },
+  {
+   "start": 18.73,
+   "end": 24.47,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 360,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "JENSEN: DẠY ĐỌC CHỮ",
+      "size": 50
+     }
+    },
+    {
+     "type": "chip",
+     "text": "đổi lại",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 34,
+     "from": 0.8
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 640,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "BẠN: DẠY TẬP TẠ",
+      "size": 50
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 2.6,
+     "enter": "pop",
+     "params": {
+      "text": "THƯƠNG VỤ ĐẦU TIÊN",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 24.47,
+   "end": 29.11,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/denny-s-restaurant-sign-in-ontario-oregon.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.15,
+     "credit": "Một quán Denny's ở Oregon (ảnh 2024) · Rick Obst · CC BY 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Oregon · 15 tuổi",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "RỬA BÁT → DỌN BÀN → CHẠY BÀN",
+      "size": 38
+     }
+    }
+   ]
+  },
+  {
+   "start": 29.11,
+   "end": 33.94,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "GIẢI BÓNG BÀN MỸ MỞ RỘNG",
+      "size": 46
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Nội dung đôi trẻ · 1978",
+     "x": 540,
+     "y": 510,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "HẠNG 3",
+      "size": 96,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 33.94,
+   "end": 36.6,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/aloha-high-school.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Trường trung học Aloha, Oregon (ảnh 2009) · M.O. Stevens · PD"
+    },
+    {
+     "type": "chip",
+     "text": "16 tuổi · tốt nghiệp sớm",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 36.6,
+   "end": 40.55,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/kelley-engineering-center-oregon-state-university-corvallis-.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Đại học bang Oregon (ảnh 2019) · Gary Halvorson, Oregon State Archives · CC BY 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Đại học bang Oregon",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.4,
+     "enter": "pop",
+     "params": {
+      "text": "BẠN CÙNG NHÓM: LORI MILLS",
+      "size": 40
+     }
+    }
+   ]
+  },
+  {
+   "start": 40.55,
+   "end": 45.55,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/kelley-engineering-center-oregon-state-university-corvallis-.jpg",
+     "focus": [
+      0.35,
+      0.6
+     ],
+     "kenburns": 1.3,
+     "credit": "Đại học bang Oregon (ảnh 2019) · Gary Halvorson, Oregon State Archives · CC BY 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "1984 · kỹ sư điện",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.2,
+     "enter": "pop",
+     "params": {
+      "text": "AMD → LSI LOGIC",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 1,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 45.55,
+   "end": 50.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jen-hsun-huang-engineering-center-in-2016.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Tòa Jen-Hsun Huang, Đại học Stanford (ảnh 2016) · Frank Schulenburg · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "1992 · thạc sĩ Stanford",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 50.19,
+   "end": 57.04,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2484-berryessa-road.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Quán Denny's 2484 Berryessa Road, San Jose (ảnh 2023) · Coolcaesar · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "1993 · San Jose",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 3.6,
+     "enter": "pop",
+     "params": {
+      "text": "LẠI LÀ DENNY'S",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 57.04,
+   "end": 62.07,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidia-hq.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Trụ sở NVIDIA (ảnh 2005) · Kevin McCarthy · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "5/4/1993",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "NVIDIA RA ĐỜI",
+      "size": 54,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Jensen 30 tuổi · CEO",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 1.8
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 2,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 62.07,
+   "end": 65.91,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidiaheadquarters.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Trụ sở NVIDIA, Santa Clara (ảnh 2008) · Coolcaesar · CC BY-SA 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "INVIDIA = GHEN TỊ",
+      "size": 54,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 65.91,
+   "end": 70.18,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/diamond-edge-3d-3400.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Card Diamond Edge 3D dùng chip NV1 · Hyins · PD"
+    },
+    {
+     "type": "chip",
+     "text": "NV1 · 1995",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 2.6,
+     "enter": "pop",
+     "params": {
+      "text": "BÁN Ế",
+      "size": 60,
+      "fill": "#C0392B",
+      "color": "#FFFFFF"
+     }
+    }
+   ]
+  },
+  {
+   "start": 70.18,
+   "end": 74.39,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nv1-gpu-sgs-thomson-stg2000.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.2,
+     "credit": "Chip NV1 (STG2000) · Trio3D · CC BY-SA 3.0"
+    },
+    {
+     "type": "counter",
+     "value": 1,
+     "suffix": " THÁNG",
+     "label": "Tiền trả lương còn lại (khoảng)",
+     "from": 1.0,
+     "dur": 0.8,
+     "size": 104,
+     "prefix": "≈ ",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "start": 74.39,
+   "end": 79.75,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/dedge3d.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Card Diamond Edge 3D 2120 (NV1) · Swaaye · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Sega đầu tư",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 5,
+     "suffix": " TRIỆU USD",
+     "label": "Giúp NVIDIA sống tiếp",
+     "from": 1.6,
+     "dur": 1.4,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "start": 79.75,
+   "end": 83.66,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/graphics-card-diamond-viper-330-with-nvidia-riva-128-gpu.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Card Diamond Viper 330, chip RIVA 128 (1997) · Timothy Borkowski · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "RIVA 128 · 1997",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "counter",
+     "value": 1,
+     "suffix": " TRIỆU CHIẾC",
+     "label": "Trong khoảng 4 tháng",
+     "from": 1.2,
+     "dur": 1.0,
+     "size": 104,
+     "prefix": "≈ "
+    }
+   ]
+  },
+  {
+   "start": 83.66,
+   "end": 87.61,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 360,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "NVIDIA LÊN SÀN NASDAQ",
+      "size": 50
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 600,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "22/1/1999",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "counter",
+     "value": 12,
+     "suffix": " USD / CỔ PHIẾU",
+     "label": "Giá chào sàn",
+     "from": 1.4,
+     "dur": 1.0,
+     "size": 104
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 87.61,
+   "end": 93.48,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/visiontek-geforce-256.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Card VisionTek GeForce 256 DDR · Hyins · PD"
+    },
+    {
+     "type": "chip",
+     "text": "10/1999",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.4,
+     "enter": "pop",
+     "params": {
+      "text": "\"GPU ĐẦU TIÊN\"",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 3,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 93.48,
+   "end": 99.7,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidiamobilemediapress-jensenhuang.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.15,
+     "credit": "Jensen Huang, năm 2006 · Rico Shen · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "11/2006",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 845,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "CUDA",
+      "size": 64,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "GPU làm toán, không chỉ vẽ game",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.4
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 4,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 99.7,
+   "end": 105.82,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/evgageforcegtx580.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Card GeForce GTX 580 (cuối 2010) · TheStriker · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "2012 · ImageNet",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.4,
+     "enter": "pop",
+     "params": {
+      "text": "ALEXNET · 2 × GTX 580",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 105.82,
+   "end": 110.0,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jensen-huang-at-gtc-japan-20161005.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.15,
+     "credit": "Jensen Huang tại GTC Japan, 5/10/2016 · Masaru Kamikura · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "8/2016",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "DGX-1 → OPENAI",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "CEO kiêm giao hàng",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 3.2
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 5,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 110.0,
+   "end": 114.93,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/gh2023.mp4",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "seek": 0.0,
+     "speed": 1,
+     "kenburns": 1.04,
+     "credit": "Clip: bo mạch Grace Hopper có chữ ký Jensen, Computex 6/2023 · Charbax · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "30/5/2023",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 1000,
+     "suffix": " TỶ USD",
+     "label": "Giá trị NVIDIA lần đầu chạm mốc",
+     "from": 1.0,
+     "dur": 1.6,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "start": 114.93,
+   "end": 119.83,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidia-dgx-gb200.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.15,
+     "credit": "Tủ máy GB200 dùng chip Blackwell (ảnh 2025) · Pokiiri · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "3/2024 · Blackwell",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 119.83,
+   "end": 125.54,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/ny2024.mp4",
+     "focus": [
+      0.62,
+      0.4
+     ],
+     "seek": 0.0,
+     "speed": 1,
+     "kenburns": 1.02,
+     "credit": "Clip: Jensen Huang ở New York, 22/9/2024 · Narendra Modi (YouTube) · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "New York · 9/2024",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 125.54,
+   "end": 130.61,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/computex2025sq.mp4",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "seek": 0.0,
+     "speed": 0.6,
+     "kenburns": 1.06,
+     "credit": "Clip: Jensen Huang tại Computex, 5/2025 · kênh Nunjaengi · CC BY 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "2025",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 5000,
+     "suffix": " TỶ USD",
+     "label": "9/7/2025: 4.000 tỷ · 29/10/2025: 5.000 tỷ",
+     "from": 1.2,
+     "dur": 2.2,
+     "size": 104,
+     "start": 4000
+    }
+   ]
+  },
+  {
+   "start": 130.61,
+   "end": 136.39,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidia-ceo-jensen-huang-gestikuliert.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.15,
+     "credit": "Jensen Huang, CES 5/1/2017 · Maurizio Pesce · CC BY 2.0"
+    },
+    {
+     "type": "counter",
+     "value": 960000,
+     "suffix": " USD",
+     "label": "Một chiếc áo khoác của ông · Sotheby's, 7/2026",
+     "from": 2.6,
+     "dur": 1.6,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "start": 136.39,
+   "end": 141.46,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jensen-huang-at-gtc-japan-20161005.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang tại GTC Japan, 5/10/2016 · Masaru Kamikura · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Đầu 11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "THEO BÁO CHÍ MỸ",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Mục tiêu của tình báo nước ngoài",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
+    }
+   ]
+  },
+  {
+   "start": 141.46,
+   "end": 146.07,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidia-ceo-jensen-huang-gestikuliert.jpg",
+     "focus": [
+      0.35,
+      0.3
+     ],
+     "kenburns": 1.2,
+     "credit": "Jensen Huang, CES 5/1/2017 · Maurizio Pesce · CC BY 2.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "8/11 · THƯ GỬI NHÂN VIÊN",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Thừa nhận không chung thủy, xin lỗi",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.2
+    }
+   ]
+  },
+  {
+   "start": 146.07,
+   "end": 152.13,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jen-hsun-huang-headshot-15313247387.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang, ảnh 2014 · NVIDIA Corporation · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "8/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "HĐQT ĐIỀU TRA ĐỘC LẬP",
+      "size": 44
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Chưa thấy dấu hiệu lộ bí mật",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 3.0
+    }
+   ]
+  },
+  {
+   "start": 152.13,
+   "end": 161.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nvidiamobilemediapress-jensenhuang.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang, năm 2006 · Rico Shen · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "11/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "THEO WSJ · NVIDIA KHÔNG XÁC NHẬN",
+      "size": 38
+     }
+    },
+    {
+     "type": "chip",
+     "text": "WSJ dẫn nguồn tin, chưa được xác nhận",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.4
+    }
+   ]
+  },
+  {
+   "start": 161.53,
+   "end": 165.49,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/jensen-huang-cropped-2024.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.08,
+     "credit": "Jensen Huang, 13/5/2024 · Peter Dasilva (EU) · CC BY 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "12/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "TỪ CHỨC SAU 33 NĂM",
+      "size": 46
+     }
+    },
+    {
+     "type": "chip",
+     "text": "NVIDIA không nêu lý do",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.0
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 6,
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "start": 165.49,
+   "end": 168.35,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/colette-kress-1.png",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.1,
+     "credit": "Colette Kress, 2017 (ảnh từ video) · SiliconANGLE theCUBE · CC BY 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "COLETTE KRESS · CEO TẠM THỜI",
+      "size": 40
+     }
+    }
+   ]
+  },
+  {
+   "start": 168.35,
+   "end": 172.25,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/p20250430jb-0891.jpg",
+     "focus": [
+      0.45,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Jensen Huang phát biểu tại Nhà Trắng, 30/4/2025 · The White House · PD"
+    },
+    {
+     "type": "counter",
+     "value": 143,
+     "suffix": " TỶ USD",
+     "label": "Theo Forbes, cuối ngày 12/11/2026 (khoảng)",
+     "from": 1.0,
+     "dur": 1.2,
+     "size": 104,
+     "prefix": "≈ "
+    }
+   ]
+  },
+  {
+   "start": 172.25,
+   "end": 176.3,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2484-berryessa-road.jpg",
+     "focus": [
+      0.6,
+      0.55
+     ],
+     "kenburns": 1.3,
+     "credit": "Quán Denny's 2484 Berryessa Road, San Jose (ảnh 2023) · Coolcaesar · CC BY-SA 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 1.4,
+     "enter": "pop",
+     "params": {
+      "text": "NƠI NVIDIA RA ĐỜI",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Biển gắn tháng 9/2023",
+     "x": 540,
+     "y": 965,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 2.4
+    }
+   ]
+  },
+  {
+   "start": 176.3,
+   "end": 178.9,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/11-09-53319959776.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.1,
+     "credit": "Jensen Huang tại lễ trao giải Lý Quốc Đỉnh, Đài Bắc, 9/11/2023 · Phủ Tổng thống Đài Loan · CC BY 2.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.0,
+     "enter": "pop",
+     "params": {
+      "text": "JENSEN HUANG · NVIDIA 1993–2026",
+      "size": 44,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1963,
+      1984,
+      1993,
+      1999,
+      2006,
+      2016,
+      2026
+     ],
+     "labels": [
+      "sinh",
+      "tốt nghiệp",
+      "NVIDIA",
+      "lên sàn",
+      "CUDA",
+      "DGX-1",
+      "từ chức"
+     ],
+     "at": 6,
+     "dur": 0.01
+    }
+   ]
+  }
+ ]
+}

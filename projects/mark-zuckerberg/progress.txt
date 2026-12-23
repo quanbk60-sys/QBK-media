@@ -1,0 +1,16 @@
+2026-11-17T14:36:33Z | Kịch bản | Nhận việc video Mark Zuckerberg (ty-phu, có clip), đọc mẫu henry-ford, bắt đầu tìm nguồn và clip.
+2026-11-17T14:59:14Z | Kịch bản | Xong kịch bản 32 câu theo cuộc đời (móc lướt Facebook, kết hỏi nhân vật tiếp theo), đang lồng tiếng.
+2026-11-17T15:03:38Z | Giọng | Giọng Bodi xong (197,9 s gốc, tăng 1,2 lần còn 164,9 s), đã căn 29 câu phụ đề.
+2026-11-17T15:03:38Z | Dựng | Đã cắt 5 clip thật phạm vi công cộng (Nhà Trắng 2011, 2016) từ Commons, đang tải ảnh.
+2026-11-17T15:09:47Z | Dựng | Đã tải 20 ảnh Commons (CC0, PD, CC BY, CC BY-SA) và dựng scene 29 cảnh (5 clip, không có thang năm); bắt đầu render.
+2026-11-17T15:10:41Z | Dựng | Render khoảng 25% (ước tính theo thời gian).
+2026-11-17T15:11:31Z | Dựng | Render khoảng 50% (ước tính theo thời gian).
+2026-11-17T15:12:21Z | Dựng | Render khoảng 75% (ước tính theo thời gian).
+2026-11-17T15:12:56Z | Dựng | Render xong bản thô (100%), đang trộn nhạc.
+2026-11-17T15:14:40Z | Dựng | Soi khung thấy cảnh cổ phiếu 2022 ảnh mờ nhạt, đổi ảnh và render lại.
+2026-11-17T15:15:30Z | Dựng | Render khoảng 25% (ước tính theo thời gian).
+2026-11-17T15:16:20Z | Dựng | Render khoảng 50% (ước tính theo thời gian).
+2026-11-17T15:17:10Z | Dựng | Render khoảng 75% (ước tính theo thời gian).
+2026-11-17T15:17:25Z | Dựng | Render xong bản thô (100%), đang trộn nhạc.
+2026-11-17T15:18:34Z | Kiểm định | Đã dựng xong final.mp4 167,2 s, −14,3 LUFS; bắt đầu soi khung hình.
+2026-11-17T15:21:35Z | Kiểm định | Kiểm định ĐẠT (không có thang năm, 5 clip, credit hiện, phụ đề khớp lời, −14,3 LUFS); đã có 3 bản tải về, app.mp4 11,9 MB, publish.md/json. Xong video.

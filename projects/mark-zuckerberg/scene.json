@@ -1,0 +1,1365 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 167.11,
+ "textFollowsCamera": true,
+ "headline": "CUỘC ĐỜI *MARK ZUCKERBERG*\nTỪ KÝ TÚC XÁ ĐẾN *META*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "items": [
+   {
+    "start": 0.21,
+    "end": 4.29,
+    "text": "Mỗi ngày, bạn mở *Facebook*, lướt bảng tin, thả tim, xem video, nhắn tin cho bạn bè."
+   },
+   {
+    "start": 4.29,
+    "end": 14.13,
+    "text": "Và bạn không hề một mình: tháng 9 năm 2026, trung bình mỗi ngày có *3,64* tỉ người dùng ít nhất một ứng dụng của Meta."
+   },
+   {
+    "start": 14.13,
+    "end": 17.81,
+    "text": "Tất cả bắt đầu từ một cậu sinh viên mười chín tuổi tên *Mark* Zuckerberg."
+   },
+   {
+    "start": 17.81,
+    "end": 24.35,
+    "text": "Ông sinh ngày 14 tháng 5 năm *1984* ở White Plains, bang New York; bố là nha sĩ, mẹ là bác sĩ tâm thần."
+   },
+   {
+    "start": 24.35,
+    "end": 27.15,
+    "text": "Năm 2002, ông vào Đại học *Harvard*."
+   },
+   {
+    "start": 27.15,
+    "end": 33.52,
+    "text": "Tháng 10 năm 2003, ông viết *Facemash*, trang web so ảnh sinh viên; nhà trường cho đóng chỉ sau vài ngày."
+   },
+   {
+    "start": 33.52,
+    "end": 40.81,
+    "text": "Ngày 4 tháng 2 năm 2004, từ phòng ký túc xá ở Kirkland House, ông ra mắt *TheFacebook*, ban đầu chỉ dành cho sinh viên Harvard."
+   },
+   {
+    "start": 40.81,
+    "end": 43.95,
+    "text": "Chỉ trong một tháng, hơn một *nửa* sinh viên đại học của Harvard đã có trang cá nhân."
+   },
+   {
+    "start": 43.95,
+    "end": 50.36,
+    "text": "Mùa hè năm đó, nhóm chuyển tới *Palo* Alto, nhận 500 nghìn đô la từ Peter Thiel, và ông bỏ học Harvard."
+   },
+   {
+    "start": 50.36,
+    "end": 55.93,
+    "text": "Năm 2006, Yahoo ngỏ ý mua Facebook với giá khoảng một tỉ đô la, nhưng ông *từ* chối."
+   },
+   {
+    "start": 55.93,
+    "end": 61.82,
+    "text": "Tháng 9 năm 2006, Facebook ra mắt *Bảng* tin, rồi mở cửa cho mọi người từ mười ba tuổi có địa chỉ email."
+   },
+   {
+    "start": 61.82,
+    "end": 68.41,
+    "text": "Năm 2008, ông dàn xếp vụ kiện với nhóm sáng lập ConnectU, có anh em nhà Winklevoss, bằng *65* triệu đô la."
+   },
+   {
+    "start": 68.41,
+    "end": 71.51,
+    "text": "Năm 2010, tạp chí *Time* chọn ông là Nhân vật của năm."
+   },
+   {
+    "start": 71.51,
+    "end": 77.15,
+    "text": "Ngày 20 tháng 4 năm 2011, Tổng thống *Obama* tới trụ sở Facebook ở Palo Alto, cùng ông trả lời câu hỏi của người dùng."
+   },
+   {
+    "start": 77.15,
+    "end": 81.95,
+    "text": "Tháng 4 năm 2012, Facebook mua *Instagram* với giá khoảng một tỉ đô la."
+   },
+   {
+    "start": 81.95,
+    "end": 87.99,
+    "text": "Ngày 18 tháng 5 năm 2012, Facebook lên sàn *Nasdaq* với giá 38 đô la một cổ phiếu, định giá 104 tỉ đô la."
+   },
+   {
+    "start": 87.99,
+    "end": 92.35,
+    "text": "Ngày hôm sau, ông bất ngờ tổ chức đám cưới với *Priscilla* Chan, người yêu từ thời Harvard."
+   },
+   {
+    "start": 92.35,
+    "end": 98.65,
+    "text": "Năm 2014, Facebook mua *WhatsApp* với giá 19 tỉ đô la, rồi mua Oculus với giá 2 tỉ đô la."
+   },
+   {
+    "start": 98.65,
+    "end": 107.3,
+    "text": "Ngày 1 tháng 12 năm 2015, hai vợ chồng cam kết dành *99%* cổ phần Facebook của mình, khi đó trị giá khoảng 45 tỉ đô la, cho Sáng kiến Chan Zuckerberg."
+   },
+   {
+    "start": 107.3,
+    "end": 112.99,
+    "text": "Tháng 6 năm 2016, ông ngồi cùng Tổng thống Obama trong buổi thảo luận với các doanh nhân trẻ tại Đại học *Stanford*."
+   },
+   {
+    "start": 112.99,
+    "end": 119.96,
+    "text": "Ngày 25 tháng 5 năm 2017, ông trở lại Harvard đọc diễn văn lễ tốt nghiệp và nhận bằng tiến sĩ *danh* dự, mười ba năm sau khi bỏ học."
+   },
+   {
+    "start": 119.96,
+    "end": 126.75,
+    "text": "Năm 2018, vụ Cambridge Analytica nổ ra: dữ liệu của tới *87* triệu người dùng bị thu thập mà họ không hề đồng ý."
+   },
+   {
+    "start": 126.75,
+    "end": 131.86,
+    "text": "Ngày 10 và 11 tháng 4 năm 2018, ông lần đầu ra *điều* trần trước Quốc hội Mỹ và xin lỗi."
+   },
+   {
+    "start": 131.86,
+    "end": 137.09,
+    "text": "Tháng 7 năm 2019, Ủy ban Thương mại Liên bang Mỹ phạt Facebook *5* tỉ đô la vì vi phạm quyền riêng tư."
+   },
+   {
+    "start": 137.09,
+    "end": 142.18,
+    "text": "Ngày 28 tháng 10 năm 2021, công ty đổi tên thành *Meta*, đặt cược vào vũ trụ ảo."
+   },
+   {
+    "start": 142.18,
+    "end": 148.84,
+    "text": "Ngày 3 tháng 2 năm 2022, cổ phiếu Meta mất *26%* chỉ trong một phiên, xóa hơn 230 tỉ đô la giá trị."
+   },
+   {
+    "start": 148.84,
+    "end": 156.74,
+    "text": "Hôm nay ông vẫn điều hành Meta; theo Forbes ngày 13 tháng 11 năm 2026, tài sản của ông khoảng *217* tỉ đô la, giàu thứ năm thế giới."
+   },
+   {
+    "start": 156.74,
+    "end": 161.59,
+    "text": "Lần tới khi lướt Facebook, hãy nhớ: tất cả bắt đầu từ một phòng *ký* túc xá năm 2004."
+   },
+   {
+    "start": 161.59,
+    "end": 164.91,
+    "text": "Bạn muốn video tiếp theo mình làm về nhân vật nào? Để lại dưới *bình* luận nhé."
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.49,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/townhall-logo-a.mp4",
+     "focus": [
+      0.66,
+      0.4
+     ],
+     "seek": 0.0,
+     "credit": "Buổi hỏi đáp tại Facebook, 20/4/2011 · Nhà Trắng · PD"
+    }
+   ]
+  },
+  {
+   "start": 4.49,
+   "end": 14.33,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/townhall-crowd.mp4",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "seek": 0.0,
+     "credit": "Trụ sở Facebook, 20/4/2011 · Nhà Trắng · PD"
+    },
+    {
+     "type": "chip",
+     "text": "9/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 3.64,
+     "suffix": " TỈ",
+     "label": "Người dùng ứng dụng Meta mỗi ngày",
+     "from": 1.4,
+     "dur": 1.8,
+     "size": 120,
+     "decimals": 2
+    }
+   ]
+  },
+  {
+   "start": 14.33,
+   "end": 18.01,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/markzuckerberg.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.15,
+     "credit": "Mark Zuckerberg, 23/11/2005 · Elaine Chan & Priscilla Chan · CC BY 2.5"
+    },
+    {
+     "type": "chip",
+     "text": "2005",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "MARK ZUCKERBERG",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 18.01,
+   "end": 24.55,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "14/5/1984",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "White Plains · New York",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "BỐ NHA SĨ · MẸ BÁC SĨ TÂM THẦN",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 24.55,
+   "end": 27.35,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2014-04-03-harvard-yard-cambridge-ma.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Harvard Yard (ảnh 2014) · Gunnar Klack · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "2002",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "ĐẠI HỌC HARVARD",
+      "size": 46
+     }
+    }
+   ]
+  },
+  {
+   "start": 27.35,
+   "end": 33.72,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "FACEMASH",
+      "size": 52,
+      "fill": "#FF5A4E",
+      "color": "#FFFFFF",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Trang web so ảnh sinh viên",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "ĐÓNG SAU VÀI NGÀY",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "10/2003",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 33.72,
+   "end": 41.01,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/kirkland-house.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.15,
+     "credit": "Kirkland House, Harvard (ảnh 2013) · Bostonian13 · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "4/2/2004",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "THEFACEBOOK",
+      "size": 56,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 41.01,
+   "end": 44.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/autumn-days-in-harvard-yard-4092139642.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "kenburns": 1.15,
+     "credit": "Harvard Yard (ảnh 2009) · Tim Sackton · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "3/2004",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 50,
+     "suffix": "%",
+     "label": "Sinh viên đại học Harvard · sau 1 tháng",
+     "from": 0.3,
+     "dur": 1.4,
+     "size": 110,
+     "prefix": "> "
+    }
+   ]
+  },
+  {
+   "start": 44.15,
+   "end": 50.56,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/facebook-headquarters-building.jpg",
+     "focus": [
+      0.45,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Văn phòng Facebook, Palo Alto (ảnh 2009) · Coolcaesar · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Hè 2004",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 500,
+     "suffix": " NGHÌN USD",
+     "label": "Peter Thiel đầu tư",
+     "from": 1.6,
+     "dur": 1.4,
+     "size": 110
+    },
+    {
+     "type": "chip",
+     "text": "Palo Alto · California",
+     "x": 540,
+     "y": 960,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 0.4
+    }
+   ]
+  },
+  {
+   "start": 50.56,
+   "end": 56.13,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-513645424.jpg",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "kenburns": 1.15,
+     "credit": "Zuckerberg tại f8, 24/5/2007 · Morgan Sherwood · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2006",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 0.8,
+     "enter": "pop",
+     "params": {
+      "text": "YAHOO: ≈ 1 TỈ USD",
+      "size": 46
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 960,
+     "from": 3.4,
+     "enter": "pop",
+     "params": {
+      "text": "TỪ CHỐI",
+      "size": 50,
+      "fill": "#FF5A4E",
+      "color": "#FFFFFF",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 56.13,
+   "end": 62.02,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "NEWS FEED · BẢNG TIN",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Facebook, tháng 9/2006",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "MỞ CHO MỌI NGƯỜI TỪ 13 TUỔI",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "9/2006",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 62.02,
+   "end": 68.61,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-f8-keynote-2696181147.jpg",
+     "focus": [
+      0.55,
+      0.55
+     ],
+     "kenburns": 1.12,
+     "credit": "Zuckerberg tại f8, 23/7/2008 · Brian Solis · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2008",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 65,
+     "suffix": " TRIỆU USD",
+     "label": "Dàn xếp vụ kiện ConnectU",
+     "from": 2.6,
+     "dur": 1.4,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 68.61,
+   "end": 71.71,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/facebook-press-conference-1.jpg",
+     "focus": [
+      0.15,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Zuckerberg họp báo, 15/11/2010 · Robert Scoble · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2010",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 0.6,
+     "enter": "pop",
+     "params": {
+      "text": "TIME · NHÂN VẬT CỦA NĂM",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 71.71,
+   "end": 77.35,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/townhall-close.mp4",
+     "focus": [
+      0.47,
+      0.5
+     ],
+     "seek": 0.0,
+     "credit": "Obama và Zuckerberg, Palo Alto, 20/4/2011 · Nhà Trắng · PD"
+    },
+    {
+     "type": "chip",
+     "text": "20/4/2011",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 77.35,
+   "end": 82.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-techcrunch-2012.jpg",
+     "focus": [
+      0.42,
+      0.4
+     ],
+     "kenburns": 1.15,
+     "credit": "Zuckerberg tại TechCrunch Disrupt, 11/9/2012 · TechCrunch · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "4/2012",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 1,
+     "suffix": " TỈ USD",
+     "label": "Facebook mua Instagram",
+     "from": 1.0,
+     "dur": 0.8,
+     "size": 110,
+     "prefix": "≈ "
+    }
+   ]
+  },
+  {
+   "start": 82.15,
+   "end": 88.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/facebook-on-nasdaq.jpg",
+     "focus": [
+      0.6,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Bảng điện chào Facebook lên Nasdaq, 17/5/2012 · ProducerMatthew · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "18/5/2012",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 104,
+     "suffix": " TỈ USD",
+     "label": "Định giá khi lên sàn · 38 USD/cổ phiếu",
+     "from": 2.2,
+     "dur": 1.6,
+     "size": 110
+    }
+   ]
+  },
+  {
+   "start": 88.19,
+   "end": 92.55,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-in-prague-2013.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Priscilla Chan và Mark Zuckerberg, Praha, 23/5/2013 · Lukasz Porwol · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "19/5/2012",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 940,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "KẾT HÔN",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 92.55,
+   "end": 98.85,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-mobile-world-congress-day-1-tech-eu-83-12751.jpg",
+     "focus": [
+      0.35,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Zuckerberg tại MWC Barcelona, 24/2/2014 · Dan Taylor / Tech.eu · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2014",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 19,
+     "suffix": " TỈ USD",
+     "label": "Mua WhatsApp",
+     "from": 0.9,
+     "dur": 1.4,
+     "size": 110
+    },
+    {
+     "type": "chip",
+     "text": "Oculus: 2 tỉ USD",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "gold",
+     "size": 30,
+     "from": 3.6
+    }
+   ]
+  },
+  {
+   "start": 98.85,
+   "end": 107.5,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-on-stage-at-facebook-s-f8-developers-confere.jpg",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "kenburns": 1.35,
+     "credit": "Zuckerberg tại F8, 25/3/2015 · Maurizio Pesce · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "1/12/2015",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 99,
+     "suffix": "%",
+     "label": "Cổ phần Facebook cam kết cho CZI",
+     "from": 1.4,
+     "dur": 1.4,
+     "size": 110
+    },
+    {
+     "type": "chip",
+     "text": "Khi đó ≈ 45 tỉ USD",
+     "x": 540,
+     "y": 990,
+     "align": "center",
+     "bg": "dark",
+     "size": 28,
+     "from": 4.4
+    }
+   ]
+  },
+  {
+   "start": 107.5,
+   "end": 113.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/ges-pan.mp4",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "seek": 0.0,
+     "credit": "GES 2016, Stanford, 24/6/2016 · Nhà Trắng · PD"
+    },
+    {
+     "type": "chip",
+     "text": "24/6/2016",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    }
+   ]
+  },
+  {
+   "start": 113.19,
+   "end": 120.16,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "h",
+     "paths": [
+      {
+       "path": "photos/facebook-f8-2017-san-jose-mark-zuckerberg-33740309650.jpg",
+       "focus": [
+        0.5,
+        0.3
+       ],
+       "credit": "Zuckerberg tại F8, 18/4/2017 · Anthony Quintano · CC BY 2.0"
+      },
+      {
+       "path": "photos/2014-04-03-harvard-yard-cambridge-ma.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Harvard Yard (ảnh 2014) · Gunnar Klack · CC BY-SA 4.0"
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "25/5/2017",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 930,
+     "from": 2.4,
+     "enter": "pop",
+     "params": {
+      "text": "TIẾN SĨ LUẬT DANH DỰ",
+      "size": 46,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 120.16,
+   "end": 126.95,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/cambridge-analytica-facebook-27162719108.jpg",
+     "focus": [
+      0.55,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Cambridge Analytica + Facebook (ảnh 12/2018) · Book Catalog · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "2018",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 87,
+     "suffix": " TRIỆU",
+     "label": "Người dùng bị thu thập dữ liệu (tối đa)",
+     "from": 2.4,
+     "dur": 1.4,
+     "size": 110,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "start": 126.95,
+   "end": 132.06,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "ĐIỀU TRẦN",
+      "size": 52,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Quốc hội Mỹ · lần đầu",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 720,
+     "from": 1.0,
+     "enter": "pop",
+     "params": {
+      "text": "THƯỢNG VIỆN 10/4 · HẠ VIỆN 11/4",
+      "size": 54
+     }
+    },
+    {
+     "type": "chip",
+     "text": "4/2018",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    }
+   ]
+  },
+  {
+   "start": 132.06,
+   "end": 137.29,
+   "elements": [
+    {
+     "type": "panel",
+     "bg": "#0B111C"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 380,
+     "from": 0.1,
+     "enter": "pop",
+     "params": {
+      "text": "FTC PHẠT FACEBOOK",
+      "size": 52,
+      "fill": "#FF5A4E",
+      "color": "#FFFFFF",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Ủy ban Thương mại Liên bang Mỹ",
+     "x": 540,
+     "y": 500,
+     "align": "center",
+     "bg": "dark",
+     "size": 32,
+     "from": 0.5
+    },
+    {
+     "type": "chip",
+     "text": "7/2019",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "bg": "dark",
+     "align": "right",
+     "x": 1040,
+     "y": 50,
+     "size": 26
+    },
+    {
+     "type": "counter",
+     "value": 5,
+     "suffix": " TỈ USD",
+     "label": "Vi phạm quyền riêng tư",
+     "from": 0.8,
+     "dur": 1.0,
+     "size": 110,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "start": 137.29,
+   "end": 142.38,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/meta-headquarters-sign.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Biển Meta, 1 Hacker Way (ảnh 5/2022) · Nokia621 · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "28/10/2021",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 950,
+     "from": 1.6,
+     "enter": "pop",
+     "params": {
+      "text": "FACEBOOK → META",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    }
+   ]
+  },
+  {
+   "start": 142.38,
+   "end": 149.04,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/meta-headquarters-sign.jpg",
+     "focus": [
+      0.3,
+      0.75
+     ],
+     "kenburns": 1.3,
+     "credit": "Biển Meta, 1 Hacker Way (ảnh 5/2022) · Nokia621 · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "3/2/2022",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 30
+    },
+    {
+     "type": "counter",
+     "value": 26,
+     "suffix": "%",
+     "label": "Một phiên · mất hơn 230 tỉ USD giá trị",
+     "from": 1.4,
+     "dur": 1.2,
+     "size": 110,
+     "prefix": "−",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "start": 149.04,
+   "end": 156.94,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/p20260929dt-1655-55561811540-cropped.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.12,
+     "credit": "Zuckerberg tại Nhà Trắng, 29/9/2026 · Daniel Torok (Nhà Trắng) · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Forbes · 13/11/2026",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    },
+    {
+     "type": "counter",
+     "value": 217,
+     "suffix": " TỈ USD",
+     "label": "Theo Forbes, 13/11/2026 · giàu thứ 5 thế giới",
+     "from": 2.2,
+     "dur": 1.6,
+     "size": 110,
+     "prefix": "≈ "
+    }
+   ]
+  },
+  {
+   "start": 156.94,
+   "end": 161.79,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "clips/townhall-logo-b.mp4",
+     "focus": [
+      0.66,
+      0.4
+     ],
+     "seek": 0.0,
+     "credit": "Buổi hỏi đáp tại Facebook, 20/4/2011 · Nhà Trắng · PD"
+    },
+    {
+     "type": "chip",
+     "text": "Từ 2004 đến hôm nay",
+     "x": 40,
+     "y": 50,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 28
+    }
+   ]
+  },
+  {
+   "start": 161.79,
+   "end": 167.11,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/mark-zuckerberg-2025.jpg",
+     "focus": [
+      0.5,
+      0.3
+     ],
+     "kenburns": 1.1,
+     "credit": "Mark Zuckerberg, 23/9/2025 · Jeff Sainlar (Meta) · CC BY-SA 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 860,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "VIDEO TIẾP THEO LÀ AI?",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 965,
+     "from": 1.8,
+     "enter": "pop",
+     "params": {
+      "text": "ĐỂ LẠI DƯỚI BÌNH LUẬN",
+      "size": 44
+     }
+    }
+   ]
+  }
+ ]
+}

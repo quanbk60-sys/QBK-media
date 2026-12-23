@@ -19,7 +19,8 @@ node render.mjs ../../projects/<slug>/scene.json              # cả phim → ou
 | UI TikTok/Shorts | > 1550, x > 960 | Để trống (mô tả, nút bấm che) |
 
 ## Phong cách (`style`)
-`"style": "giay-muc"` (mặc định) | `bang-phan` | `ban-ve` | `so-tay` | `pop` | `dan-gian` | `phim-cam` | `phac-thao` | `ban-do-toi` | `ve-tinh` (ảnh vệ tinh thật + ảnh thật, xem mục cuối) | `bds-tien-ich` (bất động sản: vệ tinh nghiêng 3D, ghim kim loại có icon, đường neon, khối 3D lô đất; mục "Phong cách BĐS") | `bds` (giới thiệu bất động sản: vệ tinh nghiêng 3D theo `view.tilt`, tuyến đường, ảnh dự án, cảnh quay cầm tay; mục "Phong cách BĐS (`bds`)") | `thi-nghiem` (khung 16:9 giữa màn trên nền mờ, chữ 2–3 từ có từ khóa vàng; khung vẽ 1080×608, render tự ghép 1080×1920; từ khóa chọn bằng `*từ*` trong phụ đề; thẻ `studio/references/thi-nghiem-co/card.md`).
+`"style": "giay-muc"` (mặc định) | `bang-phan` | `ban-ve` | `so-tay` | `pop` | `dan-gian` | `phim-cam` | `phac-thao` | `ban-do-toi` | `ve-tinh` (ảnh vệ tinh thật + ảnh thật, xem mục cuối) | `bds-tien-ich` (bất động sản: vệ tinh nghiêng 3D, ghim kim loại có icon, đường neon, khối 3D lô đất; mục "Phong cách BĐS") | `bds` (giới thiệu bất động sản: vệ tinh nghiêng 3D theo `view.tilt`, tuyến đường, ảnh dự án, cảnh quay cầm tay; mục "Phong cách BĐS (`bds`)") | `thi-nghiem` (khung 16:9 giữa màn trên nền mờ, chữ 2–3 từ có từ khóa vàng; khung vẽ 1080×608, render tự ghép 1080×1920; từ khóa chọn bằng `*từ*` trong phụ đề; thẻ `studio/references/thi-nghiem-co/card.md`) | `ty-phu` (ô ảnh/clip thật phía trên, tiêu đề cố định có từ khóa vàng, nền navy; xem mục "Phong cách tỉ phú").
+`"style": "giay-muc"` (mặc định) | `bang-phan` | `ban-ve` | `so-tay` | `pop` | `dan-gian` | `phim-cam` | `phac-thao` | `ban-do-toi` | `ve-tinh` (ảnh vệ tinh thật + ảnh thật, xem mục cuối) | `thi-nghiem` (khung 16:9 giữa màn trên nền mờ, chữ 2–3 từ có từ khóa vàng; khung vẽ 1080×608, render tự ghép 1080×1920; từ khóa chọn bằng `*từ*` trong phụ đề; thẻ `studio/references/thi-nghiem-co/card.md`). | `cat-dan` (phim tài liệu cắt dán giấy kiểu Vox: ảnh thật halftone, giấy báo, dấu mộc, dây đỏ; xem mục "Phong cách cắt dán").
 
 Phong cách tự đổi nền, màu mực, màu thân nhân vật, bảng màu tên (`red`, `navy`…), độ dày nét, kiểu chữ tiêu đề, phụ đề và bộ lọc màu (đen trắng, sepia). Không cần đổi gì trong nhân vật hay đạo cụ. Định nghĩa nằm trong `lib/styles.mjs`; thêm phong cách mới thì thêm một mục vào `STYLES`.
 
@@ -101,6 +102,30 @@ Phong cách tự đổi nền, màu mực, màu thân nhân vật, bảng màu t
 ### `image` (tùy chọn, khi buộc phải dùng ảnh ngoài)
 `{"type": "image", "path": "art/x.png", "x": 540, "y": 900, "w": 800}` (neo ở tâm).
 
+### `clip`: đoạn video thật
+Đoạn phim tư liệu có giấy phép tự do, tải bằng `studio/tools/clips.py` vào `projects/<slug>/clips/`. Người que, đạo cụ, chữ vẫn vẽ đè lên được. Dùng khi hình thật kể chuyện tốt hơn hình vẽ (thiên nhiên, con vật, núi lửa, tên lửa, thành phố, phim tư liệu cũ). Mỗi video **tối đa khoảng 30% thời lượng** là video thật; phần còn lại vẫn vẽ bằng code để giữ chất kênh.
+
+```json
+{"type": "clip", "path": "clips/trau-hue.mp4", "in": 2, "x": 540, "y": 620, "w": 860, "ratio": 0.62,
+ "credit": "lightwrite · CC BY-SA 2.0 · Wikimedia Commons"}
+```
+
+| Thuộc tính | Ý nghĩa |
+|---|---|
+| `path`, `credit` | **Bắt buộc.** `credit` chép nguyên dòng `credit` trong `clips/clips.json` (tác giả · giấy phép · nguồn); engine in nó nhỏ dưới khung |
+| `in` | giây bắt đầu trong file (mặc định 0). Thời gian chạy theo `from` của phần tử |
+| `speed` | 1 bình thường, 0,5 quay chậm, 2 tua nhanh |
+| `loop` | mặc định `true` (hết file thì quay lại); `false` giữ khung cuối |
+| `full` | `true`: phủ kín khung 9:16 (chỉ dùng cho video **dọc** hoặc độ phân giải ≥ 1080p, vì cắt rất nhiều). `"fit"`: **cách nên dùng cho video ngang**: cả khung hình 16:9 nét ở giữa (`y`, mặc định 820), nền là chính video đó phóng to làm mờ. `dim` (0,15 với `true`), `vignette`, `blur` (28) |
+| khung (khi không `full`) | `x`, `y` (tâm, mặc định 540, 820), `w` (900), `ratio` (cao/rộng; mặc định theo video), `frame`: `polaroid` (mặc định, thẻ ảnh rơi xuống rồi nghiêng nhẹ) · `film` (dải phim có lỗ) · `rounded` · `none`; `rotate`, `scale`, `track`, `enter`, `exit` như mọi phần tử |
+| `tone` | chỉnh màu cho hợp phong cách: `none` (mặc định) · `paper` (dịu, ấm, hợp `giay-muc`, `so-tay`) · `sepia` (chuyện xưa) · `bw` · `old` (đen trắng có hạt, phim tư liệu) · `vivid` (`pop`) · `night` (`phim-cam`, `ban-do-toi`) |
+| `kenburns` | mức đẩy máy chậm trong suốt phần tử (1,06 với `full`, 1 với khung); `kenburnsOut: true` kéo ra; `focus` [fx, fy] điểm giữ khi đẩy |
+| `volume` | 0 (mặc định, tắt tiếng gốc). 0,1–0,3 để nghe tiếng mưa, sóng, đám đông dưới giọng đọc; file phải tải bằng `clips.py ... --audio` |
+
+- Phụ đề tự đổi sang chữ trắng viền đen khi có clip `full` trong shot.
+- Render chậm hơn shot vẽ một chút (giải mã video): khoảng 1,5 s máy cho 1 s phim.
+- Video ngang 640×360 hiện ở `w` 860 hơi mềm; nên tải ≥ 720p (`clips.py get … --height 1280`, mặc định).
+
 ## Trang phục (`cast`)
 `headband`, `hat` (`official` | `crown` | `helmet` | `cone` | `cap`), `hatColor`, `beard`, `sash` (+ `sashX: false` để chỉ có một dải đai), `belt`, `cape`, `robe`, `robeTrim`, `body`, `shoes`, `prop` (`spear` | `sword` | `dagger` | `hammer` | `oar` | `flag` | `scroll` | `seal`), `propColor`.
 
@@ -126,7 +151,7 @@ Bổ sung v2 (Rùa và Thỏ):
 - Scene mẫu: `examples/rua-tho-kit.json`.
 
 ## Âm thanh (`sfx`)
-`{"t": 0.3, "kind": "drum", "gain": 0.5}` với `kind` thuộc: pop, tap, whoosh, step, drum, gong, splash, crack, scribble, chime, thud, wind, hammer, cheer (`dur` cho wind và scribble).
+`{"t": 0.3, "kind": "drum", "gain": 0.5}` với `kind` thuộc: pop, tap, whoosh, step, drum, gong, splash, crack, scribble, chime, thud, wind, hammer, cheer, paper (giấy trượt), tape (băng dính) (`dur` cho wind và scribble).
 
 Một số âm được tạo **tự động**: tiếng bút khi bàn tay vẽ, tiếng bước chân khi `walk` hoặc `run`, tiếng búa khi `hammer`.
 
@@ -172,6 +197,25 @@ Nền ảnh vệ tinh thật, không người que. Thẻ kiến thức: `studio/
 Phụ đề của `ve-tinh`: chữ trắng Inter Display Black viền đen. Nên đặt `captions.y` = 1450; giữ ô số liệu và nhãn trên y ≈ 1340.
 Render nặng hơn vẽ tay (địa cầu tính từng điểm ảnh): khoảng 4–5 s máy cho 1 s phim.
 
+## Phong cách tỉ phú (`ty-phu`, `lib/typhu.mjs`)
+Học từ mẫu `studio/references/ty-phu-anh-that/card.md`. Đoạn mẫu: `examples/styles/ty-phu/sample.json`.
+
+Bố cục cố định (khung 1920): **ô hình** y 0–1080 (ảnh thật, ảnh ghép đôi, clip, hoặc ô tối cho cảnh vẽ bằng code) · **tiêu đề cố định** khoảng y 1140–1210 · **vùng số liệu** khoảng y 1290–1420 (`counter`, `timeline`) · **phụ đề** y 1500 (từ khóa vàng, đánh dấu bằng `*từ*`) · biểu tượng QBK mờ ở đáy. Chuyển cảnh mặc định `cut`.
+
+- Cấp scene: `"headline": "KHI BẠN *MUỐN BỎ CUỘC*, HÃY NHỚ…"` (từ trong `*…*` tô vàng, tự xuống tối đa 2 dòng). Hoặc `{text, y, size, maxLines}`. Shot có thể ghi đè bằng `headline` riêng.
+- Cảnh vẽ bằng code: đặt `panel` với `bg` rồi thêm `actor` và `prop` như thường, chân nhân vật khoảng y 1000, scale 0,8–0,9, **giữ trong y < 1080**. Gắn `chip` "Minh họa".
+
+| Phần tử | Thuộc tính |
+|---|---|
+| `panel` | ô hình. `path` (ảnh `.jpg/.png` hoặc clip `.mp4/.webm/.mov`), `focus` [fx,fy], `kenburns` (ảnh mặc định 1,1; clip 1), `credit` (**bắt buộc** "Tác giả · Giấy phép", hiện dạng nhãn góc dưới trái), `seek` (giây bắt đầu trong clip), `speed`. Ghép đôi: `paths` [{path, focus, credit}, …] + `split` `"v"` (trên–dưới) hoặc `"h"` (trái–phải), `stagger` (0,35 s). Ô trống cho cảnh vẽ: chỉ `bg` |
+| `counter` | số đếm nhảy: `value`, `start` (0), `prefix`, `suffix`, `decimals`, `dur` (1,2), `label` (dòng nhỏ dưới), `size` (120), `color` (vàng; `red`), `x`, `y` (1385) |
+| `timeline` | dòng năm: `years` [2006, 2007, 2008], `labels`, `at` (chỉ số mốc dừng), `dur`, `y` (1350), `x0`, `x1` |
+| `chip` | nhãn nhỏ: `text`, `x`, `y`, `align`, `bg` (`gold`, `dark`, `red`), `size` |
+| `quote` | thẻ chữ trích dẫn trong ô hình (gắn chip "Minh họa"): `text` (từ khóa `*vàng*`, tự xuống dòng), `en` (nguyên văn nhỏ, nghiêng), `by` (dòng tác giả, vàng), `size` (60), `y` (tâm, 540), `maxW` (900). Đặt trên `panel` tối hoặc ảnh có `dim` (0..1, làm tối ảnh). Mẫu: `projects/tam-ly-hoc-ve-tien/` |
+
+Đạo cụ hợp phong cách: `rocket` (`flame` 0..1), `fireball` (`progress` 0..1). Sfx: `boom` (nổ), `rocket` (động cơ gầm, đặt `dur`).
+
+Ảnh và clip: chỉ dùng file có giấy phép tự do (CC0, PD, CC BY, CC BY-SA; NASA là phạm vi công cộng). Tải bằng `studio/tools/commons.py`. Clip Commons (`.webm`) dùng trực tiếp trong `panel`. **Ảnh phải đúng sự kiện và đúng năm**, nếu không thì ghi "minh họa". Engine cắt clip thành chuỗi JPEG trong RAM, nên mỗi clip nên ngắn hơn khoảng 10 giây.
 ## Phong cách BĐS bản đồ tiện ích (`bds-tien-ich`, `lib/tienich.mjs` + `lib/geo.mjs`)
 Bản đồ vị trí và tiện ích dự án trên ảnh vệ tinh. Dùng được **mọi phần tử của `ve-tinh`** (satmap, view, route, title, photo…) cộng các phần tử dưới đây (các phần tử này cũng dùng được trong `ve-tinh`). Thẻ: `studio/references/bds-ban-do-tien-ich/card.md`, `bds-ban-do-ha-tang/card.md`. Demo: `projects/_mau-bds-tien-ich/` (`build_scene.py`).
 
@@ -223,6 +267,53 @@ Builder: `"poiMode": "zoom"` → mỗi địa điểm: ghim, máy lao xuống ng
 | `bdsChips` | chip tiện ích: `items` [chữ…], `y` (đáy), `sty` |
 
 Icon thẻ địa điểm chọn theo `cat`: y tế/bệnh viện (chữ thập), mua sắm/chợ/siêu thị (túi), giáo dục/trường (mũ), công viên/hồ/sông (cây), giải trí/thể thao (sao), hành chính (tòa nhà), metro/ga (tàu), còn lại (mũi tên).
+## Phong cách bản tin vẽ tay (`ban-tin`, `lib/news.mjs`)
+Nền giấy kem, icon nét mực mảnh vẽ dần (không bàn tay), điểm đỏ cam `red` và xanh `navy`/`blue`, vạch tiến độ đỏ→xanh trên cùng (tự chạy theo thời lượng), phụ đề karaoke Mali Bold (phần đã đọc chuyển đỏ), cảnh cắt cứng. Thẻ kiến thức: `studio/references/ai-beat-tin-tuc/card.md`. Phim mẫu: `projects/_demo-ban-tin/` (`build_scene.py`).
+
+- Nhịp chuẩn của mẫu: **mỗi cảnh 4–5 s**, mỗi cảnh có `headline` (gõ chữ, dòng nguồn xám), rồi 2–5 yếu tố bật ra cách nhau 0,4–1,8 s. Vùng nội dung y 345–1210; phụ đề ở y 1340, đừng đặt gì từ 1300 đến 1380.
+- Icon nét (`type: "prop"`, nên có `draw: {at, dur: 0.5–1.0, hand: false}`): `chip` (`label`, `size`, `color`, `inner`), `people` (`n`, `size`), `lineChart` (`trend` down/up, `value` "-10%", `note`, `w`, `h`, `color`), `barChart` (`values` 0..1 **đúng tỉ lệ số thật**, `labels`), `donut` (`pct`, `label`), `timeline` (`from`, `to`, `progress`, `ticks`, `flag`), `bank` (`label`), `chatWindow`, `calendar` (`top`, `day`), `check`, `arrowCurve` (`dx`, `dy`, `bend`, `dashed`, `color`), `flame`, `laptop` (`screen`), `money`, `scribbleCircle` (`w`, `h`), `underline` (`w`), `qmark`, `signpost`, `rocket`.
+
+| Phần tử (`type`) | Thuộc tính |
+|---|---|
+| `headline` | `text` (gõ chữ, `cps` 34), `source` ("Nguồn: … · ngày"), `x` 100, `y` 282, `size` 57 |
+| `card` | thẻ ảnh: `path`, `credit` (**bắt buộc**), `label` (chữ viết tay dưới ảnh), `w` 400, `ratio`, `rotate`, `focus`, `tape: false`, `frame` `polaroid`/`screen`. Thẻ chữ (không `path`): `site`, `title`, `lines` (một đoạn; `*cụm từ*` được gạch chân đỏ lúc `markAt`), `textSize`, `titleSize`. `enter: "slide-up"` trượt lên. **Không làm giả ảnh chụp bài báo**: thẻ chữ ghi "(tóm tắt)" kèm nguồn |
+| `stamp` | con dấu đỏ đập xuống: `text`, `rotate` (-0,32), `size`, `color` |
+| `badge` | huy hiệu tròn: `text`, `r`, `color` |
+| `bubble` | bóng thoại viền xanh: `text`, `w`, `tail` [dx, dy] |
+| `counter` | số chạy rồi dừng: `from`, `to`, `dur` (0,9), `prefix`, `suffix`, `decimals`, `size` 112, `color` |
+| `label` | chữ viết tay gõ dần: `text` (`\n` xuống dòng), `size` 52, `color` (`ink`, `red`, `blue`, `gray`), `align`, `underline: true`, `typing: false`, `font: "sans"` |
+| `box` | hộp số liệu tô nhạt, viền vẽ dần: `text`, `sub`, `w` 690, `h` 200, `color` (`red`/`blue`); không `text` thì thành thanh (vẽ cột ngang đúng tỉ lệ) |
+| `qbox` | hộp câu hỏi đánh số (kết video): `n`, `text`, `w` 820, `h` 160 |
+
+Mọi phần tử nhận `from`, `to`, `exit: "fade"`. Nhạc nền nên rất nhỏ (`gain` 0,05–0,08). Giọng: khoảng 210 âm tiết/phút (Gemini Charon tăng tốc 1,09 lần).
+## Phong cách cắt dán (`cat-dan`, `lib/collage.mjs`)
+Phim tài liệu cắt dán giấy kiểu Vox. Cách kể và luật bố cục: skill `tai-lieu-cat-dan`. Thẻ: `studio/references/vox-tai-lieu/card.md`. Phim mẫu: `projects/_demo-cat-dan/scene.json`.
+
+- Nền mặc định là giấy báo cũ (cột chữ mờ, vết cà phê, vân giấy). Phụ đề in trên dải giấy xé, font Oswald. Chuyển cảnh mặc định `cut`; thêm `"transition": "tear"` (tờ giấy xé lên).
+- Mọi phần tử chuyển động kiểu stop-motion 12 hình/giây, rung nhẹ khi đã nằm yên (`still: true` để tắt). Thuộc tính chung: `x`, `y` (tâm), `rotate`, `scale`, `alpha`, `from`, `to`, `exit: "fade"`, `enter` (`slide` · `drop` · `pop` · `stamp` · `fade` · `none`), `enterDur`, `dir` (cho `slide`: `left`/`right`/`up`/`down`, mặc định theo phía của `x`), `seed` (đổi hình mép cắt).
+- Tiếng giấy tự động khi mỗi mảnh vào cảnh (`paper`, `tape`, `thud`, `tap`, `scribble`). Tắt cả phim: `"paperSfx": false`; tắt một phần tử: `"sfx": false`.
+- Font: `QBKHead` (Oswald Bold, chữ cô đặc), `QBKType` (IBM Plex Mono, chữ đánh máy). Cả hai có đủ dấu tiếng Việt.
+
+| Phần tử (`type`) | Thuộc tính |
+|---|---|
+| `plate` | nền toàn khung: `kind` = `newsprint` · `tan` · `map` (bản đồ cổ mờ) · `cork` (bảng ghim) · `grid` (giấy kẻ ô) · `white` · `kraft` · `red` · `black`, `seed`. Đặt đầu danh sách, `enter: "none"` |
+| `cutout` | ảnh thật in halftone, cắt kéo viền trắng: `path`, `w`, `h` (cắt khung, mặc định theo tỉ lệ ảnh), `focus` [fx,fy], `shape` (`cut` · `torn` · `circle` · `alpha` cho PNG đã tách nền), `border` (12), `borderColor`, `offset` (`red`/`yellow`: bóng màu lệch sau ảnh), `offsetBy` [dx,dy], `tone` (`ink` · `red` · `navy`; `yellow` = nền vàng), `bg`, `dot` (cỡ chấm), `contrast` (1,35), `halftone: false` (ảnh xám hạt thay chấm), `censor` [fx, fy, fw, fh] (dải đen che mắt, tọa độ 0..1 trong ảnh), `credit` (**bắt buộc** với ảnh ngoài). Không có ảnh: `silhouette` (`person` · `building` · `house`) + `fill` |
+| `scrap` | giấy xé có chữ: `text` (`\n` xuống dòng), `size` (64), `w`, `h`, `color` (`paper` · `news` · `white` · `red` · `yellow` · `black` · `kraft`), `textColor`, `font` (`head` · `type`), `upper: false`, `edge` (`torn` · `cut`), `sides` |
+| `headline` | chữ cô đặc khổng lồ: `text`, `size` (150), `bg` (dải màu sau mọi dòng) hoặc `highlight` (`true` = dòng cuối, số hoặc mảng chỉ số dòng; dải vàng quét qua), `color`, `align`, `maxW` |
+| `strip` | dải chữ đánh máy, gõ từng chữ: `text`, `size` (34), `w`, `color`, `typing: false`, `typeDur` |
+| `stampbox` | dấu mộc đỏ: `text`, `size` (64), `color`, `rotate` (-0,12) |
+| `tape` | băng dính: `w` (170), `h`, `rotate`, `color: "red"` |
+| `tack` | đinh ghim: `color`, `size` |
+| `yarn` | dây đỏ võng giữa các ghim, tự kéo: `points` [[x,y],…], `grow: {at, dur}`, `sag` (26), `width`, `pins: false`, `pinColor` |
+| `scribble` | nét bút dạ đỏ tự vẽ: `kind` (`circle` · `underline` · `arrow` · `cross` · `check` · `bracket`), `x`, `y`, `w`, `h`, `points` (cho `arrow`), `bend`, `grow: {at, dur}`, `color`, `width`, `note` (chữ viết tay cạnh nét), `noteX`, `noteY`, `noteSize` |
+| `bigstat` | số lớn đếm lên: `value` ("1.288", "45%", "200.000$"), `size` (230), `color`, `count: false`, `countDur`, `label` (nhãn dải giấy đen), `labelColor`, `underline: false` |
+| `timeline` | đường chấm + năm đỏ so le: `y`, `x0`, `x1`, `items` [{`year`, `text`, `up`, `color`, `x`}], `stagger` (0,45), `gap` (110), `size` (96) |
+| `icons` | lưới biểu tượng: `n`, `cols`, `icon` (`person` · `house` · `coin`), `size` (70), `gap`, `highlight` [chỉ số], hoặc `highlightFrom` + `highlightAt`, `hlColor`, `caption` ("= 3 trên 10"), `stagger` |
+| `shape` | hình hình học giấy màu (poster duotone): `kind` (`triangle` · `circle` · `rect` · `bar` · `burst`), `w`, `h`, `color` |
+| `doc` | tài liệu: `w`, `h`, `title`, `lines` (14), `highlight` [dòng], `text` (chữ trên dòng tô), `hlColor`, `hlAt` |
+| `chart` | biểu đồ tối giản: `kind` (`line` · `bar`), `values`, `max`, `labels`, `color`, `hl` (cột đỏ), `barColor`, `ghost` (đường xám so sánh), `w`, `h`, `grow` |
+
+Render nhanh (khoảng 1,3 s máy cho 1 s phim). Ảnh halftone được tính một lần cho mỗi ảnh và kích thước.
 
 ## Mở rộng engine
 - Tư thế mới: thêm vào `POSES` trong `lib/character.mjs` (góc tính bằng radian, 0 là thõng xuống, số dương là xoay về hướng mặt).

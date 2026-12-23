@@ -1,0 +1,47 @@
+{
+  "aspect": "9:16",
+  "attachments": [],
+  "audio": {
+    "music": "auto",
+    "musicNote": "",
+    "narration": true,
+    "voice": "Bodi"
+  },
+  "avoid": "",
+  "brief": "Video về cuốn sách tâm lý học về tiền\nCó trích dẫn vài đoạn hay trong đó",
+  "by": null,
+  "clarify": true,
+  "createdAt": "2026-11-19T12:40:02.439Z",
+  "gateScript": true,
+  "guest": false,
+  "inputs": {
+    "anh": {
+      "auto": true,
+      "files": [],
+      "label": "Ảnh tư liệu",
+      "required": false,
+      "text": ""
+    },
+    "video": {
+      "auto": true,
+      "files": [],
+      "label": "Video",
+      "required": false,
+      "text": ""
+    }
+  },
+  "length": null,
+  "lengthAuto": true,
+  "links": "",
+  "must": "",
+  "narration": true,
+  "platform": "tiktok",
+  "reveal": "",
+  "script": "",
+  "status": "moi",
+  "storyboard": [],
+  "style": "ty-phu",
+  "topic": "Video về cuốn sách tâm lý học về tiền",
+  "v": 3,
+  "voice": "Bodi"
+}

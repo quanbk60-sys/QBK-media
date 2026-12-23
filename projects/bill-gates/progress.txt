@@ -1,0 +1,11 @@
+2026-11-19T10:56:28Z|Kịch bản|Nhận việc video Bill Gates (ty-phu, có clip), đọc mẫu mark-zuckerberg, bắt đầu tìm nguồn và clip.
+2026-11-19T11:06:30Z|Kịch bản|Xong kịch bản 34 câu theo dòng đời Bill Gates (móc Windows mỗi ngày, kết hỏi nhân vật tiếp theo), đang lồng tiếng.
+2026-11-19T11:06:30Z|Giọng|Giọng Bodi xong (212,9 s gốc, tăng 1,2 lần còn 177,4 s), đã căn 34 câu phụ đề.
+2026-11-19T11:28:19Z|Dựng|Đã cắt 6 clip thật có giấy phép (Nhà Trắng 2016 PD, ITU 2015, Stanford 2018, Modi 2024 CC BY, Windows 1.0 PD), đang tải ảnh Commons.
+2026-11-19T11:34:02Z|Dựng|Đã tải 25 ảnh Commons và dựng scene 34 cảnh (5 clip Bill Gates thật, không có thang năm); bắt đầu render.
+2026-11-19T11:36:40Z|Dựng|Render xong bản thô (100%, 179,6 s), đang trộn nhạc.
+2026-11-19T11:39:14Z|Dựng|Soi khung thấy cảnh tài sản bị cắt mất đầu Bill Gates, chỉnh khung và render lại.
+2026-11-19T11:42:54Z|Kiểm định|Đã dựng xong final.mp4 179,7 s, −14,5 LUFS; bắt đầu soi khung hình và làm bản tải về.
+2026-11-19T11:45:06Z|Kiểm định|Soi khung thấy ảnh Steve Ballmer bị cắt lệch, chỉnh khung và render lại lần cuối.
+2026-11-19T11:51:07Z|Kiểm định|Rút gọn dòng credit ảnh ghép đôi cho khỏi chồng nhau, render lại bản cuối.
+2026-11-19T11:56:53Z|Kiểm định|Kiểm định ĐẠT (179,7 s, 5 clip Bill Gates thật, credit hiện đủ, phụ đề khớp lời, −14,5 LUFS, không khung đen); đã có 3 bản tải về, app.mp4 12,7 MB, publish.md/json. Xong video.

@@ -1,6 +1,7 @@
 // Procedural props. Each draws with origin at its anchor (ground-centre for objects, centre for icons).
 // Signature: (ctx, p = params, t = seconds) — must only use the Recorder-compatible Canvas API.
 import {color} from './math.mjs';
+import {NEWS_PROPS} from './news-props.mjs';
 
 const INK = '#2A2723';
 function poly(ctx, pts, fill, w = 5, stroke = INK) { ctx.beginPath(); pts.forEach((q, i) => i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1])); ctx.closePath(); if (fill) { ctx.fillStyle = color(fill); ctx.fill(); } if (w) { ctx.lineWidth = w; ctx.strokeStyle = stroke; ctx.stroke(); } }
@@ -312,6 +313,152 @@ export const PROPS = {
     ctx.beginPath(); ctx.arc(66, -38, 6, 0, Math.PI * 2); ctx.fillStyle = INK; ctx.fill();
     ctx.restore();
   },
+  // Tên lửa một tầng (kiểu Falcon 1). Neo = đáy giữa. p.size (1), p.flame 0..1 (lửa đuôi), p.color thân (steel), p.band (navy)
+  rocket(ctx, p, t) {
+    const s = p.size ?? 1, f = p.flame ?? 0; ctx.save(); ctx.scale(s, s);
+    if (f > 0) { const fl = 1 + Math.sin(t * 40) * 0.12; poly(ctx, [[-26, 0], [0, 150 * f * fl], [26, 0]], '#FF9F1C', 4, '#E85D04'); poly(ctx, [[-13, 0], [0, 85 * f * fl], [13, 0]], '#FFE066', 0); }
+    poly(ctx, [[-34, 0], [-58, 6], [-34, -70]], 'red', 5); poly(ctx, [[34, 0], [58, 6], [34, -70]], 'red', 5);
+    poly(ctx, [[-34, 0], [34, 0], [34, -380], [-34, -380]], p.color || '#E8ECF1', 5);
+    poly(ctx, [[-34, -300], [34, -300], [34, -325], [-34, -325]], p.band || 'navy', 0);
+    poly(ctx, [[-34, -380], [34, -380], [0, -470]], p.color || '#E8ECF1', 5);
+    ctx.restore();
+  },
+  // Quả cầu lửa nổ. Neo = tâm. p.progress 0..1 (to dần), p.size (1)
+  fireball(ctx, p, t) {
+    const s = (p.size ?? 1) * (0.25 + 0.75 * (p.progress ?? 1)); ctx.save(); ctx.scale(s, s);
+    const ring = (r, n, c, ph) => { ctx.beginPath(); for (let i = 0; i <= n * 2; i++) { const a = i / (n * 2) * Math.PI * 2, rr = r * (i % 2 ? 0.72 : 1) * (1 + 0.06 * Math.sin(t * 9 + i + ph)); i ? ctx.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : ctx.moveTo(rr, 0); } ctx.closePath(); ctx.fillStyle = c; ctx.fill(); };
+    ctx.globalAlpha = 0.35; ctx.fillStyle = '#4A4E57'; for (let i = 0; i < 6; i++) { const a = i * 1.05 + t * 0.4; ctx.beginPath(); ctx.arc(Math.cos(a) * 190, Math.sin(a) * 150 - 40, 70, 0, Math.PI * 2); ctx.fill(); }
+    ctx.globalAlpha = 1;
+    ring(220, 11, '#E85D04', 0); ring(165, 9, '#FF9F1C', 1.3); ring(105, 8, '#FFE066', 2.1);
+    ctx.restore();
+  },
+  ...NEWS_PROPS,
+};
+// ---- đạo cụ phong cách ty-phu (cảnh vẽ thay khoảnh khắc không có ảnh tự do) ----
+// Ô tối chữ nhật (nửa dưới ô hình khi ghép ảnh + cảnh vẽ). Neo = giữa cạnh trên. p.w (1080), p.h (540), p.fill, p.line (vàng, 0 tắt)
+PROPS.box = function (ctx, p) {
+  const w = p.w ?? 1080, h = p.h ?? 540; ctx.beginPath(); ctx.rect(-w / 2, 0, w, h); ctx.fillStyle = p.fill || '#0B111C'; ctx.fill();
+  if (p.line !== 0) { ctx.beginPath(); ctx.rect(-w / 2, h - 3, w, 3); ctx.fillStyle = p.line || '#F5C842'; ctx.fill(); }
+};
+// Nhãn hộp chữ. Neo = tâm. p.text, p.size (54), p.fill, p.color, p.pad
+PROPS.labelBox = function (ctx, p) {
+  const size = p.size ?? 54; ctx.font = `${size}px QBKBlack`; const tw = (p.text || '').length * size * 0.68, w = p.w ?? tw + size * 1.2, h = size * 1.6;
+  ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 12); ctx.fillStyle = p.fill || '#E8ECF1'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = p.stroke || '#2A2723'; ctx.stroke();
+  ctx.fillStyle = p.color || '#1F3150'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(p.text || '', 0, 3);
+  if (p.strike > 0) { const k = Math.min(1, p.strike); ctx.beginPath(); ctx.moveTo(-w / 2 - 10, 6); ctx.lineTo(-w / 2 - 10 + (w + 20) * k, -6); ctx.lineWidth = 12; ctx.strokeStyle = '#E5383B'; ctx.stroke(); } // gạch đỏ (p.strike 0..1)
+};
+// Trái Đất + quỹ đạo nét đứt + đường bay. Neo = tâm Trái Đất. p.progress 0..1, p.fail (đường bay rơi lại, dấu X), p.r (130), p.rx (400), p.ry (170)
+PROPS.orbitTry = function (ctx, p, t) {
+  const r = p.r ?? 130, rx = p.rx ?? 400, ry = p.ry ?? 170, pr = p.progress ?? 1, fail = p.fail !== false;
+  ctx.globalAlpha = 0.35; ctx.lineWidth = 4; ctx.strokeStyle = '#FFFFFF';
+  for (let i = 0; i < 48; i += 2) { const a0 = i / 48 * Math.PI * 2, a1 = (i + 1) / 48 * Math.PI * 2; ctx.beginPath(); ctx.moveTo(Math.cos(a0) * rx, Math.sin(a0) * ry); ctx.lineTo(Math.cos(a1) * rx, Math.sin(a1) * ry); ctx.stroke(); }
+  ctx.globalAlpha = 1; ctx.font = '30px QBKBlack'; ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('QUỸ ĐẠO', 0, -ry - 30);
+  ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.fillStyle = '#2E6FB5'; ctx.fill();
+  for (const [x, y, a, b] of [[-40, -50, 55, 35], [45, 30, 50, 45], [-60, 60, 30, 22], [70, -60, 26, 20]]) { ctx.beginPath(); ctx.ellipse(x, y, a, b, 0.4, 0, Math.PI * 2); ctx.fillStyle = '#4CC38A'; ctx.fill(); }
+  ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.lineWidth = 5; ctx.strokeStyle = '#0B111C'; ctx.stroke();
+  // đường bay: từ mặt đất (đỉnh) vòng sang phải lên quỹ đạo; fail: tới 55% vòng thì tụt dần về Trái Đất
+  const P = s => { const a = -Math.PI / 2 + s * Math.PI * 1.15, up = Math.min(1, s / 0.3), down = fail ? Math.max(0, (s - 0.55) / 0.45) : 0, k = Math.sin(up * Math.PI / 2) * (1 - down * down);
+    return [Math.cos(a) * (r + (rx - r) * k), Math.sin(a) * (r + (ry - r) * k) * (a > 0 && a < Math.PI ? 1 : 1)]; };
+  const n = Math.max(2, Math.round(60 * pr)); ctx.beginPath(); for (let i = 0; i <= n; i++) { const [x, y] = P(pr * i / n); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }
+  ctx.lineWidth = 8; ctx.strokeStyle = '#F5C842'; ctx.stroke();
+  const [hx, hy] = P(pr); if (pr < 1 || !fail) { ctx.beginPath(); ctx.arc(hx, hy, 14, 0, Math.PI * 2); ctx.fillStyle = '#FFFFFF'; ctx.fill(); }
+  else { ctx.lineWidth = 12; ctx.strokeStyle = '#FF5A4E'; for (const d of [1, -1]) { ctx.beginPath(); ctx.moveTo(hx - 30, hy - 30 * d); ctx.lineTo(hx + 30, hy + 30 * d); ctx.stroke(); } }
+};
+// Tên lửa hai tầng lúc tách tầng. Neo = đáy tầng dưới. p.sep 0..1: 0–0.35 liền, 0.35–0.6 tách xa, 0.6–0.75 tầng dưới bật lên đâm tầng trên, 0.75–1 tầng trên chao nghiêng
+PROPS.stages = function (ctx, p, t) {
+  const sp = p.sep ?? 0, s = p.size ?? 1, sm = x => x * x * (3 - 2 * x), c01 = x => Math.max(0, Math.min(1, x));
+  const gap = 110 * sm(c01((sp - 0.35) / 0.25)) * (1 - sm(c01((sp - 0.6) / 0.15))), hit = c01((sp - 0.72) / 0.28), tilt = 0.5 * sm(hit), drop = 140 * sm(hit);
+  ctx.save(); ctx.scale(s, s);
+  // tầng dưới
+  ctx.save(); ctx.translate(-30 * sm(hit), drop); ctx.rotate(-0.25 * sm(hit));
+  if (sp < 0.35 || (sp > 0.6 && sp < 0.75)) { const fl = 1 + Math.sin(t * 40) * 0.12; poly(ctx, [[-26, 0], [0, 140 * fl], [26, 0]], '#FF9F1C', 4, '#E85D04'); }
+  poly(ctx, [[-34, 0], [-58, 6], [-34, -70]], 'red', 5); poly(ctx, [[34, 0], [58, 6], [34, -70]], 'red', 5);
+  poly(ctx, [[-34, 0], [34, 0], [34, -300], [-34, -300]], '#E8ECF1', 5); poly(ctx, [[-34, -250], [34, -250], [34, -270], [-34, -270]], 'navy', 0);
+  ctx.restore();
+  // tầng trên
+  ctx.save(); ctx.translate(0, -300 - gap); ctx.rotate(tilt);
+  if (sp > 0.45 && sp < 0.85) { const fl = 1 + Math.sin(t * 50) * 0.15; poly(ctx, [[-14, 0], [0, 70 * fl], [14, 0]], '#FFE066', 3, '#E85D04'); }
+  poly(ctx, [[-30, 0], [30, 0], [30, -150], [-30, -150]], '#E8ECF1', 5); poly(ctx, [[-30, -150], [30, -150], [0, -235]], '#E8ECF1', 5);
+  ctx.restore();
+  // tia va chạm
+  if (hit > 0 && hit < 0.6) { const a = 1 - hit / 0.6; ctx.globalAlpha = a; ctx.save(); ctx.translate(0, -300); for (let i = 0; i < 10; i++) { const ang = i / 10 * Math.PI * 2, L = 50 + 90 * hit; line(ctx, [[Math.cos(ang) * 20, Math.sin(ang) * 20], [Math.cos(ang) * L, Math.sin(ang) * L]], 7, i % 2 ? '#FFE066' : '#FF9F1C'); } ctx.restore(); ctx.globalAlpha = 1; }
+  ctx.restore();
+};
+// Đồ thị tiền mặt (minh họa, không trục số). Neo = góc dưới trái. p.w (820), p.h (400), p.progress 0..1, p.mode "down" | "up", p.label
+PROPS.cashChart = function (ctx, p) {
+  const w = p.w ?? 820, h = p.h ?? 400, pr = p.progress ?? 1, up = p.mode === 'up';
+  const V = up ? [0.32, 0.2, 0.1, 0.05, 0.06, 0.4, 0.7, 0.9] : [0.9, 0.84, 0.7, 0.74, 0.5, 0.36, 0.16, 0.05];
+  ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(255,255,255,.55)'; ctx.beginPath(); ctx.moveTo(0, -h); ctx.lineTo(0, 0); ctx.lineTo(w, 0); ctx.stroke();
+  ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,.15)'; for (const k of [0.25, 0.5, 0.75, 1]) { ctx.beginPath(); ctx.moveTo(0, -h * k); ctx.lineTo(w, -h * k); ctx.stroke(); }
+  ctx.font = '30px QBKBlack'; ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillText(p.label || 'TIỀN MẶT', 6, -h - 20);
+  ctx.textAlign = 'right'; ctx.fillText('0', -14, 10);
+  const pts = V.map((v, i) => [i / (V.length - 1) * w, -v * h]), L = pr * (V.length - 1), n = Math.floor(L), f = L - n, out = pts.slice(0, n + 1);
+  if (n < V.length - 1) out.push([pts[n][0] + (pts[n + 1][0] - pts[n][0]) * f, pts[n][1] + (pts[n + 1][1] - pts[n][1]) * f]);
+  const col = up ? '#4CC38A' : '#FF5A4E';
+  ctx.beginPath(); out.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.lineWidth = 12; ctx.strokeStyle = col; ctx.stroke();
+  const [hx, hy] = out.at(-1); ctx.beginPath(); ctx.arc(hx, hy, 16, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#FFFFFF'; ctx.stroke();
+};
+// Xấp tiền (minh họa). Neo = đáy giữa. p.n tờ (8), p.w (240)
+PROPS.money = function (ctx, p) {
+  const n = p.n ?? 8, w = p.w ?? 240, h = w * 0.45;
+  for (let i = 0; i < n; i++) { const y = -i * 12 - h; ctx.beginPath(); ctx.roundRect(-w / 2 + (i % 2) * 6, y, w, h, 8); ctx.fillStyle = i % 2 ? '#5FAF6E' : '#6CC07B'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = '#1E4D2B'; ctx.stroke(); }
+  const y = -(n - 1) * 12 - h; ctx.beginPath(); ctx.ellipse((n - 1) % 2 * 6, y + h / 2, h * 0.32, h * 0.32, 0, 0, Math.PI * 2); ctx.lineWidth = 4; ctx.strokeStyle = '#1E4D2B'; ctx.stroke();
+  ctx.font = `${Math.round(h * 0.45)}px QBKBlack`; ctx.fillStyle = '#1E4D2B'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('$', (n - 1) % 2 * 6, y + h / 2 + 2);
+};
+// ---- đạo cụ ty-phu cho video Henry Ford (xe đời đầu, băng chuyền, đồng hồ, dấu giải thể) ----
+// Xe đời đầu nhìn ngang (kiểu xe 1900–1910, minh họa, không phải mẫu xe cụ thể). Neo = giữa mặt đất. p.size (1), p.color, p.spin (bánh quay theo t), p.top (mui gập)
+PROPS.oldCar = function (ctx, p, t) {
+  const s = p.size ?? 1, body = p.color || '#1E2328', trim = p.trim || '#C9A227'; ctx.save(); ctx.scale(s, s);
+  const wheel = (x, r) => { ctx.beginPath(); ctx.arc(x, -r, r, 0, Math.PI * 2); ctx.fillStyle = '#15181C'; ctx.fill(); ctx.beginPath(); ctx.arc(x, -r, r * 0.78, 0, Math.PI * 2); ctx.fillStyle = '#E9E2CF'; ctx.fill();
+    const a0 = (p.spin ? t * (p.spin) : 0); for (let i = 0; i < 10; i++) { const a = a0 + i / 10 * Math.PI * 2; line(ctx, [[x, -r], [x + Math.cos(a) * r * 0.76, -r + Math.sin(a) * r * 0.76]], 4, '#3A3F46'); }
+    ctx.beginPath(); ctx.arc(x, -r, r * 0.16, 0, Math.PI * 2); ctx.fillStyle = trim; ctx.fill(); };
+  // khung và thân
+  poly(ctx, [[-170, -70], [175, -70], [175, -86], [-170, -86]], '#2A2E33', 0);
+  poly(ctx, [[-150, -86], [-150, -170], [-40, -170], [-20, -120], [70, -120], [70, -150], [160, -150], [175, -86]], body, 5, '#0B0D10');
+  poly(ctx, [[160, -150], [182, -150], [182, -88], [175, -86]], trim, 4, '#0B0D10'); // két nước
+  poly(ctx, [[-150, -170], [-150, -205], [-60, -205], [-40, -170]], '#3B2A20', 4, '#0B0D10'); // ghế sau
+  poly(ctx, [[-20, -120], [-20, -175], [40, -175], [50, -120]], '#3B2A20', 4, '#0B0D10'); // ghế trước
+  line(ctx, [[60, -150], [20, -215]], 6, '#2A2E33'); ctx.beginPath(); ctx.ellipse(20, -215, 26, 8, 0, 0, Math.PI * 2); ctx.lineWidth = 6; ctx.strokeStyle = '#2A2E33'; ctx.stroke(); // vô lăng
+  if (p.top) { line(ctx, [[-150, -205], [-140, -285], [40, -285], [50, -175]], 6, '#2A2E33'); poly(ctx, [[-140, -285], [40, -285], [30, -300], [-130, -300]], '#2A2E33', 0); }
+  ctx.beginPath(); ctx.arc(176, -128, 12, 0, Math.PI * 2); ctx.fillStyle = trim; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = '#0B0D10'; ctx.stroke(); // đèn
+  // chắn bùn
+  for (const [x, r] of [[-105, 62], [120, 58]]) { ctx.beginPath(); ctx.ellipse(x, -r, r + 12, r + 14, 0, Math.PI, Math.PI * 2); ctx.lineWidth = 8; ctx.strokeStyle = '#0B0D10'; ctx.stroke(); }
+  wheel(-105, 62); wheel(120, 58);
+  ctx.restore();
+};
+// Lưới xe nhỏ hiện dần (đếm số xe). Neo = góc trên trái. p.n (20), p.cols (5), p.shown (0..n, có phần lẻ), p.dx (190), p.dy (130), p.size (0.42)
+PROPS.carGrid = function (ctx, p, t) {
+  const n = p.n ?? 20, cols = p.cols ?? 5, shown = p.shown ?? n, dx = p.dx ?? 190, dy = p.dy ?? 130, sz = p.size ?? 0.42;
+  for (let i = 0; i < n; i++) { const q = Math.max(0, Math.min(1, shown - i)); if (q <= 0) break; ctx.save(); ctx.globalAlpha = q; ctx.translate((i % cols) * dx + dx / 2, Math.floor(i / cols) * dy + dy); PROPS.oldCar(ctx, {size: sz * (0.7 + 0.3 * q), color: p.color || '#E8ECF1', trim: '#F5C842'}, t); ctx.restore(); }
+};
+// Dấu đóng chữ (đỏ, nghiêng). Neo = tâm. p.text, p.size (80), p.progress 0..1 (đóng xuống), p.color
+PROPS.stampText = function (ctx, p) {
+  const pr = p.progress ?? 1; if (pr <= 0) return; const size = p.size ?? 80, txt = p.text || 'GIẢI THỂ', w = (p.w ?? txt.length * size * 0.66) + size, h = size * 1.7, k = 1 + 1.2 * (1 - Math.min(1, pr));
+  ctx.save(); ctx.rotate(p.rotate ?? -0.18); ctx.scale(k, k); ctx.globalAlpha = Math.min(1, pr * 1.5);
+  const c = p.color || '#E5383B'; ctx.beginPath(); ctx.roundRect(-w / 2, -h / 2, w, h, 14); ctx.fillStyle = 'rgba(11,17,28,.55)'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = c; ctx.stroke();
+  ctx.beginPath(); ctx.roundRect(-w / 2 + 14, -h / 2 + 14, w - 28, h - 28, 8); ctx.lineWidth = 4; ctx.strokeStyle = c; ctx.stroke();
+  ctx.font = `${size}px QBKBlack`; ctx.fillStyle = c; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore();
+};
+// Băng chuyền lắp ráp với khung xe chạy qua (minh họa). Neo = giữa mặt băng. p.w (960), p.speed (px/s, 120), p.n khung (3), p.gap (360)
+PROPS.conveyor = function (ctx, p, t) {
+  const w = p.w ?? 960, sp = p.speed ?? 120, gap = p.gap ?? 360, off = (t * sp) % gap;
+  poly(ctx, [[-w / 2, 0], [w / 2, 0], [w / 2, 26], [-w / 2, 26]], '#3A4250', 4, '#0B0D10');
+  for (let x = -w / 2 + 20; x < w / 2; x += 60) { const xx = -w / 2 + ((x + w / 2 + off) % w); ctx.beginPath(); ctx.arc(xx, 13, 9, 0, Math.PI * 2); ctx.fillStyle = '#8D96A6'; ctx.fill(); }
+  for (const x of [-w / 2 + 40, 0, w / 2 - 40]) poly(ctx, [[x - 10, 26], [x + 10, 26], [x + 10, 120], [x - 10, 120]], '#2A2E33', 0);
+  // khung xe (chassis) đi trên băng, mờ dần ở hai đầu
+  for (let i = -1; i < Math.ceil(w / gap) + 1; i++) { const x = -w / 2 + i * gap + off, fa = Math.min(1, (w / 2 - 120 - Math.abs(x)) / 140); if (fa <= 0) continue; ctx.save(); ctx.globalAlpha = fa; ctx.translate(x, 0);
+    poly(ctx, [[-120, -40], [120, -40], [120, -56], [-120, -56]], '#C9CED8', 4, '#0B0D10');
+    for (const wx of [-85, 85]) { ctx.beginPath(); ctx.arc(wx, -34, 32, 0, Math.PI * 2); ctx.fillStyle = '#15181C'; ctx.fill(); ctx.beginPath(); ctx.arc(wx, -34, 12, 0, Math.PI * 2); ctx.fillStyle = '#F5C842'; ctx.fill(); }
+    poly(ctx, [[40, -56], [110, -56], [110, -100], [40, -100]], '#5B6472', 4, '#0B0D10'); ctx.restore(); }
+};
+// Đồng hồ treo tường, kim quay nhanh (thời gian trôi). Neo = tâm. p.r (130), p.progress 0..1, p.turns (vòng kim phút, 12)
+PROPS.clock = function (ctx, p) {
+  const r = p.r ?? 130, pr = p.progress ?? 0, turns = p.turns ?? 12;
+  ctx.beginPath(); ctx.arc(0, 0, r, 0, Math.PI * 2); ctx.fillStyle = '#F4EFE3'; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#C9A227'; ctx.stroke();
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; line(ctx, [[Math.cos(a) * r * 0.78, Math.sin(a) * r * 0.78], [Math.cos(a) * r * 0.9, Math.sin(a) * r * 0.9]], i % 3 ? 4 : 8, '#2A2723'); }
+  const am = -Math.PI / 2 + pr * turns * Math.PI * 2, ah = -Math.PI / 2 + pr * turns / 12 * Math.PI * 2;
+  line(ctx, [[0, 0], [Math.cos(ah) * r * 0.5, Math.sin(ah) * r * 0.5]], 10, '#2A2723'); line(ctx, [[0, 0], [Math.cos(am) * r * 0.75, Math.sin(am) * r * 0.75]], 6, '#E5383B');
+  ctx.beginPath(); ctx.arc(0, 0, 10, 0, Math.PI * 2); ctx.fillStyle = '#2A2723'; ctx.fill();
 };
 PROPS.finishFlag = PROPS.checkerFlag;
 PROPS.thoughtBubble = PROPS.thought;

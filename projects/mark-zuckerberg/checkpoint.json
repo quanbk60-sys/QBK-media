@@ -1,0 +1,55 @@
+{
+ "slug": "mark-zuckerberg",
+ "request": "jcdpsqgeoqa91wrav5wk",
+ "style": "ty-phu",
+ "stage": "Kiểm định",
+ "aspect": "9:16",
+ "platform": "tiktok",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "model": "gemini-3.8-flash-tts",
+  "tempo": 1.2,
+  "duration_s": 164.91,
+  "orig_s": 197.88,
+  "tempo_note": "ffmpeg atempo on narration-orig.wav (pitch preserved)"
+ },
+ "length": 167.2,
+ "duration": 167.2,
+ "output": "output/final.mp4",
+ "thumbnail": "output/thumb.jpg",
+ "app": "output/app.mp4 (11,9 MB)",
+ "title": "Cuộc đời Mark Zuckerberg: từ ký túc xá Harvard đến Meta",
+ "downloads": [
+  {
+   "label": "Cao",
+   "res": "1080p",
+   "mb": 11.9,
+   "file": "output/renditions/final-1080.mp4"
+  },
+  {
+   "label": "Vừa",
+   "res": "720p",
+   "mb": 8.2,
+   "file": "output/renditions/final-720.mp4"
+  },
+  {
+   "label": "Nhẹ",
+   "res": "480p",
+   "mb": 5.1,
+   "file": "output/renditions/final-480.mp4"
+  }
+ ],
+ "loudness": "-14.3 LUFS, -0.6 dBTP",
+ "scenes": 29,
+ "photos": 18,
+ "clips": 5,
+ "cards": 5,
+ "timeline": false,
+ "qa": "ĐẠT",
+ "publish": "publish.json",
+ "report": "167,2 s kể cuộc đời Mark Zuckerberg 1984 – nay: mở bằng việc bạn lướt Facebook mỗi ngày (3,64 tỉ người dùng Meta/ngày), kết bằng câu hỏi nhân vật tiếp theo. 29 cảnh: 5 clip Nhà Trắng (PD), 18 ảnh Commons, 5 thẻ chữ Minh họa; không thang năm; giọng Bodi 1,2x; nhạc cinematic tự sáng tác; −14,3 LUFS.",
+ "scriptCheck": "29 câu, 29 dòng nguồn; tài sản theo Forbes 13/11/2026; không câu trích; chủ đề nhạy cảm nêu sự kiện có nguồn.",
+ "round": 1,
+ "master": "output/final.mp4 (55,6 MB, quá 15 MB: tải lên app bằng output/app.mp4)"
+}
