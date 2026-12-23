@@ -9,6 +9,7 @@ Repo này là **đoàn phim thu nhỏ**, tổ chức như một xưởng phim th
 - **Tiết kiệm token:** Nhà sản xuất chỉ điều phối; mỗi bước, mỗi nhóm cảnh, mỗi video giao một session con (agent hoặc session mới); agent báo cáo tối đa 8 dòng; trạng thái nằm trong file và app, không nằm trong chat.
 - Đoàn phim làm **trọn video** rồi gửi người dùng duyệt; góp ý chuyển về đúng agent; bài học chung ghi `studio/lessons.md`.
 - 10 gói phong cách 2D (`"style"` trong scene.json) và 4 phong cách engine3d (`thi-nghiem`, `dien-anh-3d`, `quang-cao-25d`, `chibi-dan-chuyen`), gợi ý theo thể loại trong skill `lam-video`.
+- Phong cách `ty-phu` (Tỉ phú · ảnh thật): ô ảnh/clip thật có giấy phép, tiêu đề cố định, bộ đếm tài sản; engine `studio/engine/lib/typhu.mjs`, thẻ `studio/references/ty-phu-anh-that/card.md`.
 - Agent được tự sáng tạo ngoài skill, ghi lý do vào `notes.md`. Luật cứng giữ nguyên.
 
 ## App QBK Studio
