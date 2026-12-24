@@ -85,3 +85,4 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Mỗi cú đá ghi rõ bị gì chặn, chân đi trước hay sau người đỡ. Áo, dây, tóc nặng và có giới hạn.
 - Khớp dáng với video mẫu chưa đủ đẹp: phải có lực dồn, nhanh chậm, đổi góc máy, khung chạm rõ.
 - Xem hình động cạnh mẫu ở tốc độ thật và chậm. Gửi bản thử dưới 15 giây sớm. Lỗi tự thấy thì sửa trước khi gửi.
+- **Quảng cáo sản phẩm có hai kiểu, chọn theo hàng:** ốp, thẻ, hộp chụp thẳng mặt thì dựng khối 3D (`studio/quangcao3d/`), nền theo dịp; đồ tròn, mềm, ảnh chụp chéo thì đèn rọi. Không dùng nền tuyết cho hàng không phải Giáng sinh. *(Người dùng đồng ý gộp, 24/12/2026)*

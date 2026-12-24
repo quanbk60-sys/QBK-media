@@ -1,0 +1,14 @@
+{
+ "chu_de": "giang-sinh",
+ "san_pham": {"anh": "op.png", "hinh": "op"},
+ "gia": {"goc": 100000, "moi": 40000, "giam": 60},
+ "nut": "Nhận ưu đãi",
+ "minh_hoa": true,
+ "am": {"giong": "audio/narration.wav", "tu": 0.1, "nhac": "auto"},
+ "canh": [
+  {"kieu": "mo-dau", "den": 3.0, "chu": [{"text": "Giáng sinh đến rồi!", "tu": 0.1, "den": 1.05}, {"text": "Câu mời ngắn", "tu": 1.2, "den": 2.7}]},
+  {"kieu": "gioi-thieu", "den": 6.0, "chu": [{"text": "Tên sản phẩm", "tu": 3.3, "den": 4.3}, {"text": "Một điểm nổi bật thật", "tu": 4.5, "den": 5.8}]},
+  {"kieu": "gia", "den": 11.0, "moc": {"goc": 6.3, "gach": 7.7, "nhan": 8.1, "chi_con": 9.3, "moi": 9.55}},
+  {"kieu": "ket", "den": 16.8, "chu": [{"text": "Link dưới giỏ hàng", "tu": 11.3, "den": 12.0}, {"text": "Câu kêu gọi", "tu": 12.3, "den": 13.7}]}
+ ]
+}

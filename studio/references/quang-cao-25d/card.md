@@ -6,6 +6,9 @@
 - Ảnh khung: `contact.png`, `frames/`.
 - Phong cách engine: **`quang-cao-25d`** (engine3d). Phim mẫu `studio/engine3d/examples/quang-cao-25d-demo.json`.
 
+## Hai kiểu dựng (24/12/2026)
+Người dùng đồng ý gộp video ốp Giáng sinh vào phong cách này ("Gộp vào đi"). Kiểu **khối 3D** ở `studio/quangcao3d/` (bảng chọn kiểu, chủ đề, cách ghi `quangcao.json` trong README ở đó). Kiểu **đèn rọi** là phần còn lại của thẻ này, giữ nguyên.
+
 ## Trình tự đoạn quảng cáo của mẫu (giây 7 đến 36)
 Đoạn quảng cáo của mẫu có 9 nhịp:
 1. Cận cảnh từng bên tai nghe trên nền đen, vệt sáng xanh lướt ngang.

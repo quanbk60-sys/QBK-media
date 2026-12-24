@@ -153,6 +153,8 @@ Nhân vật anime 3D thật (tệp `.vrm` của VRoid Studio): có mặt, tóc v
 - Thời gian dựng: khoảng 3 s máy cho mỗi khung 1080×1920 (demo 12 giây mất 16 phút). Video 60 giây (1.800 khung) mất khoảng 80–90 phút, `cinematic-fast` khoảng 40 phút. Nên phác trước bằng `--fps 2`.
 
 ## Quảng cáo sản phẩm 2.5D (`"style": "quang-cao-25d"`)
+> Đây là kiểu **đèn rọi**. Ốp, thẻ, hộp chụp thẳng mặt thì xem kiểu **khối 3D** ở `studio/quangcao3d/README.md` trước.
+
 Sân khấu tối, đèn rọi, sản phẩm nổi giữa màn hình, chữ số khổng lồ phía sau, giao diện giá và voucher, hình nhảy theo phách nhạc. Mặc định: 9:16 toàn màn, `time: "stage"`, không sương mù, `look` cinematic-fast màu trung tính (giữ đúng màu sản phẩm), `theme: "promo"` (từ khóa vàng). Thẻ mẫu `studio/references/quang-cao-25d/card.md`, phim mẫu `examples/quang-cao-25d-demo.json`.
 
 Đồ vật (`promo.js`):
