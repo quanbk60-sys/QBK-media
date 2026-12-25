@@ -30,7 +30,7 @@ if k=='world':
             a=np.asarray(im.crop((i*N,j*N,i*N+N,j*N+N)).convert('RGB'),np.float32)/255
             lon=-180+(i*N+np.arange(N)+.5)/60; lat=90-(j*N+np.arange(N)+.5)/60; la=np.clip(lat,-84.9,84.9)
             h=samp(t,m,lon,la); r,g,b=a[...,0],a[...,1],a[...,2]
-            wat=nd.gaussian_filter(((b>r+.03)&(b>g-.02)&~((h>400)&(r>.75))).astype(np.float32),.7)[...,None]
+            wat=nd.gaussian_filter((b>r+.17).astype(np.float32),.7)[...,None]
             rel=np.clip(shade(h,1850*np.cos(np.radians(la))[:,None],1850,9),.55,1.45)
             L=grade(lin(a))*.62; L=L**1.12
             fine=np.clip(shade(h,1850*np.cos(np.radians(la))[:,None],1850,5),.6,1.3)[...,None]
