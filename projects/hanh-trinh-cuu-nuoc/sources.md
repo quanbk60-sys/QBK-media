@@ -9,5 +9,7 @@ Qua trích đoạn tìm kiếm (chưa đọc cả bài):
 6. 1927 rời Quảng Châu (5/1927): Tạp chí Lịch sử Đảng (vjol.info.vn 141429). Trở lại châu Âu 1927, sang Xiêm 1928: thesmartlocal.com.
 7. Từ Ý (cảng Napoli) đi Xiêm giữa 1928: hcmcpv.org.vn "Hành trình đi tìm hình của nước"; các nguồn lệch tháng -> phim nói "giữa năm 1928, từ nước Ý".
 8. 5/6/1911, Văn Ba, phụ bếp 21 tuổi, Marseille 6/7/1911: vietnamplus.vn post1155997.
-9. Yêu sách tám điểm 18/6/1919, không được xem xét: rosalux.de 43321, vjol.info.vn. Luận cương Lênin 7/1920, câu "Đây là cái cần thiết cho chúng ta…", cào tuyết và đốt lò ở London: giữ theo nguồn lượt trước, lần này chưa tìm lại được trích đoạn.
+9. Yêu sách tám điểm 18/6/1919, không được xem xét: rosalux.de 43321, vjol.info.vn. 
+10. London (cào tuyết, coi hệ thống nước nóng, phụ bếp khách sạn): vufo.org.vn bài 52-96061.
+11. Câu "Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta!": Hồ Chí Minh, "Con đường dẫn tôi đến chủ nghĩa Lênin" (1960), trong Hồ Chí Minh Toàn tập. Lần này chưa tìm được trang mở để đối chiếu từng chữ; nên soát lại với Toàn tập.
 Hình: Copernicus Sentinel-2 / ESA WorldCover 2021 (CC BY 4.0); Natural Earth II (miền công cộng); Terrain Tiles (SRTM, GMTED, ETOPO1). Tuyến đường là sơ đồ. Vị trí Pác Bó và cột mốc 108 gần đúng.
