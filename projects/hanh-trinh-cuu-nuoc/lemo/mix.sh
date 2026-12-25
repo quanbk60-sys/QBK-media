@@ -1,0 +1,3 @@
+set -e; . /home/user/work/env.sh; cd /home/user/work; $LIB/.venv/bin/python $P/lemo/mix.py
+m=$(ffmpeg -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2>&1 | sed -n '/{/,/}/p'); q(){ echo "$m" | jq -r .$1; }
+ffmpeg -v error -y -i mix.wav -af "loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=$(q input_i):measured_TP=$(q input_tp):measured_LRA=$(q input_lra):measured_thresh=$(q input_thresh):offset=$(q target_offset):linear=true" -ar 48000 $P/audio/master.wav; ffmpeg -i $P/audio/master.wav -af ebur128=peak=true -f null - 2>&1 | grep -E "I:|Peak:|LRA:"|tail -3; ffprobe -v error -show_entries format=duration -of csv=p=0 $P/audio/master.wav

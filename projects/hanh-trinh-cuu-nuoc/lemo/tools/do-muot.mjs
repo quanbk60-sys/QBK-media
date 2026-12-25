@@ -1,0 +1,4 @@
+// đo độ mượt máy quay: tốc độ tâm khung (px/khung), phóng, xoay ở 30 khung/giây
+import {build,cam,R,dot} from '../camera.js';import fs from 'fs';const J=JSON.parse(fs.readFileSync(new URL('../cues.json',import.meta.url))),D=J.dur;build(D,J.warp);
+let p=cam(0),pv=null,rows=[];for(let f=1;f<D*30;f++){const c=cam(f/30),d=Math.acos(Math.min(1,dot(c.n,p.n)))*R/Math.sqrt(c.w*p.w)*1080,z=Math.log(c.w/p.w)*540,h=(c.head-p.head)*540;const v=[d,z,h];const j=pv?Math.hypot(...v.map((x,i)=>x-pv[i])):0;rows.push([f/30,d,z,h,j]);pv=v;p=c}
+for(const[i,n]of[[1,'trượt'],[2,'phóng'],[3,'xoay'],[4,'giật (đổi tốc)']]){const s=[...rows].sort((a,b)=>Math.abs(b[i])-Math.abs(a[i])),o=[];for(const r of s){if(o.every(q=>Math.abs(q[0]-r[0])>1.2))o.push(r);if(o.length>8)break}console.log(n,o.map(r=>`${r[0].toFixed(1)}s:${r[i].toFixed(1)}`).join('  '))}

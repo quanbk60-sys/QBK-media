@@ -1,0 +1,6 @@
+lemo/assets/
+lemo/out/
+qa/
+*.wav
+!lemo/voice/congo2.wav
+output/
