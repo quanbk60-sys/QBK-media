@@ -77,21 +77,21 @@
    {
     "start": 12.0,
     "text": "Bức cao nhất",
-    "end": 12.89
+    "end": 12.81
    },
    {
-    "start": 12.89,
+    "start": 12.81,
     "text": "từng được dựng lên",
-    "end": 13.73
+    "end": 13.57
    },
    {
-    "start": 13.73,
+    "start": 13.57,
     "text": "cao gần mười mét,",
-    "end": 14.78
+    "end": 14.65
    },
    {
-    "start": 14.78,
-    "text": "nặng tám mươi hai tấn.",
+    "start": 14.65,
+    "text": "nặng hơn bảy mươi tấn.",
     "end": 15.78
    },
    {
@@ -548,7 +548,7 @@
     },
     {
      "type": "chip",
-     "text": "Nguồn: Wikipedia, mục Moai",
+     "text": "Nguồn: Guinness World Records",
      "x": 540,
      "y": 940,
      "align": "center",
@@ -560,7 +560,7 @@
      "type": "sketch",
      "name": "height",
      "from": 0.15,
-     "t2": 2.78
+     "t2": 2.65
     },
     {
      "type": "sketch",
@@ -1129,8 +1129,8 @@
      "type": "sketch",
      "name": "trek",
      "enter": "none",
-     "t0": 1.4,
-     "run": 1.15
+     "t0": 0.75,
+     "run": 0.8
     },
     {
      "type": "chip",
@@ -1148,14 +1148,14 @@
      "text": "18 NGƯỜI",
      "y": 1345,
      "size": 100,
-     "to": 1.4
+     "to": 0.75
     },
     {
      "type": "counter",
      "value": 100,
      "suffix": " MÉT",
-     "from": 1.4,
-     "dur": 1.15,
+     "from": 0.75,
+     "dur": 0.8,
      "size": 84,
      "y": 1345,
      "x": 300
@@ -1164,8 +1164,8 @@
      "type": "counter",
      "value": 40,
      "suffix": " PHÚT",
-     "from": 2.0,
-     "dur": 0.7,
+     "from": 0.95,
+     "dur": 0.6,
      "size": 84,
      "y": 1345,
      "x": 775

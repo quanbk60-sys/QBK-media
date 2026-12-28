@@ -2,7 +2,7 @@ Những bức tượng nặng hàng chục tấn, mà có thể đã đi bộ?
 Nghe như chuyện cổ tích. Vậy bằng chứng đâu?
 Đây là đảo Phục Sinh, giữa Thái Bình Dương, thuộc Chile.
 Trên đảo có hơn chín trăm bức tượng đá, gọi là moai.
-Bức cao nhất từng được dựng lên cao gần mười mét, nặng tám mươi hai tấn.
+Bức cao nhất từng được dựng lên cao gần mười mét, nặng hơn bảy mươi tấn.
 Phần lớn được tạc trong khoảng năm một nghìn hai trăm năm mươi đến một nghìn năm trăm.
 Gần như tất cả ra đời ở cùng một nơi, mỏ đá núi lửa Rano Raraku.
 Đến nay, gần bốn trăm bức vẫn còn nằm lại ở đó.

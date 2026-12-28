@@ -38,7 +38,7 @@ export const SK = {
   height(c, e, k, d, F) { // tượng gần 10 m cạnh cột người 1,7 m
     mh(c, F);
     const H = 225, y = 1468, q = ez(cl(k / 0.8)); line(c, [[80, y], [1000, y]], 'rgba(255,255,255,.35)', 5); at(c, 330, y, 0, () => front(c, H)); pin(c, 190, y, H * 0.17, '#fff'); line(c, [[425, y - 4], [425, y - H * q]], GOLD, 6); line(c, [[408, y - H * q], [442, y - H * q]], GOLD, 6);
-    txt(c, F, 'GẦN 10 MÉT', 470, 1338, 66, GOLD, 'left'); if (k > (e.t2 ?? 1.5)) txt(c, F, '82 TẤN', 470, 1432, 84, GOLD, 'left'); },
+    txt(c, F, 'GẦN 10 MÉT', 470, 1338, 66, GOLD, 'left'); if (k > (e.t2 ?? 1.5)) txt(c, F, '≈ 74 TẤN', 470, 1432, 84, GOLD, 'left'); },
   dbase(c, e, k, d, F) { // trái: đế chữ D nhìn từ trên; phải: thân chúi
     mh(c, F);
     const a = cl(k / 0.4), b = cl((k - (e.t2 ?? 2)) / 0.4), y = 1348; c.save(); c.globalAlpha *= a; c.fillStyle = '#A79C8A'; c.strokeStyle = GOLD; c.lineWidth = 7; c.beginPath(); c.moveTo(120, y - 62); c.lineTo(340, y - 62); c.bezierCurveTo(350, y + 75, 110, y + 75, 120, y - 62); c.closePath(); c.fill(); c.stroke(); txt(c, F, 'ĐẾ HÌNH CHỮ D', 230, 1462, 36); txt(c, F, 'nhìn từ trên', 230, y - 4, 25, '#1B1712'); c.restore();
