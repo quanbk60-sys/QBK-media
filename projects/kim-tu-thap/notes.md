@@ -1,0 +1,11 @@
+# Ghi chú dựng
+- Commons không có ảnh tự do của giấy cói Merer, Wadi al-Jarf, Tura, khu phố thợ, Hatnub: dùng ảnh vệ tinh Esri có ghim (fetch_sat.py). Tọa độ Wadi al-Jarf và Heit el-Ghurab lấy từ tìm kiếm web; Hatnub là điểm gần đúng.
+- Chữ sơn đỏ là bản vẽ chép của Lepsius (thế kỷ 19), tên vua Khufu, không phải tên đội thợ; ghi rõ trên hình.
+- Khu phố thợ chủ yếu thời Khafre, Menkaure: ghi trên hình. Vò bia là hiện vật Cổ Vương quốc ở Lyon, không phải từ mộ thợ Giza.
+- Trong phiên này các nguồn chỉ đọc qua đoạn trích tìm kiếm, mạng chặn mở trang gốc.
+- Dựng: fetch_sat.py, build_scene.py (đọc shots.py), render.mjs --name raw, mix.sh. Ảnh Commons tải lại theo photos/commons.json.
+- Xử lý ảnh trước khi dựng (corridor-vn.png: chỉ phần b của sơ đồ, thay chữ Anh bằng chữ Việt và khoanh hành lang; graffiti-pad.png: thêm nền; aerial-crop.jpg: cắt bỏ máy bay, tăng tương phản). Ảnh gốc CC BY / PD, có ghi tác giả; phần đã chỉnh sửa cần nói rõ khi đăng.
+- Engine: thêm scene.emblem ('chart' mặc định, 'pyramid', 'none') trong typhu.mjs; fitCaptions không tính dấu * vào bề rộng. User-Agent các công cụ tải đổi sang tên chung MediaFetch/1.0.
+- Nhạc: music.py audio/music.wav --dur 78 --mood cinematic --rise 31 --seed 11 --bpm 74
+- Vòng 2 kiểm định: nhãn ScanPyramids dời khỏi trục số, dải chữ cảnh vò bia đổi lời.
+- Vòng 1 góp ý (màu phụ đề): phụ đề lấy từ captions-lines.txt, cụm vàng đánh dấu tay. Ảnh gốc không còn trong gói mã nguồn, nên dùng recaption.mjs vẽ lại riêng dải phụ đề (y 1490–1640) lên bản 1080p đã giao; hình, nhãn, tiếng giữ nguyên.

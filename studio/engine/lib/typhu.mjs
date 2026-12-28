@@ -17,7 +17,9 @@ const fadeIn = (e, t, d = 0.25) => (e.enter === 'none' ? 1 : clamp(local(e, t) /
 
 // ---------- assets: ảnh tải trước; clip được cắt thành chuỗi JPEG trong RAM rồi giải mã từng khung ----------
 const items = e => e.paths ? e.paths.map(p => typeof p === 'string' ? {path: p} : p) : e.path ? [{path: e.path, focus: e.focus, credit: e.credit, seek: e.seek, speed: e.speed, kenburns: e.kenburns}] : [];
+let EMBLEM = 'chart'; // scene.emblem: 'chart' (mặc định) | 'pyramid' | 'none'
 export async function preloadTyPhu(s) {
+  EMBLEM = s.emblem ?? 'chart';
   s._tp = {img: new Map(), clip: new Map()};
   for (const sh of s.shots) for (const e of sh.elements || []) {
     if (e.type !== 'panel') continue;
@@ -168,6 +170,12 @@ export function drawTyPhu(ctx, e, t, s, shotDur) { e._shotDur = shotDur; PAINT[e
 // Nền navy + biểu tượng riêng của QBK: đồ thị đi lên nét mảnh trong vòng tròn đồng xu (không dùng quả địa cầu của mẫu).
 export function paintTyPhuBg(ctx, W, H) {
   const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, NAVY); g.addColorStop(1, NAVY_DEEP); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  if (EMBLEM === 'none') return;
+  if (EMBLEM === 'pyramid') { // kim tự tháp nét mảnh, sát đáy khung
+    const px = W / 2, base = H - 40, hh = 230, w2 = 330; ctx.save(); ctx.lineJoin = 'round'; ctx.lineWidth = 4; ctx.strokeStyle = 'rgba(245,200,66,.26)';
+    ctx.beginPath(); ctx.moveTo(px - w2, base); ctx.lineTo(px, base - hh); ctx.lineTo(px + w2, base); ctx.closePath(); ctx.stroke(); ctx.beginPath(); ctx.moveTo(px, base - hh); ctx.lineTo(px + 90, base); ctx.stroke();
+    ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,.12)'; for (let i = 1; i < 7; i++) { const q = i / 7; ctx.beginPath(); ctx.moveTo(px - w2 * q, base - hh * (1 - q)); ctx.lineTo(px + w2 * q, base - hh * (1 - q)); ctx.stroke(); } ctx.restore(); return;
+  }
   const cx = W / 2, cy = H - 300, R = 150; ctx.save(); ctx.strokeStyle = 'rgba(255,255,255,.12)'; ctx.lineWidth = 3;
   ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.stroke(); ctx.beginPath(); ctx.arc(cx, cy, R - 14, 0, Math.PI * 2); ctx.stroke();
   ctx.lineWidth = 2; for (let i = -2; i <= 2; i++) { ctx.beginPath(); ctx.moveTo(cx - R * 0.7, cy + i * 40); ctx.lineTo(cx + R * 0.7, cy + i * 40); ctx.globalAlpha = 0.45; ctx.stroke(); } ctx.globalAlpha = 1;

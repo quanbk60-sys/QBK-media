@@ -58,7 +58,7 @@ fs.rmSync(tmpV); fs.rmSync(tmpA);
 // subtitles sidecar + contact sheet
 const fmt = x => { const ms = Math.round(x * 1000), h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, sec = Math.floor(ms / 1000) % 60; return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(sec).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
 const cues = s.captionItems.filter(c => c.end > from && c.start < to);
-fs.writeFileSync(path.join(out, `${name}.srt`), cues.map((c, i) => `${i + 1}\n${fmt(Math.max(0, c.start - from))} --> ${fmt(Math.min(to, c.end) - from)}\n${c.text}\n`).join('\n'));
+fs.writeFileSync(path.join(out, `${name}.srt`), cues.map((c, i) => `${i + 1}\n${fmt(Math.max(0, c.start - from))} --> ${fmt(Math.min(to, c.end) - from)}\n${c.text.replace(/\*/g, '')}\n`).join('\n'));
 const n = Math.min(12, Math.max(4, Math.round((to - from) / 2)));
 spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', mp4, '-vf', `fps=${n}/${to - from},scale=270:480,tile=${Math.min(n, 6)}x${Math.ceil(n / 6)}`, '-frames:v', '1', path.join(out, `${name}-contact.png`)]);
 console.log(JSON.stringify({output: mp4, seconds: +(to - from).toFixed(2), frames, render_s: +((Date.now() - t0) / 1000).toFixed(1), captions: cues.length, sfx_events: events.length}));

@@ -5,9 +5,9 @@
  "textFollowsCamera": true,
  "headline": "NĂM 2008, *ELON MUSK* CHỈ CÒN *MỘT LẦN PHÓNG CUỐI CÙNG*",
  "captions": {"items": [
-  {"start": 0.1, "end": 2.9, "text": "Năm 2008, Elon Musk *37* tuổi."},
-  {"start": 3.0, "end": 5.4, "text": "Tên lửa của ông đã hỏng *ba* lần liên tiếp."},
-  {"start": 5.5, "end": 8.3, "text": "Ngày 28/9/2008, lần thứ tư *bay* vào quỹ đạo."}
+  {"start": 0.1, "end": 2.9, "text": "Năm 2008, Elon Musk *37 tuổi*."},
+  {"start": 3.0, "end": 5.4, "text": "Tên lửa của ông đã hỏng *ba lần* liên tiếp."},
+  {"start": 5.5, "end": 8.3, "text": "Ngày 28/9/2008, *lần thứ tư* bay vào quỹ đạo."}
  ]},
  "cast": {"musk": {"body": "#2B2F36"}},
  "shots": [

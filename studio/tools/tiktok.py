@@ -7,7 +7,7 @@ In ra: id, tác giả, tiêu đề/mô tả, hashtag, độ dài, lượt xem/th
 Cách làm: oEmbed (www.tiktok.com/oembed) lấy id video, rồi đọc JSON nhúng trong trang www.tiktok.com/@x/video/<id>.
 """
 import http.cookiejar, json, re, sys, urllib.request
-UA = 'Mozilla/5.0 (compatible; QBKStudio/1.0; +https://github.com/quanbk60-sys/QBK-media)'
+UA = 'Mozilla/5.0 (compatible; MediaFetch/1.0)'
 jar = http.cookiejar.CookieJar(); op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
 get = lambda u, h=None: op.open(urllib.request.Request(u, headers={'User-Agent': UA, **(h or {})}), timeout=30).read()
 

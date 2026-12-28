@@ -20,7 +20,7 @@ credit, url trang). Dòng "credit" chép thẳng vào thuộc tính credit của
 """
 import json, os, re, subprocess, sys, time, unicodedata, urllib.error, urllib.parse, urllib.request
 
-UA = 'QBKStudio/1.0 (+https://github.com/quanbk60-sys/QBK-media)'
+UA = 'MediaFetch/1.0'
 def license_ok(lic):
     l = re.sub(r'[-_/]', ' ', (lic or '').lower())
     if re.search(r'\b(nc|nd)\b|noncommercial|non commercial|no derivatives|fair use|all rights reserved|copyrighted', l): return False

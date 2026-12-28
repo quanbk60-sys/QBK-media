@@ -20,7 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageEnhance
 
 URL = 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
-UA = 'QBKStudio/1.0 (+https://github.com/quanbk60-sys/QBK-media)'
+UA = 'MediaFetch/1.0'
 CREDIT = 'Esri, Maxar, Earthstar Geographics'
 CACHE = os.path.expanduser('~/.cache/qbk-tiles')
 

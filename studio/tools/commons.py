@@ -7,7 +7,7 @@ PHẢI được điền vào commons.json (trường author, license) trước k
 Khi API Commons mở (không bị 429), script tự điền từ extmetadata.
 """
 import hashlib, json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
-UA = 'QBKStudio/1.0 (+https://github.com/quanbk60-sys/QBK-media)'
+UA = 'MediaFetch/1.0'
 
 
 def get(url, tries=4):

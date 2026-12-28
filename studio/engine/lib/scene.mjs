@@ -12,6 +12,7 @@ import {getStyle, paintBackground, paintOverlay} from './styles.mjs';
 import {GEO_TYPES, validateGeo, drawGeo, sampleView, project, credit, preloadGeo, shade} from './geo.mjs';
 import {prepareBds} from './bds.mjs';
 import {GROUND_TYPES, preloadOverlays, preloadClips, prepareClips} from './tienich.mjs';
+import {goldWords, markEachWord, markIssues, parseMarks, stripMarks} from './highlight.mjs';
 import {TP_TYPES, validateTyPhu, drawTyPhu, preloadTyPhu, prepareTyPhu, paintHeadline} from './typhu.mjs';
 import {validateClip, prepareClip, drawClip, closeClips} from './clip.mjs';
 import {NEWS_TYPES, validateNews, drawNews, preloadNews, karaokeCaption} from './news.mjs';
@@ -45,7 +46,7 @@ export function loadScene(file) {
   // blurband layout: draw a 16:9 band; render.mjs places it in the middle of the 9:16 frame over a blurred enlarged copy
   if (s.styleDef.layout === 'blurband') { s.outHeight = s.height; s.height = Math.round(s.width * 9 / 16 / 2) * 2; }
   s.captionStyle = {y: cap.y ?? s.styleDef.captionY ?? (s.outHeight ? s.height - 62 : Math.round(s.height * 0.73)), size: cap.size ?? s.styleDef.captionSize ?? (s.outHeight ? 46 : 58), color: cap.color || '#2A2723', maxWidth: cap.maxWidth ?? s.styleDef.captionMaxWidth ?? s.width - 120};
-  s.captionItems = items.map(c => ({start: c.start + lead, end: c.end + lead, text: c.text}));
+  s.captionItems = items.map(c => ({start: c.start + lead, end: c.end + lead, text: c.text, ...(c.size && {size: c.size})}));
   if (!s.duration) s.duration = Math.max(...s.shots.map(x => x.end), ...s.captionItems.map(c => c.end + 0.4), 1);
   validate(s);
   collageSfx(s);
@@ -263,7 +264,12 @@ export function makeRenderer(s) {
       // over a full-frame video clip: white text, dark outline (paper-coloured outline would glow on footage)
       const onVideo = sh.elements?.some(e => e.type === 'clip' && e.full && t >= (e.from ?? 0) && (e.to === undefined || t < e.to));
       ctx.lineWidth = ST.captionStrokeW ?? 10; ctx.lineJoin = 'round'; ctx.strokeStyle = onVideo ? 'rgba(10,10,10,.85)' : ST.caption?.stroke || 'rgba(243,234,219,.9)'; const cy = ST.captionOnBar ? s.height - 190 : st.y; const fill = (s.captions?.color) || (onVideo ? '#FFFFFF' : ST.caption?.color || st.color);
-      if (ST.captionHighlight) { // word by word, the longest word (the keyword) in highlight colour
+      if (ST.captionHighlight && !ST.captionAutoKey) { // chỉ cụm *…* được tô, còn lại trắng (highlight.mjs)
+        if (cue.size) ctx.font = ST.captionFont.replace('{size}', cue.size);
+        const tk = goldWords(ST.captionWords ? cue.text.toUpperCase() : cue.text), sp = ctx.measureText(' ').width, ws = tk.map(k => ctx.measureText(k.w).width);
+        let x = s.width / 2 - (ws.reduce((a, b) => a + b, 0) + sp * (tk.length - 1)) / 2; ctx.textAlign = 'left';
+        tk.forEach((k, i) => { ctx.strokeText(k.w, x, cy); ctx.fillStyle = k.hot ? ST.captionHighlight : fill; ctx.fillText(k.w, x, cy); x += ws[i] + sp; });
+      } else if (ST.captionHighlight) { // word by word, the longest word (the keyword) in highlight colour
         const text = ST.captionWords ? cue.text.toUpperCase() : cue.text, words = text.split(' '), sp = ctx.measureText(' ').width;
         // keyword: a word written *like this* in the captions file, otherwise the longest non-filler word
         const STOP = new Set(['ĐƯỢC','THÌ','LÀ','VÀ','CỦA','NHỮNG','MỘT','CÁC','CHO','VỚI','NÀY','ĐÓ','KHI','ĐÃ','SẼ','ĐANG','RỒI','CŨNG','NHƯNG','MÀ','NÊN','VÌ','BẠN','NÓ','TA','RA','VÀO','LÊN','XUỐNG','HẲN','RẤT','CÒN','NHƯ','TỪ','TRONG','TRÊN','DƯỚI','ĐỂ','CÓ']);
@@ -286,16 +292,20 @@ export function makeRenderer(s) {
 export function fitCaptions(s) {
   const cv = createCanvas(10, 10), ctx = cv.getContext('2d'); ctx.font = s.styleDef.captionFont ? s.styleDef.captionFont.replace('{size}', s.captionStyle.size) : `600 ${s.captionStyle.size}px Sans`;
   const out = [];
+  const own = s.styleDef.captionHighlight && !s.styleDef.captionAutoKey, base = ctx.font; // own: màu vàng chỉ theo dấu *…*
   const push = c => {
-    if (ctx.measureText(c.text).width <= s.captionStyle.maxWidth || !c.text.includes(' ')) return out.push(c);
+    ctx.font = c.size && s.styleDef.captionFont ? s.styleDef.captionFont.replace('{size}', c.size) : base;
+    if (ctx.measureText(stripMarks(c.text)).width <= s.captionStyle.maxWidth || !c.text.includes(' ')) return out.push(c);
     const words = c.text.split(' '), mid = c.text.length / 2; let best = 1, bd = Infinity, acc = 0;
-    words.forEach((w, i) => { acc += w.length + 1; if (i < words.length - 1 && Math.abs(acc - mid) < bd) { bd = Math.abs(acc - mid); best = i + 1; } });
+    const tk = own ? parseMarks(c.text) : null, inside = i => tk && tk[i].c >= 0 && tk[i].c === tk[i + 1]?.c; // không cắt giữa cụm vàng
+    words.forEach((w, i) => { acc += w.length + 1; if (i < words.length - 1 && !inside(i) && Math.abs(acc - mid) < bd) { bd = Math.abs(acc - mid); best = i + 1; } });
     const a = words.slice(0, best).join(' '), b = words.slice(best).join(' '), split = c.start + (c.end - c.start) * a.length / c.text.length;
-    push({start: c.start, end: split, text: a}); push({start: split, end: c.end, text: b});
+    push({...c, end: split, text: a}); push({...c, start: split, text: b});
   };
-  let items = s.captionItems;
+  let items = own ? s.captionItems.map(c => ({...c, text: markEachWord(c.text)})) : s.captionItems;
   const N = s.styleDef.captionWords;
   if (N) items = items.flatMap(c => { const w = c.text.split(' '), parts = []; for (let i = 0; i < w.length; i += N) parts.push(w.slice(i, i + N).join(' '));
     const tot = parts.reduce((a, p) => a + p.length, 0); let t = c.start; return parts.map(p => { const d = (c.end - c.start) * p.length / tot, r = {start: t, end: t + d, text: p}; t += d; return r; }); });
   items.forEach(push); s.captionItems = out;
+  if (own) for (const c of out) for (const m of markIssues(c.text)) console.error(`phụ đề ${c.start.toFixed(2)}s "${stripMarks(c.text)}": ${m}`);
 }

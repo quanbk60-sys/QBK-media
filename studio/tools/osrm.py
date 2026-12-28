@@ -14,7 +14,7 @@ trang Wikipedia của địa điểm, hoặc dò trên ảnh vệ tinh bằng sa
 """
 import json, sys, time, urllib.request
 
-UA = 'QBKStudio/1.0 (+https://github.com/quanbk60-sys/QBK-media)'
+UA = 'MediaFetch/1.0'
 
 
 def simplify(pts, tol):

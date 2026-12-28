@@ -1,0 +1,16 @@
+{
+ "slug": "kim-tu-thap",
+ "style": "ty-phu",
+ "stage": "Chờ duyệt",
+ "aspect": "9:16",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "tempo": 1.2,
+  "duration_s": 75.21
+ },
+ "duration": 77.6,
+ "scenes": 22,
+ "loudness": "-13.9 LUFS, -1.1 dBTP",
+ "round": 2
+}

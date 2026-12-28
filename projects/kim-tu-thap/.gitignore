@@ -1,0 +1,12 @@
+photos/*.jpg
+photos/*.png
+sat/
+hd/
+wt/
+clips/
+output/*
+!output/raw.srt
+audio/
+qa/*.jpg
+hd.log
+__pycache__/
