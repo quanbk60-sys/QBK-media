@@ -1,0 +1,16 @@
+{
+ "slug": "tuong-moai",
+ "style": "ty-phu",
+ "stage": "Chờ duyệt",
+ "aspect": "9:16",
+ "voice": "Bodi",
+ "tts": {
+  "voice": "Bodi",
+  "tempo": 1.04,
+  "duration_s": 73.7
+ },
+ "duration": 76.1,
+ "scenes": 20,
+ "loudness": "-14.3 LUFS, -1.1 dBTP",
+ "round": 1
+}

@@ -11,6 +11,7 @@ Dữ kiện do người dùng đọc ngày 28/12/2026 và ghi trong yêu cầu. 
 | 9 | bức làm dở khoảng 21 m | Wikipedia, Moai | khớp (Guinness 21,60 m) |
 | 11 | truyền thuyết tượng tự bước đi, có người ra lệnh | truyền khẩu Rapa Nui; Wikipedia, Moai (Oral histories) | "tượng đi" khớp; "có người ra lệnh": một bài hát kể tổ tiên làm tượng bước đi |
 | 12 | 2025, Lipo và Hunt, 962 bức, 62 bức dọc đường | J. Archaeol. Sci. 183, 106383 | khớp |
+| hình 13 | moai nằm trên đường Ara Moai, 1914–1915 | ghi chú của Bảo tàng Anh trên trang File: của Commons (PD-old) | đã đọc |
 | 13 | đế chữ D, chúi 5–15° | cùng bài; Binghamton | chưa tra góc |
 | 14 | dáng đó giúp tượng lắc và nhích tới | Binghamton; J. Archaeol. Sci. 2025 | khớp (nghiên cứu mô tả tượng lắc qua lại khi kéo dây) |
 | hình 9 | bức Te Tokanga làm dở nằm ở nền ảnh | chú thích ảnh Commons của Dennis G. Jarvis | trang File: đã đọc |

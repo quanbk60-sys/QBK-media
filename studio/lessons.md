@@ -39,6 +39,10 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Video mẫu (TikTok 1,6 triệu lượt xem) dùng **ảnh báo chí, clip truyền hình, ảnh AI giả cảnh thật và ảnh sai năm**. QBK **không làm theo**: chỉ dùng ảnh và clip có giấy phép tự do, đúng sự kiện, đúng năm, có dòng ghi nguồn. Khoảnh khắc không có ảnh tự do thì vẽ bằng code và gắn nhãn "Minh họa". *(Học mẫu tỉ phú, 16/11/2026)*
 - Tài sản tỉ phú thay đổi từng ngày: luôn ghi "theo Forbes/Bloomberg, ngày …". Câu trích của nhân vật phải có nguồn gốc (phỏng vấn, sách, ngày); không có thì bỏ. *(Học mẫu tỉ phú)*
 - **Phụ đề phong cách tỉ phú trắng hết cả phim, không tô vàng từ nào.** Tiêu đề, số đếm, nhãn phía trên đã vàng, tô thêm ở phụ đề là rối. *(Người dùng, Kim tự tháp vòng 2, 28/12/2026)*
+- **Máy đọc có thể bỏ mất cả câu mà không báo lỗi** (2 trong 3 lần thu phim Tượng moai thiếu đúng một đoạn, `align.py` không phát hiện). Thu xong phải chạy nhận dạng giọng nói tại chỗ rồi so với `narration.txt`: `projects/tuong-moai/asr.py`; căn phụ đề theo từ nghe được bằng `align2.py`. *(Tượng moai, 28/12/2026)*
+- Nửa dưới khung không để trống: dùng phần tử `sketch` (sơ đồ code của riêng phim, `scene.sketches`), sơ đồ nào cũng ghi "Minh họa". *(Người dùng, Tượng moai)*
+- Không ngắt đôi năm hay con số trong phụ đề; dòng dài thì thu nhỏ chữ. *(Kiểm định, Tượng moai)*
+- Wikimedia giới hạn theo dải mạng chung (429, Retry-After 10): `projects/tuong-moai/dl.py` tải mỗi lượt cách 11 giây, xoay vòng tới khi đủ. *(Tượng moai)*
 - API Commons báo 429 thì `commons.py` tự đọc wikitext thô của trang File: (`index.php?action=raw`) để lấy tác giả, ngày, giấy phép. *(Học mẫu tỉ phú)*
 - Người dùng muốn **ảnh thật thay minh họa ở mọi chỗ có ảnh tự do**, kể cả khoảnh khắc thất bại (ảnh chụp webcast, ảnh tên lửa trên bệ đúng lần phóng, ghi rõ ngày chụp thật). Chỉ vẽ "Minh họa" khi thật sự không có ảnh. Video tỉ phú kể tới hiện tại dài khoảng 2 phút là được. *(Elon Musk 2008, vòng 1, 17/11/2026)*
 - upload.wikimedia.org hay báo 429 với ảnh gốc và cỡ thumbnail lạ: tải thumbnail cỡ chuẩn (960, 1280 px) bằng curl, nghỉ vài giây giữa các file. *(Elon Musk 2008 vòng 2)*

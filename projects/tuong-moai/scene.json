@@ -970,17 +970,17 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/fallen-sang.jpg",
+     "path": "photos/road1914.jpg",
      "focus": [
-      0.9,
+      0.08,
       0.5
      ],
-     "kenburns": 1.12,
-     "credit": "Moai nằm đổ (đã tăng sáng) · TravelingOtter · CC BY 2.0"
+     "kenburns": 1.08,
+     "credit": "Đoàn thám hiểm Mana, 1914–1915 · Bảo tàng Anh · Phạm vi công cộng"
     },
     {
      "type": "chip",
-     "text": "Một bức moai nằm đổ trên đảo",
+     "text": "Moai nằm bên đường cổ · 1914–1915",
      "x": 40,
      "y": 170,
      "from": 0.2,
@@ -1238,13 +1238,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_Rapa_Nui_Easter_Island_jpg.jpg",
+     "path": "photos/Rano_Raraku_from_South_jpg.jpg",
      "focus": [
-      0.6,
+      0.3,
       0.5
      ],
-     "kenburns": 1.18,
-     "credit": "Ahu Tongariki · Yasna sunflower · CC BY-SA 4.0"
+     "kenburns": 1.2,
+     "credit": "Rano Raraku nhìn từ phía nam · Bjørn Christian Tørrissen · CC BY-SA 3.0"
     },
     {
      "type": "prop",

@@ -200,6 +200,8 @@ Render nặng hơn vẽ tay (địa cầu tính từng điểm ảnh): khoảng 
 ## Phong cách tỉ phú (`ty-phu`, `lib/typhu.mjs`)
 Học từ mẫu `studio/references/ty-phu-anh-that/card.md`. Đoạn mẫu: `examples/styles/ty-phu/sample.json`.
 
+`sketch`: sơ đồ vẽ bằng code của riêng phim. Khai báo `"sketches": "sketch.mjs"` ở cấp scene (tệp xuất `SK = {ten(ctx, e, k, dur, F) {...}}`, k = giây tính từ `from`), rồi dùng `{"type": "sketch", "name": "ten", "from": 0.2}`. Mẫu: `projects/tuong-moai/sketch.mjs`.
+
 Bố cục cố định (khung 1920): **ô hình** y 0–1080 (ảnh thật, ảnh ghép đôi, clip, hoặc ô tối cho cảnh vẽ bằng code) · **tiêu đề cố định** khoảng y 1140–1210 · **vùng số liệu** khoảng y 1290–1420 (`counter`, `timeline`) · **phụ đề** y 1500 (trắng hết, không tô vàng) · biểu tượng QBK mờ ở đáy. Chuyển cảnh mặc định `cut`.
 
 - Cấp scene: `"headline": "KHI BẠN *MUỐN BỎ CUỘC*, HÃY NHỚ…"` (từ trong `*…*` tô vàng, tự xuống tối đa 2 dòng). Hoặc `{text, y, size, maxLines}`. Shot có thể ghi đè bằng `headline` riêng.
