@@ -8,9 +8,8 @@ P={ # khóa: (tệp, dòng ghi)
 'crater':('Moai_in_various_stages_of_completion_in_the_crater','Moai làm dở, Rano Raraku · Docrgd · CC BY 4.0'),
 'south':('Rano_Raraku_from_South_jpg','Rano Raraku nhìn từ phía nam · {a} · {l}'),
 'giant':('Chile_03091_Mass_Production_49073126492_jpg','Mỏ đá Rano Raraku · Dennis G. Jarvis · CC BY-SA 2.0'),
-'quarry':('Rano_Raraku_quarry_jpg','Mỏ đá Rano Raraku · {a} · {l}'),
 'night':('Moai_Under_the_Milky_Way_Ahu_Tongariki_Easter_Isla','Ahu Tongariki ban đêm · {a} · {l}'),
-'fallen':('Fallen_Moai_Easter_Island_5955841177_jpg','Moai nằm đổ · TravelingOtter · CC BY 2.0'),
+'fallen':('fallen-sang','Moai nằm đổ (đã tăng sáng) · TravelingOtter · CC BY 2.0'),
 'view':('Vista_desde_el_Rano_Raraku_a_Tongariki_jpg','Nhìn từ Rano Raraku · {a} · {l}'),
 'avere':('Ahu_Tongariki_and_Traveling_Moai_jpg','Moai A Vere, Ahu Tongariki · Bjørn Christian Tørrissen · CC BY-SA 3.0'),
 'sunrise':('Sunrise_at_Ahu_Tongariki_HDR_jpg','Bình minh Ahu Tongariki · {a} · {l}')}

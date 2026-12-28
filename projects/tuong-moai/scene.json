@@ -101,12 +101,12 @@
    },
    {
     "start": 17.02,
-    "text": "trong khoảng năm",
-    "end": 17.58
+    "text": "trong khoảng",
+    "end": 17.42
    },
    {
-    "start": 17.58,
-    "text": "một nghìn hai trăm năm mươi",
+    "start": 17.42,
+    "text": "năm một nghìn hai trăm năm mươi",
     "end": 18.86
    },
    {
@@ -196,13 +196,14 @@
    },
    {
     "start": 41.12,
-    "text": "công bố nghiên cứu trên",
-    "end": 42.16
+    "text": "công bố nghiên cứu",
+    "end": 41.92
    },
    {
-    "start": 42.16,
-    "text": "chín trăm sáu mươi hai bức tượng.",
-    "end": 43.34
+    "start": 41.92,
+    "text": "trên chín trăm sáu mươi hai bức tượng.",
+    "end": 43.34,
+    "size": 55
    },
    {
     "start": 43.34,
@@ -345,10 +346,10 @@
      "type": "panel",
      "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
      "focus": [
-      0.62,
+      0.7,
       0.5
      ],
-     "kenburns": 1.2,
+     "kenburns": 1.35,
      "credit": "Ahu Tongariki · Bjørn Christian Tørrissen · CC BY-SA 3.0"
     },
     {
@@ -475,13 +476,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Ahu_Tongariki_Rapa_Nui_Easter_Island_jpg.jpg",
      "focus": [
-      0.5,
+      0.55,
       0.5
      ],
-     "kenburns": 1.12,
-     "credit": "Ahu Tongariki · ? · ?"
+     "kenburns": 1.3,
+     "credit": "Ahu Tongariki · Yasna sunflower · CC BY-SA 4.0"
     },
     {
      "type": "chip",
@@ -491,6 +492,15 @@
      "from": 0.2,
      "bg": "gold",
      "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "TƯỢNG ĐÁ MOAI",
+     "y": 1345,
+     "size": 88,
+     "to": 0.8400000000000001
     },
     {
      "type": "counter",
@@ -528,7 +538,7 @@
      "type": "panel",
      "path": "photos/Moai_Paro_1_jpg.jpg",
      "focus": [
-      0.6,
+      0.2,
       0.6
      ],
      "kenburns": 1.12,
@@ -573,9 +583,9 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Moai_in_various_stages_of_completion_in_the_crater.jpg",
      "focus": [
-      0.5,
+      0.75,
       0.5
      ],
      "kenburns": 1.12,
@@ -586,7 +596,7 @@
      "name": "labelBox",
      "x": 540,
      "y": 900,
-     "from": 1.8,
+     "from": 1.64,
      "enter": "pop",
      "params": {
       "text": "KHOẢNG NĂM 1250 – 1500",
@@ -632,13 +642,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Rano_Raraku_from_South_jpg.jpg",
      "focus": [
       0.5,
       0.5
      ],
      "kenburns": 1.15,
-     "credit": "Rano Raraku nhìn từ phía nam · ? · ?"
+     "credit": "Rano Raraku nhìn từ phía nam · Bjørn Christian Tørrissen · CC BY-SA 3.0"
     },
     {
      "type": "chip",
@@ -751,6 +761,15 @@
      "size": 32
     },
     {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "BỨC LÀM DỞ",
+     "y": 1345,
+     "size": 88,
+     "to": 0.77
+    },
+    {
      "type": "counter",
      "value": 21,
      "suffix": " MÉT",
@@ -784,13 +803,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Moai_in_various_stages_of_completion_in_the_crater.jpg",
      "focus": [
-      0.5,
+      0.35,
       0.5
      ],
      "kenburns": 1.15,
-     "credit": "Mỏ đá Rano Raraku · ? · ?"
+     "credit": "Moai làm dở, Rano Raraku · Docrgd · CC BY 4.0"
     },
     {
      "type": "chip",
@@ -835,13 +854,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Moai_Under_the_Milky_Way_Ahu_Tongariki_Easter_Isla.jpg",
      "focus": [
       0.5,
       0.6
      ],
      "kenburns": 1.15,
-     "credit": "Ahu Tongariki ban đêm · ? · ?"
+     "credit": "Ahu Tongariki ban đêm · Anne Dirkse · CC BY-SA 4.0"
     },
     {
      "type": "prop",
@@ -959,13 +978,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/fallen-sang.jpg",
      "focus": [
-      0.5,
+      0.9,
       0.5
      ],
      "kenburns": 1.12,
-     "credit": "Moai nằm đổ · TravelingOtter · CC BY 2.0"
+     "credit": "Moai nằm đổ (đã tăng sáng) · TravelingOtter · CC BY 2.0"
     },
     {
      "type": "chip",
@@ -1150,7 +1169,7 @@
      "type": "counter",
      "value": 40,
      "suffix": " PHÚT",
-     "from": 2.25,
+     "from": 2.0,
      "dur": 0.7,
      "size": 84,
      "y": 1345,
@@ -1180,13 +1199,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Vista_desde_el_Rano_Raraku_a_Tongariki_jpg.jpg",
      "focus": [
-      0.5,
+      0.55,
       0.6
      ],
      "kenburns": 1.12,
-     "credit": "Nhìn từ Rano Raraku · ? · ?"
+     "credit": "Nhìn từ Rano Raraku · Yayaymane · CC BY-SA 4.0"
     },
     {
      "type": "chip",
@@ -1227,13 +1246,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Ahu_Tongariki_Rapa_Nui_Easter_Island_jpg.jpg",
      "focus": [
-      0.4,
+      0.6,
       0.5
      ],
      "kenburns": 1.18,
-     "credit": "Ahu Tongariki · ? · ?"
+     "credit": "Ahu Tongariki · Yasna sunflower · CC BY-SA 4.0"
     },
     {
      "type": "prop",
@@ -1273,9 +1292,9 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Ahu_Tongariki_and_Traveling_Moai_jpg.jpg",
      "focus": [
-      0.35,
+      0.05,
       0.5
      ],
      "kenburns": 1.12,
@@ -1362,13 +1381,13 @@
    "elements": [
     {
      "type": "panel",
-     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "path": "photos/Sunrise_at_Ahu_Tongariki_HDR_jpg.jpg",
      "focus": [
-      0.5,
+      0.35,
       0.5
      ],
      "kenburns": 1.15,
-     "credit": "Bình minh Ahu Tongariki · ? · ?"
+     "credit": "Bình minh Ahu Tongariki · Anne Dirkse · CC BY-SA 4.0"
     },
     {
      "type": "prop",
