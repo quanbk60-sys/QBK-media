@@ -47,3 +47,42 @@
 | Chữ trên hình | 1 | Sai và thiếu chip nguồn, nhãn che tượng |
 | Lỗi nhìn thấy | 1 | Moai đen kịt 43,5–48,5 s |
 | **Tổng** | **9/14 = 6,4/10** | Chưa đạt ngưỡng 8 |
+
+---
+
+## Vòng 2 (28/12/2026): CẦN SỬA nhẹ, 7,9/10 (11/14)
+
+Đã xem: 18 khung trích từ final.mp4 mới, tờ q1 mới, 5 khung đo riêng. Không xem chuyển động liền khung, không nghe, không đo lại âm thanh, không tra web.
+
+### Lỗi vòng 1
+| Lỗi | Kết quả |
+|---|---|
+| Sơ đồ nửa dưới thiếu "Minh họa" | **Hết**: có ở cả 6 sơ đồ |
+| Chip nguồn cảnh 11 | **Hết**: "Truyền khẩu Rapa Nui · Wikipedia, mục Moai" |
+| "Còn tranh cãi" không có nguồn | **Hết**: có chip "Wikipedia, mục Moai" |
+| Ảnh moai đen kịt cảnh 13 | **Hết**: ảnh 1914–1915, mô tả Commons ghi đúng moai trên Ara Moai, PD-old |
+| Phụ đề ngắt giữa số năm | **Hết ngắt**, nhưng sinh lỗi mới số 1 |
+| Nhãn che tượng 34,2 và 65,2 s | **Hết** với hai nhãn đã nêu |
+| Góc 5–15° không rõ mốc | **Hết**: có đường mốc và cung góc |
+| Đế chữ D không ghi phía trước | Còn, nhẹ |
+| Thanh 100 mét lệch số đếm | **Chưa hết**, xem lỗi 2 |
+| sources.md thiếu Te Tokanga, câu 14 | **Hết** |
+| Lặp ảnh | Bớt Tongariki một cảnh, nhưng `south` nay dùng hai lần (20 và 63 s) |
+| "82 tấn" | Giữ theo lời người dùng, Nhà sản xuất báo riêng |
+
+### Lỗi còn lại
+| # | Mốc | Mức | Lỗi | Gợi ý |
+|---|---|---|---|---|
+| 1 | 38,4–40; khoảng 42,8; 65,2–67 s | **phải sửa** (nhỏ) | Ba dòng phụ đề dài gần kín khung: chữ từ x ≈ 35 đến x ≈ 1043, chỉ cách mép khoảng 35 px, ở y ≈ 1560. Mép phải dễ bị cột nút TikTok che; hai dòng số năm còn bị thu nhỏ hơn các dòng khác. | Xuống 2 dòng trong cùng lượt: "Năm hai nghìn / không trăm hai mươi lăm,"; "Năm một nghìn chín trăm / tám mươi sáu,"; "trên chín trăm sáu mươi hai / bức tượng." |
+| 2 | 56,3–58,3 s | nên sửa | Số đếm và thanh chưa khớp: "3 MÉT" khi thanh khoảng 59%, "56 MÉT" khi 75%; đến "100 MÉT" thanh dừng ở 93%, vì `x` trong `trek` chỉ chạy tới x1 − 60. | Cho đầu thanh chạy từ x0 tới x1, bắt đầu cùng lúc COUNT 100 |
+| 3 | 43,5–48,5 s | nên sửa | Nhãn "nằm BÊN đường cổ", mô tả ảnh gốc là nằm TRÊN đường (Ara Moai). | "Moai nằm trên đường cổ · 1914–1915" |
+
+### Điểm
+Bố cục 2 · Góc nhìn 1 (vẫn lặp ảnh) · Nền, chiều sâu 1 (sơ đồ, nửa dưới phẳng) · Nét 2 · Đúng ảnh 2 · Chữ trên hình 1 (lỗi 1) · Lỗi nhìn thấy 2. **Tổng 11/14 = 7,9/10.** Sửa xong lỗi 1 thì đạt (12/14 = 8,6); chỉ cần soát lại ba mốc đó.
+
+Kiểm lại: phụ đề ghép lại khớp narration.txt từng chữ, trắng hết; hình 76,07 s, tiếng 76,10 s. sources.md vẫn "chưa tra" 1250–1500, 53 bức, góc 5–15°, đường 4,5 m, "dừng sớm" 1986: cần nói rõ với người dùng.
+
+## Sau vòng 2 (Nhà sản xuất sửa và tự soát khung, 28/12/2026)
+- Phụ đề dài thu chữ còn tối đa 900 px bề ngang (lề 90 px mỗi bên), không cắt đôi con số.
+- Thanh quãng đường chạy cùng số đếm: "30 mét" khi thanh khoảng 30%, "100 mét" khi thanh đầy.
+- Nhãn đổi thành "Moai nằm trên đường cổ". Theo thang của người kiểm định, sửa xong lỗi phụ đề là 12/14 = 8,6. Chưa có vòng chấm độc lập thứ ba.

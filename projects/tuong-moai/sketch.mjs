@@ -61,6 +61,6 @@ export const SK = {
     rock(c, x, y, h, a); line(c, [[hx - 78, hy + 4], [hx + 78, hy + 4 + a * 1.2]], '#E9D3A0', 16);
     for (const q of [-1, 1]) { const tight = a * q > 0; for (let i = 0; i < 3; i++) pin(c, 540 + q * (380 + i * 58), 895 + (i % 2) * 18, 130, tight ? GOLD : '#E8E4DA'); } },
   trek(c, e, k, d, F) { // 18 người, 100 mét
-    ground(c, 700, 1077); const q = cl(k / (d * 0.76)), x0 = 120, x1 = 960, x = x0 + 60 + (x1 - x0 - 120) * q; line(c, [[x0, 935], [x1, 935]], 'rgba(255,255,255,.45)', 12); line(c, [[x0, 935], [x, 935]], GOLD, 12); txt(c, F, '0 MÉT', x0 + 40, 1005, 36); txt(c, F, '100 MÉT', x1 - 50, 1005, 36, GOLD);
-    at(c, x + 60, 860, 7, () => { c.rotate(wave(k * 1.4) * 0.05); side(c, 360); }); for (let i = 0; i < 18; i++) pin(c, 135 + (i % 9) * 101, 365 + (i > 8 ? 122 : 0), 104, k > i * 0.05 ? GOLD : 'rgba(255,255,255,.3)'); },
+    ground(c, 700, 1077); const q = ez(cl((k - e.t0) / e.run)), x0 = 120, x1 = 960, x = x0 + (x1 - x0) * q; line(c, [[x0, 935], [x1, 935]], 'rgba(255,255,255,.45)', 12); line(c, [[x0, 935], [x, 935]], GOLD, 12); txt(c, F, '0 MÉT', x0 + 40, 1005, 36); txt(c, F, '100 MÉT', x1 - 50, 1005, 36, GOLD);
+    at(c, x0 + 150 + (x1 - x0 - 130) * q, 860, 7, () => { c.rotate(wave(k * 1.4) * 0.05); side(c, 360); }); for (let i = 0; i < 18; i++) pin(c, 135 + (i % 9) * 101, 365 + (i > 8 ? 122 : 0), 104, k > i * 0.05 ? GOLD : 'rgba(255,255,255,.3)'); },
 };

@@ -107,7 +107,8 @@
    {
     "start": 17.42,
     "text": "năm một nghìn hai trăm năm mươi",
-    "end": 18.86
+    "end": 18.86,
+    "size": 55
    },
    {
     "start": 18.86,
@@ -183,7 +184,7 @@
     "start": 38.2,
     "text": "Năm hai nghìn không trăm hai mươi lăm,",
     "end": 40.24,
-    "size": 53
+    "size": 47
    },
    {
     "start": 40.24,
@@ -199,7 +200,7 @@
     "start": 41.92,
     "text": "trên chín trăm sáu mươi hai bức tượng.",
     "end": 43.34,
-    "size": 55
+    "size": 48
    },
    {
     "start": 43.34,
@@ -300,7 +301,7 @@
     "start": 64.95,
     "text": "Năm một nghìn chín trăm tám mươi sáu,",
     "end": 66.79,
-    "size": 53
+    "size": 47
    },
    {
     "start": 66.79,
@@ -980,7 +981,7 @@
     },
     {
      "type": "chip",
-     "text": "Moai nằm bên đường cổ · 1914–1915",
+     "text": "Moai nằm trên đường cổ · 1914–1915",
      "x": 40,
      "y": 170,
      "from": 0.2,
@@ -1127,7 +1128,9 @@
     {
      "type": "sketch",
      "name": "trek",
-     "enter": "none"
+     "enter": "none",
+     "t0": 1.4,
+     "run": 1.15
     },
     {
      "type": "chip",

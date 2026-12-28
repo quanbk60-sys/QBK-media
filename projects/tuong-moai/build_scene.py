@@ -26,7 +26,7 @@ def pair(a, b, split='v'):
     ps = [photo(*a), photo(*b)]
     return {'type': 'panel', 'split': split, 'paths': [{k: p[k] for k in ('path', 'focus', 'credit', 'kenburns')} for p in ps]}
 SK = lambda name, frm=0.15, **kw: {'type': 'sketch', 'name': name, 'from': round(max(0, frm), 2), **kw}
-DRAW = lambda name: {'type': 'sketch', 'name': name, 'enter': 'none'}
+DRAW = lambda name, **kw: {'type': 'sketch', 'name': name, 'enter': 'none', **kw}
 GOLD = {'fill': '#F5C842', 'color': '#111111', 'stroke': '#111111'}; RED = {'fill': '#D7263D', 'color': '#FFFDF5', 'stroke': '#111111'}
 TAG = lambda t, frm=0.2, bg='gold', y=170: {'type': 'chip', 'text': t, 'x': 40, 'y': y, 'from': frm, 'bg': bg, 'size': 32}
 SRC = lambda t, frm=0.4, y=1392: {'type': 'chip', 'text': 'Nguồn: ' + t, 'x': 540, 'y': y, 'align': 'center', 'from': frm, 'bg': 'dark', 'size': 34}
@@ -42,7 +42,8 @@ FT = lambda n: ImageFont.truetype(os.path.join(HERE, '../../studio/engine/fonts/
 ITEMS = []
 for c in cap:
     size = SIZE
-    while FT(size).getlength(c['text']) > MAXW: size -= 1
+    if FT(size).getlength(c['text']) > 960:  # chừa lề hai bên cho nút TikTok, không cắt đôi con số
+        while FT(size).getlength(c['text']) > 900: size -= 1
     ITEMS.append({**c, **({'size': size} if size < SIZE else {})})
 scene = {'style': 'ty-phu', 'fps': 30, 'width': 1080, 'height': 1920, 'duration': END, 'textFollowsCamera': True, 'creditSize': 23, 'emblem': 'none', 'sketches': 'sketch.mjs',
          'headline': 'TƯỢNG ĐÁ *BIẾT ĐI*?\nNHỮNG *BẰNG CHỨNG THẬT*',
