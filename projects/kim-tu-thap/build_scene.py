@@ -41,7 +41,7 @@ for els in shots:  # không có số liệu ở giữa thì kéo chip nguồn l�
         for e in els:
             if e.get('text', '').startswith('Nguồn'): e['y'] = 1330
 assert len(shots) == len(SENT), (len(shots), len(SENT))
-# Phụ đề: captions-lines.txt là từng dòng hiện trên hình, cụm vàng đánh dấu *…* bằng tay (tối đa một cụm mỗi dòng, không vàng cả dòng).
+# Phụ đề: captions-lines.txt là từng dòng hiện trên hình, chữ trắng hết.
 # Giờ của từng từ nội suy trong cụm align.py; dòng số dài thu nhỏ chữ để không cắt đôi con số.
 from PIL import ImageFont
 SIZE, MAXW = 62, 1020
@@ -52,10 +52,10 @@ for c in cap:
     for m in re.finditer(r'\S+', c['text']): WT.append((m.group(), c['start'] + m.start() * k, c['end'] if m.end() == n else c['start'] + (m.end() + 1) * k))
 ITEMS, p = [], 0
 for line in (l.strip() for l in R('captions-lines.txt') if l.strip()):
-    plain = line.replace('*', ''); w = plain.split(); assert [x[0] for x in WT[p:p + len(w)]] == w, (line, WT[p:p + len(w)])
+    w = line.split(); assert [x[0] for x in WT[p:p + len(w)]] == w, (line, WT[p:p + len(w)])
     it = {'start': round(WT[p][1], 2), 'end': round(WT[p + len(w) - 1][2], 2), 'text': line}; p += len(w)
     size = SIZE
-    while FT(size).getlength(plain) > MAXW: size -= 1
+    while FT(size).getlength(line) > MAXW: size -= 1
     if size < SIZE: it['size'] = size
     ITEMS.append(it)
 assert p == len(WT)

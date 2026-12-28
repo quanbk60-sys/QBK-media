@@ -200,10 +200,10 @@ Render nặng hơn vẽ tay (địa cầu tính từng điểm ảnh): khoảng 
 ## Phong cách tỉ phú (`ty-phu`, `lib/typhu.mjs`)
 Học từ mẫu `studio/references/ty-phu-anh-that/card.md`. Đoạn mẫu: `examples/styles/ty-phu/sample.json`.
 
-Bố cục cố định (khung 1920): **ô hình** y 0–1080 (ảnh thật, ảnh ghép đôi, clip, hoặc ô tối cho cảnh vẽ bằng code) · **tiêu đề cố định** khoảng y 1140–1210 · **vùng số liệu** khoảng y 1290–1420 (`counter`, `timeline`) · **phụ đề** y 1500 (chữ trắng, chỉ cụm trong `*…*` tô vàng, xem dưới) · biểu tượng QBK mờ ở đáy. Chuyển cảnh mặc định `cut`.
+Bố cục cố định (khung 1920): **ô hình** y 0–1080 (ảnh thật, ảnh ghép đôi, clip, hoặc ô tối cho cảnh vẽ bằng code) · **tiêu đề cố định** khoảng y 1140–1210 · **vùng số liệu** khoảng y 1290–1420 (`counter`, `timeline`) · **phụ đề** y 1500 (trắng hết, không tô vàng) · biểu tượng QBK mờ ở đáy. Chuyển cảnh mặc định `cut`.
 
 - Cấp scene: `"headline": "KHI BẠN *MUỐN BỎ CUỘC*, HÃY NHỚ…"` (từ trong `*…*` tô vàng, tự xuống tối đa 2 dòng). Hoặc `{text, y, size, maxLines}`. Shot có thể ghi đè bằng `headline` riêng.
-- **Màu phụ đề (luật):** chữ mặc định trắng. Máy **không tự chọn** từ để tô; chỉ cụm trong `*…*` được vàng, viết `*một trăm bốn mươi bảy mét*` (cả cụm trong một cặp dấu). Đánh dấu con số kèm đơn vị, tên riêng, từ khóa chính. Mỗi dòng một cụm; không đánh dấu trọn cả dòng (dòng đó sẽ để trắng). `render.mjs` in cảnh báo khi sai luật và không ngắt dòng giữa cụm. Dòng số quá dài: thêm `"size"` nhỏ hơn cho riêng mục phụ đề đó. Code: `lib/highlight.mjs`.
+- **Màu phụ đề (luật):** trắng hết, không tô vàng từ nào, vì phía trên đã có chữ vàng (tiêu đề, số đếm, nhãn). Dấu `*…*` trong phụ đề bị bỏ qua. Dòng quá dài: thêm `"size"` nhỏ hơn cho riêng mục phụ đề đó.
 - Cảnh vẽ bằng code: đặt `panel` với `bg` rồi thêm `actor` và `prop` như thường, chân nhân vật khoảng y 1000, scale 0,8–0,9, **giữ trong y < 1080**. Gắn `chip` "Minh họa".
 
 | Phần tử | Thuộc tính |

@@ -80,24 +80,10 @@ test('cat-dan collage elements render every type without errors', async () => {
   assert.ok(s.shots[0].sfx.some(x => x.kind === 'paper') && s.shots[0].sfx.some(x => x.kind === 'thud'));
 });
 
-test('caption highlight: only *…* phrases turn gold, one per line, never split or guessed (ty-phu)', async () => {
-  const {goldWords, markEachWord, markIssues} = await import('../lib/highlight.mjs');
+test('ty-phu captions are all white, even when the text still has *…* marks', async () => {
   const {loadScene, makeRenderer, fitCaptions} = await import('../lib/scene.mjs');
-  const hot = t => goldWords(t).filter(x => x.hot).map(x => x.w).join(' ');
-  assert.equal(hot('không công trình nào cao hơn'), '', 'no mark: all white, no guessing');
-  assert.equal(hot('Lúc đó *ở* đâu'), 'ở');
-  assert.equal(hot('Đây là *Đại kim tự tháp*'), 'Đại kim tự tháp');
-  assert.equal(hot('Đây là *Đại* *kim* *tự* *tháp*'), 'Đại kim tự tháp', 'old per-word marks are one phrase');
-  assert.equal(hot('ở *Giza, Ai Cập*.'), 'Giza, Ai Cập.');
-  assert.equal(hot('từ *Tura* về *Giza*'), 'Tura', 'one phrase per line');
-  assert.equal(hot('*tám trăm năm*,'), '', 'a fully marked line stays white');
-  assert.equal(hot(markEachWord('ở *Tura*, *Giza, Ai Cập*, xa')), 'Tura,');
-  assert.equal(markIssues('a *b c* d').length, 0); assert.equal(markIssues('a *b c d').length, 1);
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'typhu-')), f = path.join(dir, 'scene.json');
-  const load = (text, style = 'ty-phu') => { fs.writeFileSync(f, JSON.stringify({style, captions: {items: [{start: 0, end: 2, text}]}, shots: [{start: 0, end: 2, elements: []}]})); const s = loadScene(f); fitCaptions(s); return s; };
-  const s = load('Suốt một thời gian rất là dài khoảng *bốn nghìn năm trăm năm* trước đây');
-  assert.ok(s.captionItems.length > 1); assert.equal(s.captionItems.filter(c => c.text.includes('*')).length, 1, 'line break never cuts the phrase');
-  const gold = s => { const R = makeRenderer(s); R.frame(1); const d = R.ctx.getImageData(0, 1440, 1080, 120).data; let n = 0; for (let i = 0; i < d.length; i += 4) if (d[i] > 200 && d[i + 1] > 150 && d[i + 2] < 120) n++; return n; };
-  assert.equal(gold(load('các nhà khảo cổ đào được')), 0, 'pixels: unmarked line has no gold');
-  assert.ok(gold(load('vua *Khufu* ở đây')) > 500, 'pixels: marked phrase is gold');
+  const count = text => { fs.writeFileSync(f, JSON.stringify({style: 'ty-phu', captions: {items: [{start: 0, end: 2, text}]}, shots: [{start: 0, end: 2, elements: []}]})); const s = loadScene(f); fitCaptions(s); assert.ok(!s.captionItems.some(c => c.text.includes('*')));
+    const R = makeRenderer(s); R.frame(1); const d = R.ctx.getImageData(0, 1440, 1080, 120).data; let gold = 0, white = 0; for (let i = 0; i < d.length; i += 4) { if (d[i] > 200 && d[i + 1] > 150 && d[i + 2] < 130) gold++; if (d[i] > 240 && d[i + 2] > 240) white++; } return [gold, white]; };
+  for (const t of ['các nhà khảo cổ đào được', 'vua *Khufu* ở đây', '*tám* *trăm* năm']) { const [g, w] = count(t); assert.equal(g, 0); assert.ok(w > 1000); }
 });

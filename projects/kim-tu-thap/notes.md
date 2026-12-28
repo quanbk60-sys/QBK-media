@@ -8,4 +8,4 @@
 - Engine: thêm scene.emblem ('chart' mặc định, 'pyramid', 'none') trong typhu.mjs; fitCaptions không tính dấu * vào bề rộng. User-Agent các công cụ tải đổi sang tên chung MediaFetch/1.0.
 - Nhạc: music.py audio/music.wav --dur 78 --mood cinematic --rise 31 --seed 11 --bpm 74
 - Vòng 2 kiểm định: nhãn ScanPyramids dời khỏi trục số, dải chữ cảnh vò bia đổi lời.
-- Vòng 1 góp ý (màu phụ đề): phụ đề lấy từ captions-lines.txt, cụm vàng đánh dấu tay. Ảnh gốc không còn trong gói mã nguồn, nên dùng recaption.mjs vẽ lại riêng dải phụ đề (y 1490–1640) lên bản 1080p đã giao; hình, nhãn, tiếng giữ nguyên.
+- Vòng 1 góp ý (màu phụ đề): phụ đề lấy từ captions-lines.txt, vòng 2 đổi thành trắng hết. Ảnh gốc không còn trong gói mã nguồn, nên dùng recaption.mjs vẽ lại riêng dải phụ đề (y 1490–1640) lên bản 1080p đã giao; hình, nhãn, tiếng giữ nguyên.

@@ -112,4 +112,4 @@ Chân dung tỉ phú, doanh nhân, "câu chuyện thất bại → thành công"
 - Không dùng ảnh hay clip AI giả cảnh thật của người thật (rủi ro gây hiểu lầm, quyền hình ảnh).
 - Tài sản tỉ phú thay đổi từng ngày: luôn ghi nguồn và ngày.
 - Tỉ phú Việt Nam: cẩn trọng hơn (pháp lý, danh dự). Biên kịch dùng Opus cho chủ đề nhạy cảm.
-- **Màu phụ đề** (người dùng chốt 28/12/2026): chữ trắng, chỉ cụm trong `*…*` tô vàng, tối đa một cụm mỗi dòng, máy không tự chọn từ. Luật đầy đủ: `studio/engine/SCENE_FORMAT.md`, mục "Phong cách tỉ phú".
+- **Màu phụ đề** (người dùng chốt 28/12/2026): trắng hết cả phim, vàng chỉ ở tiêu đề, số đếm, nhãn.
