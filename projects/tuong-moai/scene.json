@@ -181,13 +181,9 @@
    },
    {
     "start": 38.2,
-    "text": "Năm hai nghìn",
-    "end": 39.24
-   },
-   {
-    "start": 39.24,
-    "text": "không trăm hai mươi lăm,",
-    "end": 40.24
+    "text": "Năm hai nghìn không trăm hai mươi lăm,",
+    "end": 40.24,
+    "size": 53
    },
    {
     "start": 40.24,
@@ -302,13 +298,9 @@
    },
    {
     "start": 64.95,
-    "text": "Năm một nghìn chín trăm",
-    "end": 66.15
-   },
-   {
-    "start": 66.15,
-    "text": "tám mươi sáu,",
-    "end": 66.79
+    "text": "Năm một nghìn chín trăm tám mươi sáu,",
+    "end": 66.79,
+    "size": 53
    },
    {
     "start": 66.79,
@@ -866,7 +858,7 @@
      "type": "prop",
      "name": "labelBox",
      "x": 540,
-     "y": 850,
+     "y": 400,
      "from": 0.3,
      "enter": "pop",
      "params": {
@@ -879,7 +871,7 @@
     },
     {
      "type": "chip",
-     "text": "Nguồn: Wikipedia, mục Moai",
+     "text": "Nguồn: Truyền khẩu Rapa Nui · Wikipedia, mục Moai",
      "x": 540,
      "y": 1392,
      "align": "center",
@@ -1160,7 +1152,7 @@
      "value": 100,
      "suffix": " MÉT",
      "from": 1.4,
-     "dur": 1.0,
+     "dur": 1.15,
      "size": 84,
      "y": 1345,
      "x": 300
@@ -1274,9 +1266,19 @@
      "name": "big",
      "from": 0.15,
      "text": "MỚI LÀ GIẢ THUYẾT",
-     "y": 1385,
+     "y": 1345,
      "size": 84,
      "color": "#FFFFFF"
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
     },
     {
      "type": "sketch",
@@ -1302,12 +1304,13 @@
     },
     {
      "type": "chip",
-     "text": "Bức moai từng được Heyerdahl đem thử",
-     "x": 40,
+     "text": "Heyerdahl từng đem thử",
+     "x": 1040,
      "y": 170,
      "from": 0.2,
      "bg": "gold",
-     "size": 32
+     "size": 32,
+     "align": "right"
     },
     {
      "type": "prop",
