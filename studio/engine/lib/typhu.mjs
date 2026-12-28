@@ -4,12 +4,13 @@
 // Vẽ thẳng lên canvas (raster), không qua Recorder.
 import fs from 'node:fs';
 import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {spawnSync} from 'node:child_process';
 import {loadImage} from '@napi-rs/canvas';
 import {clamp, ease, backOut} from './math.mjs';
 
 export const GOLD = '#F5C842', NAVY = '#1F3150', NAVY_DEEP = '#121D30', PANEL_H = 1080;
-export const TP_TYPES = ['panel', 'counter', 'timeline', 'chip', 'quote'];
+export const TP_TYPES = ['panel', 'counter', 'timeline', 'chip', 'quote', 'sketch'];
 const F = {black: 'QBKBlack', bold: 'QBKBold', italic: 'QBKItalic'};
 const VIDEO = /\.(mp4|webm|mov|m4v|ogv)$/i;
 const local = (e, t) => t - (e.from ?? 0);
@@ -17,10 +18,12 @@ const fadeIn = (e, t, d = 0.25) => (e.enter === 'none' ? 1 : clamp(local(e, t) /
 
 // ---------- assets: ảnh tải trước; clip được cắt thành chuỗi JPEG trong RAM rồi giải mã từng khung ----------
 const items = e => e.paths ? e.paths.map(p => typeof p === 'string' ? {path: p} : p) : e.path ? [{path: e.path, focus: e.focus, credit: e.credit, seek: e.seek, speed: e.speed, kenburns: e.kenburns}] : [];
+let SK = {}; // hàm vẽ của phần tử "sketch", nạp từ scene.sketches
 let EMBLEM = 'chart'; // scene.emblem: 'chart' (mặc định) | 'pyramid' | 'none'
 export async function preloadTyPhu(s) {
   EMBLEM = s.emblem ?? 'chart';
   s._tp = {img: new Map(), clip: new Map()};
+  if (s.sketches) SK = (await import(pathToFileURL(path.resolve(s.base, s.sketches)).href)).SK; // sơ đồ riêng của phim
   for (const sh of s.shots) for (const e of sh.elements || []) {
     if (e.type !== 'panel') continue;
     for (const it of items(e)) {
@@ -163,7 +166,12 @@ function quote(ctx, e, t, s) {
   if (e.by) { y += 62; ctx.font = `${Math.round(size * 0.44)}px ${F.bold}`; ctx.fillStyle = GOLD; ctx.fillText(e.by.toUpperCase(), cx, y); }
   ctx.restore();
 }
-const PAINT = {panel, counter, timeline, chip, quote};
+// sketch: sơ đồ vẽ bằng code của riêng phim. name = tên hàm trong SK của tệp scene.sketches (đường dẫn tính từ scene.json)
+function sketch(ctx, e, t) {
+  if (!SK[e.name]) throw new Error(`sketch: không có hàm "${e.name}"`);
+  ctx.save(); ctx.globalAlpha = fadeIn(e, t); SK[e.name](ctx, e, local(e, t), e._shotDur - (e.from ?? 0), F); ctx.restore();
+}
+const PAINT = {panel, counter, timeline, chip, quote, sketch};
 export function drawTyPhu(ctx, e, t, s, shotDur) { e._shotDur = shotDur; PAINT[e.type](ctx, e, t, s); }
 
 // ---------- nền và tiêu đề cố định ----------

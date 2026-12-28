@@ -1,0 +1,1403 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 76.07,
+ "textFollowsCamera": true,
+ "creditSize": 23,
+ "emblem": "none",
+ "sketches": "sketch.mjs",
+ "headline": "TƯỢNG ĐÁ *BIẾT ĐI*?\nNHỮNG *BẰNG CHỨNG THẬT*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "y": 1560,
+  "size": 62,
+  "maxWidth": 1020,
+  "items": [
+   {
+    "start": 0,
+    "text": "Những bức tượng",
+    "end": 0.48
+   },
+   {
+    "start": 0.48,
+    "text": "nặng hàng chục tấn,",
+    "end": 1.52
+   },
+   {
+    "start": 1.52,
+    "text": "mà có thể đã đi bộ?",
+    "end": 2.85
+   },
+   {
+    "start": 2.85,
+    "text": "Nghe như chuyện cổ tích.",
+    "end": 4.23
+   },
+   {
+    "start": 4.23,
+    "text": "Vậy bằng chứng đâu?",
+    "end": 5.45
+   },
+   {
+    "start": 5.45,
+    "text": "Đây là đảo Phục Sinh,",
+    "end": 7.33
+   },
+   {
+    "start": 7.33,
+    "text": "giữa Thái Bình Dương,",
+    "end": 8.33
+   },
+   {
+    "start": 8.33,
+    "text": "thuộc Chile.",
+    "end": 8.9
+   },
+   {
+    "start": 8.9,
+    "text": "Trên đảo có",
+    "end": 9.94
+   },
+   {
+    "start": 9.94,
+    "text": "hơn chín trăm bức tượng đá,",
+    "end": 11.18
+   },
+   {
+    "start": 11.18,
+    "text": "gọi là moai.",
+    "end": 12.0
+   },
+   {
+    "start": 12.0,
+    "text": "Bức cao nhất",
+    "end": 12.89
+   },
+   {
+    "start": 12.89,
+    "text": "từng được dựng lên",
+    "end": 13.73
+   },
+   {
+    "start": 13.73,
+    "text": "cao gần mười mét,",
+    "end": 14.78
+   },
+   {
+    "start": 14.78,
+    "text": "nặng tám mươi hai tấn.",
+    "end": 15.78
+   },
+   {
+    "start": 15.78,
+    "text": "Phần lớn được tạc",
+    "end": 17.02
+   },
+   {
+    "start": 17.02,
+    "text": "trong khoảng năm",
+    "end": 17.58
+   },
+   {
+    "start": 17.58,
+    "text": "một nghìn hai trăm năm mươi",
+    "end": 18.86
+   },
+   {
+    "start": 18.86,
+    "text": "đến một nghìn năm trăm.",
+    "end": 19.87
+   },
+   {
+    "start": 19.87,
+    "text": "Gần như tất cả",
+    "end": 21.27
+   },
+   {
+    "start": 21.27,
+    "text": "ra đời ở cùng một nơi,",
+    "end": 22.4
+   },
+   {
+    "start": 22.4,
+    "text": "mỏ đá núi lửa Rano Raraku.",
+    "end": 24.79
+   },
+   {
+    "start": 24.79,
+    "text": "Đến nay, gần bốn trăm bức",
+    "end": 26.71
+   },
+   {
+    "start": 26.71,
+    "text": "vẫn còn nằm lại ở đó.",
+    "end": 27.89
+   },
+   {
+    "start": 27.89,
+    "text": "Có bức làm dở,",
+    "end": 28.66
+   },
+   {
+    "start": 28.66,
+    "text": "nếu xong sẽ cao",
+    "end": 30.02
+   },
+   {
+    "start": 30.02,
+    "text": "chừng hai mươi mốt mét.",
+    "end": 31.05
+   },
+   {
+    "start": 31.05,
+    "text": "Vậy người xưa đưa tượng",
+    "end": 32.93
+   },
+   {
+    "start": 32.93,
+    "text": "ra khỏi mỏ bằng cách nào?",
+    "end": 34.0
+   },
+   {
+    "start": 34.0,
+    "text": "Truyền thuyết trên đảo kể rằng",
+    "end": 35.88
+   },
+   {
+    "start": 35.88,
+    "text": "có người ra lệnh,",
+    "end": 36.92
+   },
+   {
+    "start": 36.92,
+    "text": "và tượng tự bước đi.",
+    "end": 38.2
+   },
+   {
+    "start": 38.2,
+    "text": "Năm hai nghìn",
+    "end": 39.24
+   },
+   {
+    "start": 39.24,
+    "text": "không trăm hai mươi lăm,",
+    "end": 40.24
+   },
+   {
+    "start": 40.24,
+    "text": "hai nhà khảo cổ",
+    "end": 41.12
+   },
+   {
+    "start": 41.12,
+    "text": "công bố nghiên cứu trên",
+    "end": 42.16
+   },
+   {
+    "start": 42.16,
+    "text": "chín trăm sáu mươi hai bức tượng.",
+    "end": 43.34
+   },
+   {
+    "start": 43.34,
+    "text": "Họ để ý",
+    "end": 44.18
+   },
+   {
+    "start": 44.18,
+    "text": "những bức nằm dọc đường:",
+    "end": 45.41
+   },
+   {
+    "start": 45.41,
+    "text": "đế rộng hình chữ D,",
+    "end": 46.81
+   },
+   {
+    "start": 46.81,
+    "text": "thân hơi chúi về trước.",
+    "end": 48.26
+   },
+   {
+    "start": 48.26,
+    "text": "Dáng đó giúp tượng",
+    "end": 49.32
+   },
+   {
+    "start": 49.32,
+    "text": "lắc qua lắc lại",
+    "end": 50.34
+   },
+   {
+    "start": 50.34,
+    "text": "mà nhích tới.",
+    "end": 50.91
+   },
+   {
+    "start": 50.91,
+    "text": "Họ làm một bản sao",
+    "end": 52.51
+   },
+   {
+    "start": 52.51,
+    "text": "nặng hơn bốn tấn,",
+    "end": 53.43
+   },
+   {
+    "start": 53.43,
+    "text": "rồi buộc dây kéo hai bên.",
+    "end": 54.78
+   },
+   {
+    "start": 54.78,
+    "text": "Mười tám người kéo,",
+    "end": 56.18
+   },
+   {
+    "start": 56.18,
+    "text": "tượng đi được một trăm mét",
+    "end": 57.38
+   },
+   {
+    "start": 57.38,
+    "text": "trong bốn mươi phút.",
+    "end": 58.13
+   },
+   {
+    "start": 58.13,
+    "text": "Đường cổ trên đảo",
+    "end": 59.53
+   },
+   {
+    "start": 59.53,
+    "text": "rộng khoảng bốn mét rưỡi,",
+    "end": 60.6
+   },
+   {
+    "start": 60.6,
+    "text": "lòng đường hơi lõm,",
+    "end": 61.92
+   },
+   {
+    "start": 61.92,
+    "text": "giúp tượng đứng vững hơn.",
+    "end": 62.97
+   },
+   {
+    "start": 62.97,
+    "text": "Nhưng chuyện này",
+    "end": 64.21
+   },
+   {
+    "start": 64.21,
+    "text": "vẫn còn tranh cãi.",
+    "end": 64.95
+   },
+   {
+    "start": 64.95,
+    "text": "Năm một nghìn chín trăm",
+    "end": 66.15
+   },
+   {
+    "start": 66.15,
+    "text": "tám mươi sáu,",
+    "end": 66.79
+   },
+   {
+    "start": 66.79,
+    "text": "một lần thử cho tượng đi bộ",
+    "end": 68.35
+   },
+   {
+    "start": 68.35,
+    "text": "phải dừng sớm,",
+    "end": 69.07
+   },
+   {
+    "start": 69.07,
+    "text": "vì đế tượng bị hư.",
+    "end": 70.09
+   },
+   {
+    "start": 70.09,
+    "text": "Theo bạn, tượng đã đi bộ,",
+    "end": 72.06
+   },
+   {
+    "start": 72.06,
+    "text": "hay được kéo nằm trên gỗ?",
+    "end": 73.67
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 3.05,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.62,
+      0.5
+     ],
+     "kenburns": 1.2,
+     "credit": "Ahu Tongariki · Bjørn Christian Tørrissen · CC BY-SA 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "NẶNG HÀNG CHỤC TẤN",
+      "size": 54,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "walkers",
+     "from": 0.15
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 3.05,
+   "end": 5.65,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Moai_at_Rano_Raraku_Easter_Island_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Moai ở Rano Raraku · Mc vc · CC BY-SA 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 1.38,
+     "enter": "pop",
+     "params": {
+      "text": "BẰNG CHỨNG ĐÂU?",
+      "size": 62,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "CHUYỆN CỔ TÍCH?",
+     "y": 1385,
+     "size": 88
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 5.65,
+   "end": 9.1,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "v",
+     "paths": [
+      {
+       "path": "sat/pacific.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+       "kenburns": 1.08
+      },
+      {
+       "path": "sat/island.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+       "kenburns": 1.08
+      }
+     ]
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "ĐẢO PHỤC SINH",
+     "sub": "GIỮA THÁI BÌNH DƯƠNG · THUỘC CHILE",
+     "y": 1350,
+     "size": 92
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 9.1,
+   "end": 12.2,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Ahu Tongariki · ? · ?"
+    },
+    {
+     "type": "chip",
+     "text": "Moai ở Ahu Tongariki",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 900,
+     "suffix": " BỨC",
+     "from": 0.8400000000000001,
+     "dur": 1.1,
+     "size": 104,
+     "y": 1345,
+     "prefix": "> "
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 1.0,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 12.2,
+   "end": 15.98,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Moai_Paro_1_jpg.jpg",
+     "focus": [
+      0.6,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Moai Paro, Ahu Te Pito Kura · Jorge Morales Piderit · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Tượng Paro · nay nằm đổ",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "height",
+     "from": 0.15,
+     "t2": 2.78
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 15.98,
+   "end": 20.07,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Moai làm dở, Rano Raraku · Docrgd · CC BY 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 1.8,
+     "enter": "pop",
+     "params": {
+      "text": "KHOẢNG NĂM 1250 – 1500",
+      "size": 50,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "timeline",
+     "years": [
+      1250,
+      1500
+     ],
+     "at": 1,
+     "dur": 2.6,
+     "y": 1335,
+     "x0": 260,
+     "x1": 820
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 20.07,
+   "end": 24.99,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Rano Raraku nhìn từ phía nam · ? · ?"
+    },
+    {
+     "type": "chip",
+     "text": "Sườn núi lửa Rano Raraku",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 53,
+     "suffix": " BỨC TỪ ĐÁ NƠI KHÁC",
+     "from": 0.6,
+     "dur": 0.9,
+     "size": 62,
+     "y": 1345,
+     "prefix": "CHỈ "
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 1.0,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 24.99,
+   "end": 28.09,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Moai_at_Rano_Raraku_Easter_Island_jpg.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.2,
+     "credit": "Moai ở Rano Raraku · Mc vc · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Rano Raraku",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 394,
+     "suffix": " BỨC CÒN Ở MỎ",
+     "from": 0.2,
+     "dur": 1.2,
+     "size": 84,
+     "y": 1345
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 1.0,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 28.09,
+   "end": 31.25,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Chile_03091_Mass_Production_49073126492_jpg.jpg",
+     "focus": [
+      0.5,
+      0.25
+     ],
+     "kenburns": 1.12,
+     "credit": "Mỏ đá Rano Raraku · Dennis G. Jarvis · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Mỏ đá có bức Te Tokanga làm dở",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 21,
+     "suffix": " MÉT",
+     "from": 0.77,
+     "dur": 1.0,
+     "size": 104,
+     "y": 1345,
+     "prefix": "≈ "
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.8,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 31.25,
+   "end": 34.2,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Mỏ đá Rano Raraku · ? · ?"
+    },
+    {
+     "type": "chip",
+     "text": "Rano Raraku",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 1.88,
+     "enter": "pop",
+     "params": {
+      "text": "BẰNG CÁCH NÀO?",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "quest",
+     "from": 0.15
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 34.2,
+   "end": 38.4,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "kenburns": 1.15,
+     "credit": "Ahu Tongariki ban đêm · ? · ?"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "TRUYỀN THUYẾT",
+      "size": 60,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "LỜI KỂ TRÊN ĐẢO",
+     "y": 1335,
+     "size": 84,
+     "color": "#FFFFFF",
+     "to": 2.92
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 2.92,
+     "text": "“TƯỢNG TỰ BƯỚC ĐI”",
+     "y": 1335,
+     "size": 78
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 38.4,
+   "end": 43.54,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "kenburns": 1.16,
+     "credit": "Ahu Tongariki · Bjørn Christian Tørrissen · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Năm 2025 · Carl Lipo và Terry Hunt",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "HAI NHÀ KHẢO CỔ",
+     "y": 1345,
+     "size": 84,
+     "to": 2.7199999999999998
+    },
+    {
+     "type": "counter",
+     "value": 962,
+     "suffix": " BỨC TƯỢNG",
+     "from": 2.7199999999999998,
+     "dur": 1.1,
+     "size": 92,
+     "y": 1345
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Lipo và Hunt · J. Archaeol. Sci. 2025",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.8,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 43.54,
+   "end": 48.46,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Moai nằm đổ · TravelingOtter · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Một bức moai nằm đổ trên đảo",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Lipo và Hunt · J. Archaeol. Sci. 2025",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "counter",
+     "value": 62,
+     "suffix": " BỨC DỌC ĐƯỜNG",
+     "from": 0.15,
+     "dur": 0.8,
+     "size": 80,
+     "y": 1345,
+     "to": 1.8699999999999999
+    },
+    {
+     "type": "sketch",
+     "name": "dbase",
+     "from": 1.87,
+     "t2": 1.6000000000000003
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 48.46,
+   "end": 51.11,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "sway",
+     "enter": "none"
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "LẮC → NHÍCH TỚI",
+     "y": 1330,
+     "size": 84
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Đại học Binghamton",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 51.11,
+   "end": 54.98,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "ropes",
+     "enter": "none"
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa · dây kéo hai bên",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "BẢN SAO TƯỢNG",
+     "y": 1345,
+     "size": 84,
+     "to": 1.4000000000000001
+    },
+    {
+     "type": "counter",
+     "value": 4.35,
+     "suffix": " TẤN",
+     "from": 1.4000000000000001,
+     "dur": 1.0,
+     "size": 104,
+     "y": 1345,
+     "decimals": 2
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Đại học Binghamton",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.8,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 54.98,
+   "end": 58.33,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "trek",
+     "enter": "none"
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa · 18 người kéo",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "18 NGƯỜI",
+     "y": 1345,
+     "size": 100,
+     "to": 1.4
+    },
+    {
+     "type": "counter",
+     "value": 100,
+     "suffix": " MÉT",
+     "from": 1.4,
+     "dur": 1.0,
+     "size": 84,
+     "y": 1345,
+     "x": 300
+    },
+    {
+     "type": "counter",
+     "value": 40,
+     "suffix": " PHÚT",
+     "from": 2.25,
+     "dur": 0.7,
+     "size": 84,
+     "y": 1345,
+     "x": 775
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Đại học Binghamton",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 58.33,
+   "end": 63.17,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "kenburns": 1.12,
+     "credit": "Nhìn từ Rano Raraku · ? · ?"
+    },
+    {
+     "type": "chip",
+     "text": "Từ Rano Raraku nhìn ra Tongariki",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Đại học Binghamton",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "road",
+     "from": 0.15,
+     "t2": 2.47
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 63.17,
+   "end": 65.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.4,
+      0.5
+     ],
+     "kenburns": 1.18,
+     "credit": "Ahu Tongariki · ? · ?"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "CÒN TRANH CÃI",
+      "size": 64,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "MỚI LÀ GIẢ THUYẾT",
+     "y": 1385,
+     "size": 84,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 65.15,
+   "end": 70.29,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.35,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Moai A Vere, Ahu Tongariki · Bjørn Christian Tørrissen · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Bức moai từng được Heyerdahl đem thử",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 800,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "NĂM 1986",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 920,
+     "from": 4.12,
+     "enter": "pop",
+     "params": {
+      "text": "ĐẾ TƯỢNG BỊ HƯ",
+      "size": 54,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "THỬ CHO TƯỢNG ĐI",
+     "y": 1330,
+     "size": 80,
+     "to": 3.4
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 3.4,
+     "text": "PHẢI DỪNG SỚM",
+     "y": 1330,
+     "size": 88,
+     "color": "#FF5A4E"
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Wikipedia, mục Moai",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.8,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 70.29,
+   "end": 76.07,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Ahu_Tongariki_2013_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.15,
+     "credit": "Bình minh Ahu Tongariki · ? · ?"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "BẠN NGHĨ SAO?",
+      "size": 62,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "choice",
+     "from": 0.15,
+     "t2": 1.97
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  }
+ ]
+}
