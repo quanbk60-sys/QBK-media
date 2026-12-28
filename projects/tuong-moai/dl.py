@@ -7,13 +7,13 @@ def get(u,o):
     if r=='200': os.rename(o+'.t',o)
     elif os.path.exists(o+'.t'): os.remove(o+'.t')
     return r
-for lap in range(6):
+for lap in range(12):
     for n in L:
         n=n.replace(' ','_'); h=hashlib.md5(n.encode()).hexdigest(); q=urllib.parse.quote(n); k=key(n)
         o=f'photos/{k}.jpg'; w=f'wt/{k}.txt'
         if not os.path.exists(o):
             r=get(f'{B}/thumb/{h[0]}/{h[:2]}/{q}/1920px-{q}',o)
             if r not in('200','429'): time.sleep(12); r+='/'+get(f'{B}/{h[0]}/{h[:2]}/{q}',o)
-            print(lap,k,r,flush=True); time.sleep(4 if r.endswith('200') else 15)
+            print(lap,k,r,flush=True); time.sleep(6 if r.endswith("200") else 11)
         if not os.path.exists(w): print('  wt',get('https://commons.wikimedia.org/w/index.php?action=raw&title=File:'+q,w),flush=True); time.sleep(4)
 print('XONG')
