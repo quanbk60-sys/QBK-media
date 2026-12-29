@@ -29,7 +29,7 @@ function tile(n, f) { const c = cv(n, n), x = c.getContext('2d'), I = x.createIm
 let GRAIN, PAPERIMG, TOOTH;
 export function initPaper() {
   GRAIN = tile(384, (u, v) => { const a = pn(u * 4, v * 4, 4, 1) * .5 + pn(u * 11, v * 11, 11, 2) * .3 + pn(u * 70, v * 70, 70, 3) * .2; const g = 255 * (1 - .30 * clamp((a - .28) * 1.7)); return [g, g, g]; });
-  TOOTH = tile(256, (u, v) => { const a = pn(u * 64, v * 64, 64, 5) * .55 + pn(u * 128, v * 24, 128, 6) * .0 + pn(u * 128, v * 128, 128, 7) * .45; const g = 255 * (1 - .085 * clamp((a - .3) * 1.8)); return [g, g, g * .995]; });
+  TOOTH = tile(256, (u, v) => { const a = pn(u * 64, v * 64, 64, 5) * .55 + pn(u * 128, v * 24, 128, 6) * .0 + pn(u * 128, v * 128, 128, 7) * .45; const g = 255 * (1 - .045 * clamp((a - .3) * 1.8)); return [g, g, g * .995]; });
   const s = cv(270, 480), x = s.getContext('2d'), I = x.createImageData(270, 480);
   for (let j = 0; j < 480; j++) for (let i = 0; i < 270; i++) { const m = fbm(i * .012, j * .012, 4) * .6 + fbm(i * .05, j * .05, 9) * .4, g = 1 - .06 * (m - .4), k = (j * 270 + i) * 4; I.data[k] = 246 * g; I.data[k + 1] = 239 * g; I.data[k + 2] = 224 * g; I.data[k + 3] = 255; }
   x.putImageData(I, 0, 0);
@@ -58,8 +58,9 @@ export function paint(ctx, P, col, o = {}) {
     toPath(P.map(p => [p[0] - k * kx, p[1] - k * ky]), q);
     ctx.globalCompositeOperation = 'multiply'; const sc = C(G.mono ? [150, 146, 142] : mix3(c, [118, 70, 104], .55)); if (o.fadeIn) { const [a, b] = o.fadeIn, g = ctx.createLinearGradient(a[0], a[1], b[0], b[1]); g.addColorStop(0, rgba(sc, 0)); g.addColorStop(1, rgba(sc, sh * 1.5)); ctx.fillStyle = g; } else ctx.fillStyle = rgba(sc, sh * 1.5); ctx.fill(q, 'evenodd');
   }
-  if (o.grain !== 0) { ctx.globalCompositeOperation = 'multiply'; ctx.save(); ctx.translate(o.ax ?? P[0][0], o.ay ?? P[0][1]); const z = o.gz ?? 1; ctx.scale(z, z); ctx.globalAlpha *= (o.grain ?? .8) * .30; ctx.fillStyle = ctx.createPattern(GRAIN, 'repeat'); const d = (Math.max(w, h) * 1.5 + 900) / z; ctx.fillRect(-d, -d, 2 * d, 2 * d); ctx.restore(); }
-  if (o.rim !== 0) { ctx.globalCompositeOperation = 'multiply'; ctx.strokeStyle = rgba(mix3(c, [90, 70, 60], .3), (o.rim ?? .4) * .55); ctx.lineWidth = o.rimW ?? Math.min(7, m * .06 + 1.5); ctx.stroke(path); }
+  if (o.grain !== 0) { ctx.globalCompositeOperation = 'multiply'; ctx.save(); ctx.translate(o.ax ?? P[0][0], o.ay ?? P[0][1]); const z = o.gz ?? 1; ctx.scale(z, z); ctx.globalAlpha *= (o.grain ?? .8) * (G.mono ? .55 : .50); ctx.fillStyle = ctx.createPattern(GRAIN, 'repeat'); const d = (Math.max(w, h) * 1.5 + 900) / z; ctx.fillRect(-d, -d, 2 * d, 2 * d); ctx.restore(); }
+  if (o.pool !== 0 && m > 26) { ctx.save(); ctx.globalCompositeOperation = 'multiply'; const g = ctx.createLinearGradient(x0, y0, x0 + w * .25, y1), pc = mix3(c, [150, 70, 80], .22); g.addColorStop(0, rgba(pc, 0)); g.addColorStop(.55, rgba(pc, .04)); g.addColorStop(1, rgba(pc, G.mono ? .30 : .34)); ctx.fillStyle = g; ctx.fillRect(x0 - 5, y0 - 5, w + 10, h + 10); ctx.restore(); }
+  if (o.rim !== 0) { ctx.globalCompositeOperation = 'multiply'; ctx.strokeStyle = rgba(mix3(c, [90, 70, 60], .3), (o.rim ?? .4) * .95); ctx.lineWidth = o.rimW ?? Math.min(7, m * .06 + 1.5); ctx.stroke(path); }
   if (o.inside) { ctx.globalCompositeOperation = 'source-over'; o.inside(ctx); }
   ctx.restore();
 }
@@ -75,7 +76,7 @@ export function ink(ctx, P, w = 3, o = {}) {
   for (let i = 0; i <= n; i++) {
     const a = R[Math.max(0, i - 1)], b = R[Math.min(n, i + 1)], u = lerp(u0, u1, i / n), v = i / n; let nx = -(b[1] - a[1]), ny = b[0] - a[0]; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
     const d = (n2(u * 9 + seed * 3.7, 0, seed) - .5) * 2 * wob + (n2(u * 5 + seed, G.t * 1.6 + seed, 5) - .5) * .9;
-    const ww = w * .5 * .80 * (1 - taper * .72 * Math.pow(Math.abs(2 * v - 1), 3.2)) * (.78 + .5 * n2(u * 6 + seed * 1.3, 7, seed));
+    const ww = w * .5 * (.62 + .52 * n2(u * 2.3 + seed * .7, 3, seed + 9)) * 1.05 * (1 - taper * .72 * Math.pow(Math.abs(2 * v - 1), 3.2)) * (.78 + .5 * n2(u * 6 + seed * 1.3, 7, seed));
     const x = R[i][0] + nx * d, y = R[i][1] + ny * d; A.push([x + nx * ww, y + ny * ww]); B.push([x - nx * ww, y - ny * ww]);
   }
   ctx.fillStyle = rgba(G.fade ? mix3(o.col ? hx(o.col) : INK, PAPER, o.col ? 0 : G.fade) : hx(o.col ?? (G.mono ? INK : INKC)), o.alpha ?? .93); ctx.fill(toPath(A.concat(B.reverse())));
@@ -95,8 +96,8 @@ export const shadow = (ctx, x, y, rx, ry, a = .28) => { ctx.save(); ctx.globalCo
 export function steam(ctx, x, y, h, t, o = {}) {
   const n = o.n ?? 3; ctx.save(); if (!G.mono) ctx.globalCompositeOperation = 'screen';
   for (let i = 0; i < n; i++) { const P = [], sx = x + (i - (n - 1) / 2) * (o.gap ?? 60), hh = h * (.8 + .2 * Math.sin(i * 3)); for (let k = 0; k <= 12; k++) { const u = k / 12; P.push([sx + (Math.sin(u * 4.2 - t * 1.5 + i * 2.1) * 26 + Math.sin(u * 7.5 - t * 2.3 + i) * 9) * u * (o.amp ?? 1), y - u * hh]); }
-    // nhiều lớp mỏng chồng nhau: mép mềm, tan dần lên trên
-    for (let j = 0; j < 6; j++) { const T = tube(P, P.map((_, k) => (2 + 24 * Math.pow(Math.sin(Math.PI * Math.min(1, (k + .6) / 13)), .8) * (.5 + k / 14)) * (1 - j * .155) * (o.w ?? 1)), 3), g = ctx.createLinearGradient(0, y, 0, y - hh); const al = .075 * (o.a ?? 1); g.addColorStop(0, 'rgba(255,246,228,0)'); g.addColorStop(.18, `rgba(255,246,228,${al})`); g.addColorStop(.55, `rgba(255,246,228,${al * .8})`); g.addColorStop(1, 'rgba(255,246,228,0)'); ctx.fillStyle = g; ctx.fill(toPath(T.poly)); } }
+    ctx.filter = `blur(${9 * (o.w ?? 1)}px)`; const T = tube(P, P.map((_, k) => (4 + 15 * Math.pow(Math.sin(Math.PI * Math.min(1, (k + .6) / 13)), .8) * (.5 + k / 12)) * (o.w ?? 1)), 3), g = ctx.createLinearGradient(0, y, 0, y - hh), al = .42 * (o.a ?? 1);
+    for (const [p, k] of [[0, 0], [.14, 1], [.5, .72], [1, 0]]) g.addColorStop(p, `rgba(255,247,232,${al * k})`); ctx.fillStyle = g; ctx.fill(toPath(T.poly)); ctx.filter = 'none'; }
   ctx.restore();
 }
 
