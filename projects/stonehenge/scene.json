@@ -1,0 +1,1742 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 78.96,
+ "textFollowsCamera": true,
+ "creditSize": 23,
+ "emblem": "none",
+ "sketches": "sketch.mjs",
+ "headline": "*STONEHENGE* AI XÂY?\nNHỮNG *BẰNG CHỨNG THẬT*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "y": 1560,
+  "size": 62,
+  "maxWidth": 1020,
+  "items": [
+   {
+    "start": 0,
+    "text": "Hơn bốn nghìn năm trước,",
+    "end": 1.1
+   },
+   {
+    "start": 1.1,
+    "text": "làm sao một phiến đá sáu tấn",
+    "end": 2.9
+   },
+   {
+    "start": 2.9,
+    "text": "đi xa bảy trăm ki lô mét?",
+    "end": 4.24
+   },
+   {
+    "start": 4.24,
+    "text": "Nghe thật khó tin.",
+    "end": 5.47
+   },
+   {
+    "start": 5.47,
+    "text": "Vậy bằng chứng đâu?",
+    "end": 6.67
+   },
+   {
+    "start": 6.67,
+    "text": "Đây là Stonehenge,",
+    "end": 8.51
+   },
+   {
+    "start": 8.51,
+    "text": "vòng đá cổ",
+    "end": 9.23
+   },
+   {
+    "start": 9.23,
+    "text": "ở miền nam nước Anh.",
+    "end": 10.08
+   },
+   {
+    "start": 10.08,
+    "text": "Những cột đá lớn được dựng khoảng",
+    "end": 11.92,
+    "size": 51
+   },
+   {
+    "start": 11.92,
+    "text": "năm hai nghìn năm trăm trước Công nguyên.",
+    "end": 13.38,
+    "size": 42
+   },
+   {
+    "start": 13.38,
+    "text": "Mỗi cột thường dài",
+    "end": 14.86
+   },
+   {
+    "start": 14.86,
+    "text": "sáu đến bảy mét,",
+    "end": 15.89
+   },
+   {
+    "start": 15.89,
+    "text": "nặng khoảng hai mươi tấn.",
+    "end": 16.95
+   },
+   {
+    "start": 16.95,
+    "text": "Năm hai nghìn không trăm hai mươi,",
+    "end": 18.44,
+    "size": 52
+   },
+   {
+    "start": 18.44,
+    "text": "các nhà khoa học xét nghiệm",
+    "end": 19.84
+   },
+   {
+    "start": 19.84,
+    "text": "năm mươi hai khối đá lớn còn lại.",
+    "end": 21.22
+   },
+   {
+    "start": 21.22,
+    "text": "Năm mươi khối",
+    "end": 22.22
+   },
+   {
+    "start": 22.22,
+    "text": "có thành phần giống nhau,",
+    "end": 23.11
+   },
+   {
+    "start": 23.11,
+    "text": "khớp với đá ở West Woods,",
+    "end": 25.19
+   },
+   {
+    "start": 25.19,
+    "text": "cách đó hai mươi lăm ki lô mét.",
+    "end": 26.39
+   },
+   {
+    "start": 26.39,
+    "text": "Còn những khối đá xanh nhỏ hơn",
+    "end": 28.35,
+    "size": 57
+   },
+   {
+    "start": 28.35,
+    "text": "đến từ đồi Preseli, xứ Wales,",
+    "end": 30.67
+   },
+   {
+    "start": 30.67,
+    "text": "xa hơn hai trăm ki lô mét.",
+    "end": 32.02
+   },
+   {
+    "start": 32.02,
+    "text": "Vậy người xưa",
+    "end": 33.42
+   },
+   {
+    "start": 33.42,
+    "text": "kéo đá bằng cách nào?",
+    "end": 34.56
+   },
+   {
+    "start": 34.56,
+    "text": "Năm hai nghìn không trăm mười sáu,",
+    "end": 36.4,
+    "size": 51
+   },
+   {
+    "start": 36.4,
+    "text": "mười người thử kéo",
+    "end": 37.72
+   },
+   {
+    "start": 37.72,
+    "text": "khối đá một tấn",
+    "end": 38.68
+   },
+   {
+    "start": 38.68,
+    "text": "trên xe trượt gỗ.",
+    "end": 39.57
+   },
+   {
+    "start": 39.57,
+    "text": "Cứ năm giây,",
+    "end": 40.71
+   },
+   {
+    "start": 40.71,
+    "text": "đá đi được khoảng ba mét.",
+    "end": 42.27
+   },
+   {
+    "start": 42.27,
+    "text": "Nhưng đường thử rất ngắn,",
+    "end": 44.27
+   },
+   {
+    "start": 44.27,
+    "text": "nên chưa thể nói thay",
+    "end": 45.39
+   },
+   {
+    "start": 45.39,
+    "text": "cho cả chặng đường dài.",
+    "end": 46.86
+   },
+   {
+    "start": 46.86,
+    "text": "Đá được đẽo bằng búa đá,",
+    "end": 48.42
+   },
+   {
+    "start": 48.42,
+    "text": "rồi ghép bằng mộng,",
+    "end": 49.18
+   },
+   {
+    "start": 49.18,
+    "text": "giống như thợ mộc ghép gỗ.",
+    "end": 50.67
+   },
+   {
+    "start": 50.67,
+    "text": "Bí ẩn nhất",
+    "end": 51.83
+   },
+   {
+    "start": 51.83,
+    "text": "là phiến Đá Bàn Thờ,",
+    "end": 53.35
+   },
+   {
+    "start": 53.35,
+    "text": "nằm ở giữa vòng đá.",
+    "end": 54.38
+   },
+   {
+    "start": 54.38,
+    "text": "Năm hai nghìn không trăm hai mươi tư,",
+    "end": 56.26,
+    "size": 48
+   },
+   {
+    "start": 56.26,
+    "text": "các hạt khoáng cho thấy",
+    "end": 57.58
+   },
+   {
+    "start": 57.58,
+    "text": "nó rất có thể",
+    "end": 58.5
+   },
+   {
+    "start": 58.5,
+    "text": "đến từ đông bắc Scotland.",
+    "end": 59.82
+   },
+   {
+    "start": 59.82,
+    "text": "Năm hai nghìn không trăm hai mươi sáu,",
+    "end": 61.7,
+    "size": 47
+   },
+   {
+    "start": 61.7,
+    "text": "một nghiên cứu cho rằng",
+    "end": 62.98
+   },
+   {
+    "start": 62.98,
+    "text": "băng hà có thể",
+    "end": 63.9
+   },
+   {
+    "start": 63.9,
+    "text": "đã đưa đá đi một đoạn.",
+    "end": 64.84
+   },
+   {
+    "start": 64.84,
+    "text": "Nhưng băng không tới được Stonehenge,",
+    "end": 67.08,
+    "size": 45
+   },
+   {
+    "start": 67.08,
+    "text": "nên con người vẫn phải",
+    "end": 68.32
+   },
+   {
+    "start": 68.32,
+    "text": "chuyển đá hàng trăm ki lô mét.",
+    "end": 70.1
+   },
+   {
+    "start": 70.1,
+    "text": "Họ đi đường nào,",
+    "end": 71.03
+   },
+   {
+    "start": 71.03,
+    "text": "đến nay vẫn chưa ai biết chắc.",
+    "end": 73.03
+   },
+   {
+    "start": 73.03,
+    "text": "Theo bạn,",
+    "end": 74.11
+   },
+   {
+    "start": 74.11,
+    "text": "họ kéo đá trên bộ,",
+    "end": 75.11
+   },
+   {
+    "start": 75.11,
+    "text": "hay chở bằng thuyền?",
+    "end": 76.56
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.44,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Stonehenge_from_the_north_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Stonehenge · Sumit Surai · CC BY-SA 4.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 880,
+     "from": 0.15,
+     "enter": "pop",
+     "params": {
+      "text": "HƠN 4.000 NĂM TRƯỚC",
+      "size": 54,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "panel",
+     "path": "sat/uk.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+     "from": 1.45,
+     "enter": "fade"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "uk",
+     "legs": [
+      {
+       "a": "sc",
+       "b": "sh",
+       "t0": 0.1,
+       "run": 1.2
+      }
+     ],
+     "pins": [
+      [
+       "sc",
+       "r",
+       0
+      ],
+      [
+       "sh",
+       "r",
+       0.2
+      ]
+     ],
+     "from": 1.5
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 1.6,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.6,
+     "text": "6 TẤN",
+     "x": 270,
+     "y": 1370,
+     "size": 100
+    },
+    {
+     "type": "counter",
+     "value": 700,
+     "suffix": " KM",
+     "from": 1.7,
+     "dur": 1.1,
+     "size": 100,
+     "y": 1370,
+     "prefix": "≥ ",
+     "x": 740
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Nature 2024",
+     "x": 540,
+     "y": 1415,
+     "align": "center",
+     "from": 1.7,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 4.44,
+   "end": 6.87,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Stonehenge_cloudy_sunset_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Stonehenge lúc hoàng hôn · Jeffrey Pfau · CC BY-SA 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 1.23,
+     "enter": "pop",
+     "params": {
+      "text": "BẰNG CHỨNG ĐÂU?",
+      "size": 62,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "THẬT KHÓ TIN",
+     "y": 1385,
+     "size": 92
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 6.87,
+   "end": 10.28,
+   "elements": [
+    {
+     "type": "panel",
+     "split": "v",
+     "paths": [
+      {
+       "path": "sat/ukw.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+       "kenburns": 1.08
+      },
+      {
+       "path": "sat/close.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+       "kenburns": 1.08
+      }
+     ]
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "ukw",
+     "legs": [],
+     "pins": [
+      [
+       "sh",
+       "r",
+       0.1
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "STONEHENGE",
+     "sub": "VÒNG ĐÁ CỔ · MIỀN NAM NƯỚC ANH",
+     "y": 1350,
+     "size": 104
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 10.28,
+   "end": 13.58,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nehenge_Condado_de_Wiltshire_Inglaterra_2014_08_12_DD_09_JPG.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Stonehenge · Diego Delso · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Stonehenge · đá sarsen",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.3,
+     "text": "≈ 2500 TCN",
+     "sub": "CÁCH NAY KHOẢNG 4.500 NĂM",
+     "y": 1345,
+     "size": 108
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Nash và cộng sự · Science Advances 2020",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 13.58,
+   "end": 17.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Stone_56_Stonehenge_jpg.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.1,
+     "credit": "Khối 56, Stonehenge · TobyEditor · CC BY 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Khối 56 · cao nhất",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Nash và cộng sự · Science Advances 2020",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "height",
+     "from": 0.15,
+     "t2": 2.51
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 17.15,
+   "end": 21.42,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.05,
+     "text": "NĂM 2020",
+     "y": 1360,
+     "size": 100,
+     "to": 0.95
+    },
+    {
+     "type": "panel",
+     "path": "photos/Stonehenge_Inside_Facing_NE_April_2005_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Bên trong Stonehenge · Resk · Phạm vi công cộng"
+    },
+    {
+     "type": "chip",
+     "text": "Năm 2020 · xét nghiệm đá",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 52,
+     "suffix": " KHỐI ĐÁ LỚN",
+     "from": 1.0,
+     "dur": 1.0,
+     "size": 92,
+     "y": 1345
+    },
+    {
+     "type": "sketch",
+     "name": "grid",
+     "from": 1.0
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Nash và cộng sự · Science Advances 2020",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 21.42,
+   "end": 26.59,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/nehenge_Condado_de_Wiltshire_Inglaterra_2014_08_12_DD_14_JPG.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Stonehenge · Diego Delso · CC BY-SA 4.0"
+    },
+    {
+     "type": "counter",
+     "value": 50,
+     "suffix": " / 52 KHỐI",
+     "from": 0.1,
+     "dur": 0.6,
+     "size": 92,
+     "y": 1345,
+     "to": 2.35
+    },
+    {
+     "type": "sketch",
+     "name": "grid",
+     "from": 0,
+     "gold": true,
+     "to": 2.35
+    },
+    {
+     "type": "panel",
+     "split": "v",
+     "paths": [
+      {
+       "path": "sat/nearw.jpg",
+       "focus": [
+        0.5,
+        0.5
+       ],
+       "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+       "kenburns": 1.08
+      },
+      {
+       "path": "photos/Lane_through_West_Woods_geograph_org_uk_1318966_jpg.jpg",
+       "focus": [
+        0.5,
+        0.6
+       ],
+       "credit": "Rừng West Woods · Rob Purvis · CC BY-SA 2.0",
+       "kenburns": 1.12
+      }
+     ],
+     "from": 1.89,
+     "enter": "fade"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "nearw",
+     "legs": [
+      {
+       "a": "ww",
+       "b": "sh",
+       "t0": 0.35,
+       "run": 1.3,
+       "bend": 0.14
+      }
+     ],
+     "pins": [
+      [
+       "ww",
+       "l",
+       0.05
+      ],
+      [
+       "sh",
+       "l",
+       0.3
+      ]
+     ],
+     "from": 1.89
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 1040,
+     "y": 170,
+     "from": 1.99,
+     "bg": "dark",
+     "size": 32,
+     "align": "right"
+    },
+    {
+     "type": "chip",
+     "text": "Rừng West Woods ngày nay",
+     "x": 40,
+     "y": 580,
+     "from": 2.29,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 25,
+     "suffix": " KM",
+     "from": 2.5,
+     "dur": 0.8,
+     "size": 120,
+     "y": 1370,
+     "prefix": "≈ "
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 2.5,
+     "text": "WEST WOODS → STONEHENGE",
+     "y": 1440,
+     "size": 44,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Nash và cộng sự · Science Advances 2020",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.3,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 26.59,
+   "end": 32.22,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Dressed_Welsh_bluestone_World_of_Stonehenge_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Khối đá xanh, trưng bày ở Bảo tàng Anh · -JvL- · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Khối đá xanh xứ Wales đã đẽo",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "ĐÁ XANH",
+     "sub": "TÊN GỌI: BLUESTONE · MỖI KHỐI 2–5 TẤN",
+     "y": 1350,
+     "size": 104,
+     "to": 2.3
+    },
+    {
+     "type": "panel",
+     "path": "photos/Carn_Menyn_bluestones_geograph_org_uk_1451509_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.08,
+     "credit": "Carn Menyn, đồi Preseli · ceridwen · CC BY-SA 2.0",
+     "from": 1.96,
+     "enter": "fade"
+    },
+    {
+     "type": "chip",
+     "text": "Đồi Preseli, xứ Wales",
+     "x": 40,
+     "y": 170,
+     "from": 2.06,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "panel",
+     "path": "sat/south.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+     "from": 3.21,
+     "enter": "fade"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "south",
+     "legs": [
+      {
+       "a": "pr",
+       "b": "sh",
+       "t0": 0.1,
+       "run": 1.1,
+       "bend": -0.16
+      }
+     ],
+     "pins": [
+      [
+       "pr",
+       "r",
+       0
+      ],
+      [
+       "sh",
+       "l",
+       0.2
+      ]
+     ],
+     "from": 3.21
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 3.31,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 200,
+     "suffix": " KM",
+     "from": 2.5,
+     "dur": 0.9,
+     "size": 120,
+     "y": 1370,
+     "prefix": "> "
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 2.5,
+     "text": "PRESELI → STONEHENGE",
+     "y": 1440,
+     "size": 44,
+     "color": "#FFFFFF"
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: English Heritage",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34,
+     "to": 2.4
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: English Heritage · Live Science",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 2.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 32.22,
+   "end": 34.76,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Stone_Henge_Salisbury_Plain_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Stonehenge nhìn từ trên không · Edwin Newman, SDASM · Phạm vi công cộng"
+    },
+    {
+     "type": "chip",
+     "text": "Ảnh máy bay xưa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.5,
+     "enter": "pop",
+     "params": {
+      "text": "BẰNG CÁCH NÀO?",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "quest",
+     "from": 0.15
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 34.76,
+   "end": 39.77,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "haul",
+     "enter": "none"
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa · thí nghiệm năm 2016",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "THÍ NGHIỆM 2016",
+     "y": 1355,
+     "size": 88,
+     "to": 1.84
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 1.84,
+     "text": "10 NGƯỜI",
+     "x": 300,
+     "y": 1355,
+     "size": 92
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 3.16,
+     "text": "1 TẤN",
+     "x": 790,
+     "y": 1355,
+     "size": 92
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science · thí nghiệm UCL 2016",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 39.77,
+   "end": 42.47,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "pace",
+     "enter": "none",
+     "run": 1.0
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa · tốc độ kéo thử",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 5,
+     "suffix": " GIÂY",
+     "from": 0.05,
+     "dur": 0.95,
+     "size": 96,
+     "y": 1345,
+     "x": 290
+    },
+    {
+     "type": "counter",
+     "value": 3,
+     "suffix": " MÉT",
+     "from": 0.05,
+     "dur": 0.95,
+     "size": 96,
+     "y": 1345,
+     "prefix": "≈ ",
+     "x": 785
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science · thí nghiệm UCL 2016",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.3,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 42.47,
+   "end": 47.06,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/south.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "south",
+     "legs": [
+      {
+       "a": "pr",
+       "b": "sh",
+       "t0": 0.5,
+       "run": 1.2,
+       "bend": -0.16
+      }
+     ],
+     "pins": [
+      [
+       "pr",
+       "r",
+       0
+      ],
+      [
+       "sh",
+       "l",
+       0
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 2.0,
+     "enter": "pop",
+     "params": {
+      "text": "CHƯA THỂ KẾT LUẬN",
+      "size": 54,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "bars",
+     "from": 0.15
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 47.06,
+   "end": 50.87,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Large_Hammerstone_at_the_Stonehenge_Museum_jpg.jpg",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "kenburns": 1.1,
+     "credit": "Búa đá lớn · Ethan Doyle White · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Búa đá · bảo tàng Stonehenge",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "hammer",
+     "from": 0.1,
+     "to": 1.56
+    },
+    {
+     "type": "panel",
+     "path": "photos/tenon_crop.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Chốt mộng trên khối 56 · TobyEditor · CC BY 4.0",
+     "from": 1.56,
+     "enter": "fade"
+    },
+    {
+     "type": "chip",
+     "text": "Chốt mộng trên đỉnh cột",
+     "x": 40,
+     "y": 700,
+     "from": 1.6600000000000001,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "joint",
+     "from": 1.56
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: English Heritage",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 50.87,
+   "end": 54.58,
+   "elements": [
+    {
+     "type": "sketch",
+     "name": "plan",
+     "enter": "none",
+     "t1": 0.75
+    },
+    {
+     "type": "chip",
+     "text": "Minh họa · mặt bằng giản lược",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "BÍ ẨN NHẤT",
+     "y": 1345,
+     "size": 100
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Nature 2024",
+     "x": 540,
+     "y": 1392,
+     "align": "center",
+     "from": 0.6,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 54.58,
+   "end": 60.02,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/uk.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "uk",
+     "legs": [
+      {
+       "a": "sh",
+       "b": "sc",
+       "t0": 1.6,
+       "run": 1.6,
+       "bend": -0.12,
+       "noStone": 1,
+       "dash": 1
+      }
+     ],
+     "pins": [
+      [
+       "sh",
+       "r",
+       0
+      ],
+      [
+       "sc",
+       "r",
+       3.2
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "grains",
+     "from": 0.3,
+     "t2": 4.12
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 790,
+     "y": 460,
+     "from": 3.2,
+     "enter": "pop",
+     "params": {
+      "text": "RẤT CÓ THỂ",
+      "size": 54,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Nature 2024",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 60.02,
+   "end": 65.04,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/uk.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "uk",
+     "legs": [
+      {
+       "a": "sc",
+       "b": "db",
+       "t0": 3.16,
+       "run": 1.3,
+       "bend": -0.16,
+       "ice": 1
+      }
+     ],
+     "pins": [
+      [
+       "sh",
+       "r",
+       0
+      ],
+      [
+       "sc",
+       "r",
+       0
+      ],
+      [
+       "db",
+       "b",
+       4.08
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "chip",
+     "text": "Mô hình · minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "NGHIÊN CỨU 2026",
+     "y": 1345,
+     "size": 88,
+     "to": 3.16
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 3.16,
+     "text": "BĂNG HÀ: CÓ THỂ",
+     "sub": "CHỈ ĐƯA ĐI MỘT ĐOẠN",
+     "y": 1335,
+     "size": 88,
+     "color": "#9FE3FF"
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: J. Quaternary Science 2026",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 65.04,
+   "end": 70.3,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/uk.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "uk",
+     "legs": [
+      {
+       "a": "sc",
+       "b": "db",
+       "t0": -3,
+       "run": 0.1,
+       "bend": -0.16,
+       "ice": 1,
+       "noStone": 1
+      },
+      {
+       "a": "db",
+       "b": "sh",
+       "t0": 2.24,
+       "run": 1.5,
+       "bend": -0.12,
+       "dash": 1
+      }
+     ],
+     "pins": [
+      [
+       "sh",
+       "l",
+       0
+      ],
+      [
+       "sc",
+       "r",
+       0
+      ],
+      [
+       "db",
+       "b",
+       0
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "chip",
+     "text": "Đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "BĂNG KHÔNG TỚI STONEHENGE",
+     "y": 1345,
+     "size": 60,
+     "color": "#FF5A4E",
+     "to": 2.24
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 2.24,
+     "text": "NGƯỜI CHUYỂN",
+     "sub": "HÀNG TRĂM KI LÔ MÉT",
+     "y": 1340,
+     "size": 96
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: J. Quaternary Science 2026",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 70.3,
+   "end": 73.23,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Sunset_at_Stonehenge_5231460648_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Hoàng hôn ở Stonehenge · Peter Trimming · CC BY 2.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 0.93,
+     "enter": "pop",
+     "params": {
+      "text": "CHƯA AI BIẾT CHẮC",
+      "size": 58,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "ways",
+     "from": 0.15
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: J. Quaternary Science 2026",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.5,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 73.23,
+   "end": 78.96,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Stonehenge_Total_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.14,
+     "credit": "Stonehenge · Stefan Kühn · CC BY-SA 3.0"
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.4,
+     "enter": "pop",
+     "params": {
+      "text": "BẠN NGHĨ SAO?",
+      "size": 62,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "choice",
+     "from": 0.15,
+     "t2": 1.73
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  }
+ ]
+}

@@ -91,3 +91,4 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Khớp dáng với video mẫu chưa đủ đẹp: phải có lực dồn, nhanh chậm, đổi góc máy, khung chạm rõ.
 - Xem hình động cạnh mẫu ở tốc độ thật và chậm. Gửi bản thử dưới 15 giây sớm. Lỗi tự thấy thì sửa trước khi gửi.
 - **Quảng cáo sản phẩm có hai kiểu, chọn theo hàng:** ốp, thẻ, hộp chụp thẳng mặt thì dựng khối 3D (`studio/quangcao3d/`), nền theo dịp; đồ tròn, mềm, ảnh chụp chéo thì đèn rọi. Không dùng nền tuyết cho hàng không phải Giáng sinh. *(Người dùng đồng ý gộp, 24/12/2026)*
+- **Loạt "Ai đã xây, bằng chứng đâu?" (ty-phu), tập 3 Stonehenge, 29/12/2026:** đá, tượng đi từ đâu tới đâu thì vẽ trên bản đồ vệ tinh có ghim và đường chạy (`projects/stonehenge/sat.py` + hàm `route` trong `sketch.mjs`), ghi "Đường minh họa". Số đếm soát bằng `hold.py` (đứng yên ít nhất 1,5 giây). API Commons hay báo 429: đọc trang Category: bằng HTML để tìm tên ảnh, tải bằng `dl.py`.

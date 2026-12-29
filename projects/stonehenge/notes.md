@@ -1,0 +1,4 @@
+- Thứ tự: tts.py -> atempo 1.04 -> asr.py, nghe.py (nghe lại) -> align2.py -> dl.py, photos.py, sat.py -> build_scene.py -> hold.py -> render.sh -> lines.py.
+- Bản đồ: sat.py ghi tọa độ điểm ra sat/pts.json, sketch `route` đọc để vẽ ghim và đường.
+- API Commons trả 429: đọc trang Category: bằng HTML để tìm tên ảnh.
+- Câu 18 ghép từ lượt thu 1 (lượt 2 đọc nhòe chữ "biết"), khớp âm lượng.
