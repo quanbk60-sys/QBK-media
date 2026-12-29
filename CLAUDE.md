@@ -38,6 +38,6 @@ https://claude.ai/artifact/2J5Sxe49ijwPqjBbP3nccx, mã nguồn `studio/app/qbk-s
 - `studio/engine3d/`: engine 3D (three.js trong Chromium), xem `README.md`. `studio/quangcao3d/`: quảng cáo khối 3D.
 - `studio/bangve/`: bảng vẽ tranh minh họa và thư viện hình để học.
 - Các thư mục trên cần `npm ci` lần đầu (`quangcao3d` dùng `cai-dat.sh`).
-- `studio/docs/tac-vu-doan-phim.md`: lời giao việc của mỗi phiên làm phim do app gọi. Sửa file này là đủ.
+- `studio/docs/tac-vu-doan-phim.md`: lời giao việc của tác vụ do app gọi. Sửa file này thì cập nhật cả tác vụ.
 - `studio/tools/`: công cụ dòng lệnh, đầu mỗi file có hướng dẫn. Hay dùng: `tts.py`, `align.py`, `retime.py`, `commons.py`, `clips.py`, `satmap.py`, `music.py`, `storyboard_build.py`, `bds_build.py`, `lemo_range.mjs`, `renditions.py`, `do_khung_trong.py`.
 - `studio/references/`: thẻ phong cách đã học. `studio/ai-art/`: hình dùng lại. `studio/topics.md`: chủ đề. `studio/lessons.md`: bài học.

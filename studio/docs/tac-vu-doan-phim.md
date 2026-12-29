@@ -3,8 +3,8 @@ App: https://claude.ai/artifact/2J5Sxe49ijwPqjBbP3nccx (đọc, ghi dữ liệu 
 
 A. CHUẨN BỊ
 1. Ghi `app/run` = {state: "running", startedAt, heartbeat, step: "Bắt đầu", video: "", note: ""} (giờ: `date -u +%Y-%m-%dT%H:%M:%SZ`). Nếu `app/run` cho thấy lượt trước còn chạy (heartbeat trong 15 phút gần nhất) và cùng làm một video thì không làm trùng: ghi log "Lượt trước vẫn đang chạy" rồi kết thúc.
-2. Phiên này đã gắn repo, nhánh `ccr-b2d008cc-9o1m5h` (nhánh chính duy nhất, commit và push lên đó).
-3. `git pull --ff-only origin ccr-b2d008cc-9o1m5h`.
+2. Chưa có repo trong phiên thì gọi add_repo (owner "quanbk60-sys", repo "qbk-media", access "push") nếu có công cụ đó, clone theo lệnh trả về.
+3. `git fetch origin ccr-b2d008cc-9o1m5h && git checkout -B ccr-b2d008cc-9o1m5h FETCH_HEAD`. Đây là nhánh chính duy nhất, commit và push lên đó. Nếu `grep -q "Sáu luật" CLAUDE.md` không thấy thì lấy hướng dẫn mới: `git fetch origin claude/clever-galileo-qty7cv && git checkout FETCH_HEAD -- CLAUDE.md .claude studio`, và không dùng agent nào ngoài sáu file: bien-kich, dao-dien, am-thanh, kiem-dinh, chi-dao-vo-thuat, nghien-cuu-mau.
 4. Thử `git push --dry-run origin HEAD:ccr-b2d008cc-9o1m5h`. Không push được thì vẫn làm việc, nhưng sau MỖI mốc tải mã lên kho app và ghi `videos/<slug>.files`, thêm log warn "Chưa push được code", nhắc trong `app/run.note`.
 5. Đọc CLAUDE.md, studio/lessons.md, `.claude/skills/lam-video/SKILL.md` và `app.md` cùng thư mục. Làm theo đó. Agent mới chưa hiện trong danh sách thì mở agent thường và bảo nó đọc file `.claude/agents/<vai>.md` rồi làm đúng vai.
 
