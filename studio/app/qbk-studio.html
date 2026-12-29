@@ -208,8 +208,10 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     "dang-lam": ["Đang làm","p-work"], "cho-duyet": ["Chờ duyệt","p-wait"], "dang-sua": ["Đang sửa","p-work"],
     "da-duyet": ["Đã duyệt · chờ đăng","p-ok"], "da-dang": ["Đã đăng","p-navy"], "tam-dung": ["Tạm dừng","p-mute"]};
   const TRIGGER = "trig_01S2GWJmEdKSxZesBjXC3gFB"; // tác vụ "Đoàn phim QBK: nhận việc từ app"
+  // Góp ý 25/12/2026: câu hỏi của đoàn phim bị thừa, phiếu hỏi không có ảnh. Lượt gọi nào cũng kèm luật này.
+  const ASK_RULE = " Luật hỏi lại (từ 25/12/2026): chỉ hỏi khi thiếu thứ mà chỉ người dùng có, tối đa 1 câu. Chuyện kỹ thuật, nguồn, câu chữ thì tự chọn cách tốt nhất rồi làm. Câu yếu nguồn thì tự bỏ hoặc viết lại cho chắc. Hình chưa đạt điểm mà còn sửa được thì tự sửa tiếp, không hỏi. Khi hỏi phải tải bản nháp vào videos.downloads và ảnh dọc 9:16 của một cảnh vào videos.thumb, không dùng tấm ghép nhiều khung.";
   async function fireCrew(why) {
-    if (S.mcp) { try { await S.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: TRIGGER, text: why }); return true; }
+    if (S.mcp) { try { await S.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: TRIGGER, text: why + ASK_RULE }); return true; }
       catch (e) { console.warn("fire_trigger", e?.code); } }
     if (S.guest && S.db) { try { await S.db.doc("app/guestPing").set({ at: nowISO(), why: String(why).slice(0, 300), by: S.me }); } catch {} }
     return false;
@@ -411,6 +413,8 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     } catch (e) { toast(e?.code === "declined" ? "Đã hủy tải" : "Chưa tải được file"); }
     btn.disabled = false; btn.innerHTML = old;
   }
+  // Bản nháp đoàn phim gửi kèm khi chưa có phim xong
+  const draftOf = v => v && !v.video && (v.status === "dang-lam" || v.status === "dang-sua") ? ((v.downloads || []).find(x => x?.asset)?.asset || "") : "";
   function videoCard(v, big) {
     const st = STATUS[v.status] || ["", "p-mute"];
     const stepIdx = stepOf(v);
@@ -427,6 +431,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
           ${needCost(v) ? `<button class="btn ok sm" data-approvecost="${esc(v.id)}">Duyệt chi phí ${esc(usd(v.estimate.usd))}</button>` : ""}
           ${v.status === "cho-duyet" && v.video ? `<a class="btn dark sm" href="#review" data-sel="${esc(v.id)}">Xem và duyệt</a>` : ""}
           ${v.video && v.status !== "cho-duyet" ? `<button class="btn dark sm" data-watch="${esc(v.id)}">▶ Xem video${v.round > 1 ? " · vòng " + esc(v.round) : ""}</button>` : ""}
+          ${draftOf(v) ? `<button class="btn dark sm" data-watch="${esc(v.id)}">▶ Xem bản nháp</button>` : ""}
           ${v.status === "da-duyet" ? `<a class="btn sm" href="#post" data-sel="${esc(v.id)}">Mở bộ đăng bài</a>` : ""}
           ${S.db && !S.guest ? `<button class="del" data-del="${esc(v.id)}">Xóa video</button>` : ""}
         </div>
@@ -468,9 +473,10 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 
   // Câu hỏi làm rõ: đoàn phim ghi requests/<id> {status: "can-hoi", understanding, questions: [{q, options?}]}
   function askCard(r) {
-    const a = S.answers[r.id] || (S.answers[r.id] = {}), qs = r.questions || [];
+    const a = S.answers[r.id] || (S.answers[r.id] = {}), qs = r.questions || [], pv = S.videos.find(v => v.request === r.id && (v.thumb || v.video || draftOf(v)));
     return `<form class="card ask col" style="gap:12px" data-askf="${esc(r.id)}"><div class="row between"><b>${esc(r.topic)}</b><span class="pill p-wait">Cần trả lời</span></div>
       ${r.understanding ? `<div class="col" style="gap:2px"><span class="small" style="font-weight:700">Đoàn phim hiểu yêu cầu là:</span><span style="font-size:13.5px">${esc(r.understanding)}</span></div>` : ""}
+      ${pv ? `<div class="col" style="gap:8px">${pv.thumb ? `<img src="${blob(pv.thumb)}" alt="Ảnh xem trước ${esc(pv.title)}" style="width:100%;max-height:420px;object-fit:contain;border-radius:10px;background:var(--soft)">` : ""}${pv.video || draftOf(pv) ? `<button type="button" class="btn dark sm" data-watch="${esc(pv.id)}">▶ ${pv.video ? "Xem video" : "Xem bản nháp"}</button>` : ""}</div>` : ""}
       ${qs.map((q, i) => `<div class="col" style="gap:6px"><span style="font-size:14px;font-weight:600">${i + 1}. ${esc(q.q)}</span>
         ${q.options?.length ? `<div class="chips sm">${q.options.map(o => `<button type="button" class="chip" data-ansopt="${esc(r.id)}|${i}" data-val="${esc(o)}" aria-pressed="${a[i] === o}">${esc(o)}</button>`).join("")}</div>` : ""}
         <input type="text" data-ans="${esc(r.id)}|${i}" value="${esc(a[i] || "")}" placeholder="${q.options?.length ? "Hoặc gõ câu trả lời khác" : "Câu trả lời của bạn"}" aria-label="Trả lời câu ${i + 1}"></div>`).join("")}
@@ -1308,7 +1314,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
   function watchVideo(v) {
     const sh = $("#sheet");
     sh.innerHTML = `<div class="box" role="dialog" aria-modal="true" aria-labelledby="wt" style="align-items:center"><div class="row between" style="width:100%"><b id="wt" style="font-size:17px">${esc(v.title)}</b><button class="btn sm" id="wclose">Đóng</button></div>
-      <video src="${blob(v.video)}" controls autoplay playsinline ${v.thumb ? `poster="${blob(v.thumb)}"` : ""} style="width:auto;max-width:100%;height:min(68vh,620px);aspect-ratio:${v.aspect === "16:9" ? "16/9" : "9/16"}"></video>
+      <video src="${blob(v.video || draftOf(v))}" controls autoplay playsinline ${v.thumb && v.video ? `poster="${blob(v.thumb)}"` : ""} style="width:auto;max-width:100%;height:min(68vh,620px);aspect-ratio:${v.aspect === "16:9" ? "16/9" : "9/16"}"></video>
       <span class="small">${esc(styleName(v.style))}${v.duration ? " · " + esc(String(v.duration).replace(".", ",")) + " giây" : ""}${v.round ? " · vòng " + esc(v.round) : ""} · ${esc((STATUS[v.status] || [""])[0])}${v.archived ? " · đã lưu trữ" : ""}</span>
       <div class="row" style="flex-wrap:wrap;justify-content:center;gap:6px">
         ${v.status === "cho-duyet" ? `<a class="btn sm dark" href="#review" id="wrev">Xem và duyệt</a>` : ""}
@@ -1357,7 +1363,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 
   function bind(r) {
     document.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { const v = S.videos.find(x => x.id === b.dataset.del); if (v) askDelete(v); });
-    document.querySelectorAll("[data-watch]").forEach(b => b.onclick = () => { const v = S.videos.find(x => x.id === b.dataset.watch); if (v?.video) watchVideo(v); });
+    document.querySelectorAll("[data-watch]").forEach(b => b.onclick = () => { const v = S.videos.find(x => x.id === b.dataset.watch); if (v?.video || draftOf(v)) watchVideo(v); });
     document.querySelectorAll("[data-sel]").forEach(a => a.addEventListener("click", () => { S.sel = a.dataset.sel; }));
     document.querySelectorAll("[data-scriptok]").forEach(b => b.onclick = async () => { const v = S.videos.find(x => x.id === b.dataset.scriptok); if (!v || !S.db) return;
       b.disabled = true;
@@ -1637,7 +1643,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     if (!db) { S.ready = true; render(); return; }
     S.db = db;
     const live = (ref, fn) => ref.onSnapshot(fn, () => { S.ready = true; refresh(); });
-    live(db.collection("videos").orderBy("updatedAt", "desc"), snap => { S.allVideos = snap.docs.filter(d => !/\.log$/.test(d.id)).map(d => ({ id: d.id, ...d.data() })); /* bỏ các doc nhật ký cũ <slug>.log */ S.videos = mine(S.allVideos); S.ready = true; refresh(); });
+    live(db.collection("videos").orderBy("updatedAt", "desc"), snap => { S.allVideos = snap.docs.filter(d => !/\.log$/.test(d.id)).map(d => { const x = d.data(); return { id: d.id, ...x, request: x.request || x.requestId || "" }; }); /* đoàn phim có lúc ghi requestId thay cho request: nhận cả hai */ /* bỏ các doc nhật ký cũ <slug>.log */ S.videos = mine(S.allVideos); S.ready = true; refresh(); });
     live(db.collection("requests").orderBy("createdAt", "desc").limit(50), snap => { S.allRequests = snap.docs.map(d => ({ id: d.id, ...d.data() })); S.requests = mine(S.allRequests); refresh(); });
     live(db.doc("app/guest"), d => { S.guestDoc = d.exists ? d.data() : null; refresh(); });
     if (!S.guest) live(db.doc("app/guestPing"), d => { if (d.exists) wakeForGuests(d.data()); });
