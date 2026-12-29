@@ -37,3 +37,24 @@
 - 1080×1920, 30 fps, 78,5 s; không khung đen; đỉnh âm -1,0 dB; do_khung_trong: trống trung vị 47%, không có gì bất thường.
 
 Cách soát: 36 khung trích từ final.mp4 và 3 tờ q0–q2, không xem liền từng khung; âm thanh chỉ đo, không nghe.
+
+# Vòng 2 (bản 78,96 giây)
+**8,1/10 (13/16). Đủ ngưỡng điểm, nhưng CẦN SỬA 2 chỗ nhỏ trước khi gửi.**
+Vật chính 2, bố cục 2 (tăng từ 1), góc nhìn 2, nền 2, nét 1, đúng mẫu 2, chữ 1, lỗi nhìn thấy 1.
+
+Lỗi vòng 1: đã hết 1, 2, 3, 4, 5, 6, 7, 8, 9. Lỗi 10: phiến ngang đã cách tiêu đề, dòng ghi hai ảnh vẫn chồng lúc chuyển mờ (48,7 s). Lỗi 11: đổi thành chỗ cắt khác (mục 2 dưới). Lỗi 12: đã hết ở West Woods và cảnh 17; không trích lại cảnh 1 và 8.
+
+## Phải sửa
+1. Khoảng 67,4–67,8 s (lỗi mới): viên đá chạy đè lên chữ "DOGGER BANK", nhãn che đầu đường chấm. Đặt nhãn bên phải ghim (`'r'`) ở cảnh 16 và 17.
+2. 10,1–13,4 s (lỗi mới): phụ đề cắt "được dựng khoảng / năm hai nghìn năm trăm..."; dòng sau chữ nhỏ hẳn. Trả lại cách ngắt cũ: "Những cột đá lớn được dựng / khoảng năm hai nghìn năm trăm / trước Công nguyên."
+
+## Nên sửa
+3. 39,8–42,5 s: 4 người kéo, cảnh trước nói 10 người. Vẽ đủ 10 hoặc ghi "hình giản lược".
+4. Quanh 23,6 s: ô dưới tối đen trước khi ảnh West Woods hiện (có từ bản trước, vòng 1 bỏ sót). Cho hai ô hiện cùng lúc.
+5. 48,7 s: hai dòng ghi ảnh chồng nhau lúc chuyển mờ. Cắt thẳng hoặc tắt dòng cũ trước.
+
+hold.py: 7 số đều từ 1,64 s. Không khung đen toàn hình. Soát 24 khung và q2; không nghe tiếng, không soát lại độ khớp phụ đề với giọng sau khi phim dài thêm.
+
+## Sau vòng 2 (Nhà sản xuất sửa và tự soát khung)
+- Đã sửa cả 5 mục: nhãn Dogger Bank dời sang phải, viên đá và đường chấm không còn bị che; phụ đề cảnh 4 trả về 3 dòng; cảnh 11 đủ 10 người; hai ô West Woods hiện cùng lúc; đổi ảnh trong cảnh là cắt thẳng nên dòng ghi ảnh không chồng.
+- Phụ đề hiện sớm hơn từ đầu tối đa 0,55 giây (ở chỗ nghỉ giữa câu). Máy nghe lại phim cuối đủ 19 câu. Chưa có vòng chấm độc lập thứ ba.

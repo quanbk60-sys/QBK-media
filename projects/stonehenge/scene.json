@@ -61,15 +61,18 @@
    },
    {
     "start": 10.08,
-    "text": "Những cột đá lớn được dựng khoảng",
-    "end": 11.92,
-    "size": 51
+    "text": "Những cột đá lớn được dựng",
+    "end": 11.72
    },
    {
-    "start": 11.92,
-    "text": "năm hai nghìn năm trăm trước Công nguyên.",
-    "end": 13.38,
-    "size": 42
+    "start": 11.72,
+    "text": "khoảng năm hai nghìn năm trăm",
+    "end": 12.88
+   },
+   {
+    "start": 12.88,
+    "text": "trước Công nguyên.",
+    "end": 13.38
    },
    {
     "start": 13.38,
@@ -349,7 +352,8 @@
      "kenburns": 1.0,
      "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
      "from": 1.45,
-     "enter": "fade"
+     "enter": "none",
+     "stagger": 0
     },
     {
      "type": "sketch",
@@ -744,7 +748,8 @@
       }
      ],
      "from": 1.89,
-     "enter": "fade"
+     "enter": "none",
+     "stagger": 0
     },
     {
      "type": "sketch",
@@ -872,7 +877,8 @@
      "kenburns": 1.08,
      "credit": "Carn Menyn, đồi Preseli · ceridwen · CC BY-SA 2.0",
      "from": 1.96,
-     "enter": "fade"
+     "enter": "none",
+     "stagger": 0
     },
     {
      "type": "chip",
@@ -893,7 +899,8 @@
      "kenburns": 1.0,
      "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
      "from": 3.21,
-     "enter": "fade"
+     "enter": "none",
+     "stagger": 0
     },
     {
      "type": "sketch",
@@ -1278,7 +1285,8 @@
      "kenburns": 1.1,
      "credit": "Chốt mộng trên khối 56 · TobyEditor · CC BY 4.0",
      "from": 1.56,
-     "enter": "fade"
+     "enter": "none",
+     "stagger": 0
     },
     {
      "type": "chip",

@@ -2,7 +2,7 @@ NASH = 'Nash và cộng sự · Science Advances 2020'; EH = 'English Heritage';
 MAP = lambda key, frm=None, to=None: {'type': 'panel', 'path': f'sat/{key}.jpg', 'focus': [0.5, 0.5], 'kenburns': 1.0, 'credit': ESRI, **({'from': frm, 'enter': 'fade'} if frm else {})}
 ROUTE = lambda m, legs, pins, frm=0, **kw: {'type': 'sketch', 'name': 'route', 'map': m, 'legs': legs, 'pins': pins, 'from': round(frm, 2), **kw}
 NOTE = TAG('Đường minh họa', 0.2, 'dark')
-def late(e, frm): return {**e, 'from': round(frm, 2), 'enter': 'fade'}
+def late(e, frm): return {**e, 'from': round(frm, 2), 'enter': 'none', 'stagger': 0}
 t5 = T(7, 'khớp'); t8 = T(8, 'đến từ'); t13 = T(13, 'rồi ghép')
 shots = [
  [photo('north', (0.5, 0.5), 1.1), LABEL('HƠN 4.000 NĂM TRƯỚC', 880, 0.15, 54, **GOLD), late(MAP('uk'), 1.45),
