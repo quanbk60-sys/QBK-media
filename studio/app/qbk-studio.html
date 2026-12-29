@@ -210,12 +210,14 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
   const STATUS = {
     "dang-lam": ["Đang làm","p-work"], "cho-duyet": ["Chờ duyệt","p-wait"], "dang-sua": ["Đang sửa","p-work"],
     "da-duyet": ["Đã duyệt · chờ đăng","p-ok"], "da-dang": ["Đã đăng","p-navy"], "tam-dung": ["Tạm dừng","p-mute"]};
-  const TRIGGER = "trig_01S2GWJmEdKSxZesBjXC3gFB"; // tác vụ "Đoàn phim QBK: nhận việc từ app"
+  // Tác vụ mới (29/12/2026) gọi phiên điều phối có gắn repo; phiên này mở một phiên làm phim mới cho mỗi lần gọi và ghi app/crewSession {id, at}.
+  // Gọi không được thì dùng tác vụ cũ (không có repo, mã phim chỉ lưu trong kho app).
+  const TRIGGER = "trig_012vVwpxZtpdNufgBprwLics", TRIGGER_OLD = "trig_01S2GWJmEdKSxZesBjXC3gFB";
   // Góp ý 25/12/2026: câu hỏi của đoàn phim bị thừa, phiếu hỏi không có ảnh. Lượt gọi nào cũng kèm luật này.
   const ASK_RULE = " Luật hỏi lại (từ 25/12/2026): chỉ hỏi khi thiếu thứ mà chỉ người dùng có, tối đa 1 câu. Chuyện kỹ thuật, nguồn, câu chữ thì tự chọn cách tốt nhất rồi làm. Câu yếu nguồn thì tự bỏ hoặc viết lại cho chắc. Hai chỗ luôn phải dừng cho người dùng quyết (từ 29/12/2026): (1) 3 hình mẫu trước khi dựng, ghi vào requests.samples từng ảnh một; (2) đã sửa đủ 2 vòng mà hình vẫn dưới 8 điểm, khi đó tải bản nháp vào videos.downloads và ảnh dọc 9:16 của một cảnh vào videos.thumb. Không dùng tấm ghép nhiều khung. Tạo video phải ghi videos.request = id phiếu.";
   async function fireCrew(why) {
-    if (S.mcp) { try { await S.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: TRIGGER, text: why + ASK_RULE }); return true; }
-      catch (e) { console.warn("fire_trigger", e?.code); } }
+    if (S.mcp) for (const id of [TRIGGER, TRIGGER_OLD]) { try { await S.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: id, text: why + ASK_RULE }); return true; }
+      catch (e) { console.warn("fire_trigger", e?.code); if (e?.code !== "tool_error") break; } }
     if (S.guest && S.db) { try { await S.db.doc("app/guestPing").set({ at: nowISO(), why: String(why).slice(0, 300), by: S.me }); } catch {} }
     return false;
   }
@@ -1618,7 +1620,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     if (!S.mcp || S.runOff || document.hidden) return;
     try {
       const t = (await S.mcp.callTool("Claude Code Remote", "get_trigger", { trigger_id: TRIGGER }, { cache: false }))?.payload;
-      const lr = (t?.trigger || t)?.last_run;
+      const lr0 = (t?.trigger || t)?.last_run, cs = S.crewSess, lr = cs?.id ? { session_id: cs.id, fired_at: cs.at } : lr0;
       if (lr?.session_id && !S.noSession) {
         try { const p = (await S.mcp.callTool("Claude Code Remote", "get_session", { session_id: lr.session_id }, { cache: false }))?.payload;
           S.run = { session: p?.ccr || p?.session || p, firedAt: lr.fired_at };
@@ -1662,6 +1664,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     live(db.collection("characters").orderBy("updatedAt", "desc"), snap => { S.allChars = snap.docs.map(d => ({ id: d.id, ...d.data() })); refresh(); });
     live(db.collection("projects").orderBy("updatedAt", "desc"), snap => { S.allProjects = snap.docs.map(d => ({ id: d.id, ...d.data() })); refresh(); });
     live(db.collection("styleRequests").orderBy("createdAt", "desc").limit(20), snap => { S.styleReqs = snap.docs.map(d => ({ id: d.id, ...d.data() })); refresh(); });
+    live(db.doc("app/crewSession"), d => { S.crewSess = d.exists ? d.data() : null; pollRun(); });
     live(db.doc("app/run"), d => { S.runDoc = d.exists ? d.data() : null; refreshLive(); });
     live(db.doc("app/stats"), d => { S.stats = d.exists ? d.data() : null; refresh(); });
     if (S.assets && !S.guest) S.assets.list().then(r => { K.usage = r.usage || null; refresh(); }).catch(() => {});
