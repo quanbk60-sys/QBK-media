@@ -1,0 +1,16 @@
+out/
+qa/v*/
+qa/a/
+qa/b/
+qa/c/
+qa/m*.jpg
+audio/soat/
+audio/cau/
+audio/cut/
+audio/mix.wav
+audio/thu/*
+!audio/thu/ke_Aoede_p5.wav
+!audio/thu/be_Autonoe_q1.wav
+!audio/thu/me_Gacrux_q1.wav
+!audio/thu/cuoi_c.wav
+__pycache__/

@@ -1,0 +1,9 @@
+// node render.mjs still OUT t1 t2 ... | node render.mjs seg OUT.mp4 f0 f1 [w]
+import {createRequire} from 'module'; import {readFileSync,writeFileSync,mkdirSync} from 'fs'; import {spawn} from 'child_process'; import {dirname} from 'path'; import {fileURLToPath} from 'url';
+const D=dirname(fileURLToPath(import.meta.url)),{createCanvas,GlobalFonts}=createRequire(D+'/../../../studio/engine/package.json')('@napi-rs/canvas');GlobalFonts.registerFromPath(D+'/fonts/BVN.ttf','BVN');
+const tl=JSON.parse(readFileSync(D+'/timeline.json')),S=await import('./scenes.js');S.marks(tl);S.init(createCanvas,tl);const [m,out,...a]=process.argv.slice(2);
+if(m==='marks'){console.log(JSON.stringify(S.S));process.exit()}
+if(m==="bia"){const c=createCanvas(1080,1920);process.env.NOSUB=1;S.draw(c.getContext("2d"),+a[0]);writeFileSync(out,c.toBuffer("image/jpeg",92));process.exit()}
+if(m==="still"){mkdirSync(out,{recursive:true});for(const s of a){const c=createCanvas(1080,1920),t0=Date.now();S.draw(c.getContext('2d'),+s);writeFileSync(`${out}/${(+s).toFixed(2).padStart(6,'0')}.jpg`,c.toBuffer('image/jpeg',90));if(process.env.V)console.log(s,Date.now()-t0,'ms')}process.exit()}
+const [f0,f1]=a.map(Number),w=+(a[2]||1080),h=w*16/9,ff=spawn('ffmpeg',['-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1080x1920','-r','30','-i','-','-vf',(w<1080?`scale=${w}:${h},`:'')+'noise=alls=3:allf=t,format=yuv420p','-c:v','libx264','-preset',w<1080?'veryfast':'medium','-crf',w<1080?'26':'15','-threads','2',out],{stdio:['pipe','inherit','inherit']});
+const c=createCanvas(1080,1920),g=c.getContext('2d');for(let f=f0;f<f1;f++){S.draw(g,f/30);if(!ff.stdin.write(Buffer.from(c.data())))await new Promise(r=>ff.stdin.once('drain',r));if((f-f0)%60===0)console.log(f)}ff.stdin.end();await new Promise(r=>ff.on('close',r));console.log('XONG',f0,f1);

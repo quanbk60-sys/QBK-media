@@ -169,6 +169,9 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 .crow input[type=color]{width:52px;height:40px;border:2px solid var(--ink);border-radius:10px;padding:2px;background:var(--card);cursor:pointer}
 .sw{width:34px;height:34px;border-radius:50%;border:2px solid var(--line);cursor:pointer;flex-shrink:0}
 .sw[aria-pressed="true"]{border:3px solid var(--ink)}
+.smps{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.smps figure{margin:0;flex:0 0 auto;max-width:86%;scroll-snap-align:center;display:flex;flex-direction:column;gap:4px}
+.smps img{display:block;height:min(420px,60vh);max-width:100%;min-width:120px;object-fit:contain;border-radius:10px;background:var(--soft)}
 .cast{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
 .chr{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:88px;min-height:64px;padding:8px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:12.5px var(--body);cursor:pointer;flex-shrink:0}
 .chr[aria-pressed="true"]{border:2.5px solid var(--red);font-weight:700}
@@ -209,7 +212,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     "da-duyet": ["Đã duyệt · chờ đăng","p-ok"], "da-dang": ["Đã đăng","p-navy"], "tam-dung": ["Tạm dừng","p-mute"]};
   const TRIGGER = "trig_01S2GWJmEdKSxZesBjXC3gFB"; // tác vụ "Đoàn phim QBK: nhận việc từ app"
   // Góp ý 25/12/2026: câu hỏi của đoàn phim bị thừa, phiếu hỏi không có ảnh. Lượt gọi nào cũng kèm luật này.
-  const ASK_RULE = " Luật hỏi lại (từ 25/12/2026): chỉ hỏi khi thiếu thứ mà chỉ người dùng có, tối đa 1 câu. Chuyện kỹ thuật, nguồn, câu chữ thì tự chọn cách tốt nhất rồi làm. Câu yếu nguồn thì tự bỏ hoặc viết lại cho chắc. Hình chưa đạt điểm mà còn sửa được thì tự sửa tiếp, không hỏi. Khi hỏi phải tải bản nháp vào videos.downloads và ảnh dọc 9:16 của một cảnh vào videos.thumb, không dùng tấm ghép nhiều khung.";
+  const ASK_RULE = " Luật hỏi lại (từ 25/12/2026): chỉ hỏi khi thiếu thứ mà chỉ người dùng có, tối đa 1 câu. Chuyện kỹ thuật, nguồn, câu chữ thì tự chọn cách tốt nhất rồi làm. Câu yếu nguồn thì tự bỏ hoặc viết lại cho chắc. Hai chỗ luôn phải dừng cho người dùng quyết (từ 29/12/2026): (1) 3 hình mẫu trước khi dựng, ghi vào requests.samples từng ảnh một; (2) đã sửa đủ 2 vòng mà hình vẫn dưới 8 điểm, khi đó tải bản nháp vào videos.downloads và ảnh dọc 9:16 của một cảnh vào videos.thumb. Không dùng tấm ghép nhiều khung. Tạo video phải ghi videos.request = id phiếu.";
   async function fireCrew(why) {
     if (S.mcp) { try { await S.mcp.callTool("Claude Code Remote", "fire_trigger", { trigger_id: TRIGGER, text: why + ASK_RULE }); return true; }
       catch (e) { console.warn("fire_trigger", e?.code); } }
@@ -330,7 +333,9 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
   const minsSince = iso => { const t = Date.parse(iso || ""); return isNaN(t) ? null : (Date.now() - t) / 6e4; };
   const hhmm = d => d.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
   const dur = m => { m = Math.max(1, Math.round(m)); return m < 60 ? m + " phút" : Math.floor(m / 60) + " giờ" + (m % 60 ? " " + (m % 60) + " phút" : ""); };
-  const waitingUser = v => scriptWaiting(v) || animWaiting(v) || needCost(v);
+  // Phiếu của video đang chờ người dùng chọn 3 hình mẫu / trả lời ("can-hoi"), hoặc đã trả lời, chờ đoàn phim nhận ("tra-loi"): không báo "đã dừng"
+  const askOf = v => { const q = v.request && S.requests.find(x => x.id === v.request); return q && (q.status === "can-hoi" || q.status === "tra-loi") ? q.status : ""; };
+  const waitingUser = v => scriptWaiting(v) || animWaiting(v) || needCost(v) || !!askOf(v);
   function etaInfo(v) {
     if (!(v.status === "dang-lam" || v.status === "dang-sua")) return null;
     if (waitingUser(v)) return { wait: true };
@@ -387,7 +392,7 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
     const e = etaInfo(v); if (!e) return "";
     const err = v.error && (v.error.msg || v.error.message);
     if (err) return `<span class="small" style="color:var(--red-ink)"><b>Dừng ở bước ${esc(v.error.step || v.stage || "?")}${tms(v.error.at) ? " lúc " + hhmm(new Date(tms(v.error.at))) : ""}:</b> ${esc(err)}</span>${reviveBtn(v, "Làm lại bước này")}`;
-    if (e.wait) return `<span class="small">Đang chờ bạn duyệt. Đồng hồ chạy lại khi bạn bấm duyệt.</span>`;
+    if (e.wait) return `<span class="small">${askOf(v) === "can-hoi" ? "Đang chờ bạn trả lời ở mục \"Đoàn phim cần bạn trả lời\"." : askOf(v) === "tra-loi" ? "Bạn đã trả lời, chờ đoàn phim làm tiếp." : "Đang chờ bạn duyệt. Đồng hồ chạy lại khi bạn bấm duyệt."}</span>`;
     const upd = `cập nhật ${e.quiet < 1 ? "vừa xong" : dur(e.quiet) + " trước"}`;
     if (e.revivedRecently) return `<span class="small" style="color:var(--gold)">Đã gọi lại đoàn phim lúc ${hhmm(new Date(Date.parse(v.reviveAt)))}, chờ họ nhận việc (1–3 phút).</span>`;
     const ll = lastLog(v);
@@ -471,12 +476,15 @@ details.kg[open]>summary{border-bottom:1px solid var(--soft)}
 `;
   };
 
-  // Câu hỏi làm rõ: đoàn phim ghi requests/<id> {status: "can-hoi", understanding, questions: [{q, options?}]}
+  // Câu hỏi làm rõ: đoàn phim ghi requests/<id> {status: "can-hoi", understanding, questions: [{q, options?}], samples?: [{asset, label}]}
+  // samples = 3 hình mẫu gửi trước khi dựng (29/12/2026)
   function askCard(r) {
     const a = S.answers[r.id] || (S.answers[r.id] = {}), qs = r.questions || [], pv = S.videos.find(v => v.request === r.id && (v.thumb || v.video || draftOf(v)));
+    const sm = (Array.isArray(r.samples) ? r.samples : []).map(x => typeof x === "string" ? { asset: x } : x).filter(x => x && x.asset);
     return `<form class="card ask col" style="gap:12px" data-askf="${esc(r.id)}"><div class="row between"><b>${esc(r.topic)}</b><span class="pill p-wait">Cần trả lời</span></div>
-      ${r.understanding ? `<div class="col" style="gap:2px"><span class="small" style="font-weight:700">Đoàn phim hiểu yêu cầu là:</span><span style="font-size:13.5px">${esc(r.understanding)}</span></div>` : ""}
-      ${pv ? `<div class="col" style="gap:8px">${pv.thumb ? `<img src="${blob(pv.thumb)}" alt="Ảnh xem trước ${esc(pv.title)}" style="width:100%;max-height:420px;object-fit:contain;border-radius:10px;background:var(--soft)">` : ""}${pv.video || draftOf(pv) ? `<button type="button" class="btn dark sm" data-watch="${esc(pv.id)}">▶ ${pv.video ? "Xem video" : "Xem bản nháp"}</button>` : ""}</div>` : ""}
+      ${r.understanding ? `<div class="col" style="gap:2px"><span class="small" style="font-weight:700">${sm.length ? "Đoàn phim tự chấm:" : "Đoàn phim hiểu yêu cầu là:"}</span><span style="font-size:13.5px">${esc(r.understanding)}</span></div>` : ""}
+      ${sm.length ? `<div class="col" style="gap:6px"><span class="small" style="font-weight:700">${sm.length} hình mẫu${sm.length > 1 ? " (vuốt ngang để xem)" : ""}</span><div class="smps" tabindex="0" role="group" aria-label="Hình mẫu">${sm.map((x, i) => `<figure><img src="${blob(x.asset)}" alt="Hình mẫu ${i + 1}${x.label ? ": " + esc(x.label) : ""}"><figcaption class="small">Hình ${i + 1}${x.label ? " · " + esc(x.label) : ""}</figcaption></figure>`).join("")}</div></div>` : ""}
+      ${pv && (!sm.length || pv.video || draftOf(pv)) ? `<div class="col" style="gap:8px">${pv.thumb && !sm.length ? `<img src="${blob(pv.thumb)}" alt="Ảnh xem trước ${esc(pv.title)}" style="width:100%;max-height:420px;object-fit:contain;border-radius:10px;background:var(--soft)">` : ""}${pv.video || draftOf(pv) ? `<button type="button" class="btn dark sm" data-watch="${esc(pv.id)}">▶ ${pv.video ? "Xem video" : "Xem bản nháp"}</button>` : ""}</div>` : ""}
       ${qs.map((q, i) => `<div class="col" style="gap:6px"><span style="font-size:14px;font-weight:600">${i + 1}. ${esc(q.q)}</span>
         ${q.options?.length ? `<div class="chips sm">${q.options.map(o => `<button type="button" class="chip" data-ansopt="${esc(r.id)}|${i}" data-val="${esc(o)}" aria-pressed="${a[i] === o}">${esc(o)}</button>`).join("")}</div>` : ""}
         <input type="text" data-ans="${esc(r.id)}|${i}" value="${esc(a[i] || "")}" placeholder="${q.options?.length ? "Hoặc gõ câu trả lời khác" : "Câu trả lời của bạn"}" aria-label="Trả lời câu ${i + 1}"></div>`).join("")}

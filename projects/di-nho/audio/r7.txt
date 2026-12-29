@@ -1,0 +1,13 @@
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerMinutePerProjectPerModel', b'', b''), (b'', b'10', b''), (b'', b'', b'2s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51049s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51049s')]"
+be:Autonoe:q2 22.3 8/10 2a(2.34) 3b(2.31) 5e(1.71) 5f(2.15) 5h(2.64)✗[Mà dưới đó mình vẫn lớn / Mà dưới đó mình vẫn lớn] 6b(1.49) 6c(1.59)✗[mình với một đứa bạn cùng lớp / mình với một đứa bạn cùng lớp] 6d(0.88) 6e(0.81) 7e(2.48)
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerMinutePerProjectPerModel', b'', b''), (b'', b'10', b''), (b'', b'', b'23s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51023s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'50983s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'50983s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'50929s')]"

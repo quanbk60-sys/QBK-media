@@ -67,7 +67,7 @@ Kết luận **ĐẠT** hoặc **TRẢ LẠI**. Mỗi lỗi ghi: giây, khung, n
 - Vòng 1 chưa đạt thì **không được tô màu**. Vòng 2 chưa đạt thì **không được render cả phim**.
 - Tối đa 2 lần trả lại cho một cảnh. Vẫn chưa đạt thì đổi cách: cắt ngắn trận, đổi góc máy, hoặc chuyển đòn đó sang khung vẽ. Không ngồi gỡ mãi một chỗ.
 - Còn vướng thì báo Nhà sản xuất hỏi người dùng qua app, kèm clip thử ngắn. Không ghi "đạt" mà giấu chỗ yếu.
-- Phim có trận đánh dài hơn 5 giây: gửi người dùng **bản thử dưới 15 giây** trước, được duyệt mới dựng cả trận.
+- Phim có trận đánh dài hơn 5 giây: làm **bản thử dưới 15 giây**, gửi **cùng lượt với 3 hình mẫu** (tải lên `videos/<slug>.downloads`), được duyệt mới dựng cả trận.
 
 ## Công cụ
 - Có thư mục `studio/fight/` thì dùng bộ dựng hai người ở đó. Không có thì dựng bằng engine của phong cách đang làm, vẫn theo bảng đòn.

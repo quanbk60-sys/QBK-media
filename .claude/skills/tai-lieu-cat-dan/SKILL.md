@@ -10,7 +10,7 @@ Chuyển từ bộ prompt "Crime Documentary Paper Engine v1.0" (người dùng 
 | Bản gốc | QBK |
 |---|---|
 | Ảnh AI 16:9 cho từng nhịp, rồi AI tạo video | Engine vẽ bằng code, khung **9:16**, style `"cat-dan"` (`studio/engine/lib/collage.mjs`). Ảnh thật lấy từ Wikimedia Commons (`studio/tools/commons.py`), engine tự in halftone và cắt viền |
-| ElevenLabs | Gemini TTS (`long-tieng`), giọng trầm, đều, kiểu đọc tài liệu |
+| ElevenLabs | Gemini TTS (`am-thanh`), giọng trầm, đều, kiểu đọc tài liệu |
 | Hỏi người dùng từng bước (state 0–9) | Đoàn phim làm trọn video rồi gửi duyệt (quy trình v2 trong `lam-video`) |
 | Tiếng Anh, 2,5 từ/giây | Tiếng Việt, khoảng 3,0–3,3 âm tiết/giây ở tốc độ gốc |
 
@@ -70,10 +70,10 @@ Gợi ý từ bảng "Vox visual styles": dữ liệu đi với 3–4 (mixed-med
 
 Định dạng chi tiết các phần tử: `studio/engine/SCENE_FORMAT.md`, mục "Phong cách cắt dán". Phim mẫu: `projects/_demo-cat-dan/scene.json`.
 
-## 4. Giọng đọc (`long-tieng`)
+## 4. Giọng đọc (`am-thanh`)
 Giọng nam trầm vừa, đều, hơi nghiêm, ít lên xuống cảm xúc, như người dẫn phim tài liệu. Câu mở lạnh là đoạn quan trọng nhất: nghe lại kỹ, thu lại nếu đọc vội. Tempo mặc định 1,2 của QBK có thể giảm còn 1,1 nếu thấy mất vẻ điềm tĩnh (ghi vào `notes.md`). Âm thanh: chỉ tiếng giấy tự động của engine và tiếng phòng nhẹ; nhạc nền nếu có thì rất nhỏ (gain ≤ 0,05).
 
-## 5. Ảnh bìa (`phat-hanh`)
+## 5. Ảnh bìa (`bien-kich`)
 Cùng thế giới giấy báo nhưng **to và gắt hơn**, đọc được khi chỉ rộng 200 px. Dựng một scene 1 shot rồi render 1 khung, hoặc dùng `--from/--to` trên phim:
 - Một `cutout` chủ thể lớn, tương phản mạnh (`contrast` 1,6), `offset: "red"`, dải đen che mắt nếu là người vô danh.
 - Tối đa **2 khối chữ, mỗi khối tối đa 3 chữ**, viết hoa cô đặc khổng lồ (`headline` với `bg: "red"` hoặc `"yellow"`, và một `stampbox`). Chữ lấy từ hook: "MẤT TÍCH", "LỘ DIỆN", "TÌM THẤY", năm, số tiền.

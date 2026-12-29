@@ -2,6 +2,13 @@
 
 Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất thêm bài học mới sau mỗi vòng góp ý của người dùng. Mỗi dòng là một quy tắc ngắn, ghi kèm nguồn.
 
+## Đoàn phim v4 (người dùng chốt 29/12/2026, thay mọi dòng cũ nói khác)
+- **Chọn phong cách theo tư liệu có thật.** Ảnh thật có giấy phép và bóng đen đạt trên 8 điểm; nhân vật vẽ bằng code thấy rõ mặt và cảnh 3D dựng thay băng hình thật chỉ 6,9. Không có băng hình trận đấu thì đừng làm `telestrator`.
+- **Gửi 3 hình mẫu trước khi dựng**, từng hình một, kèm điểm thật và chỗ yếu.
+- **Chấm tối đa 2 vòng mỗi chặng.** "Trong mắt mẹ" sửa nhiều vòng mà điểm không lên theo ý người dùng. Dưới 8 thì dừng hỏi.
+- **Ghi `videos/<slug>.request` = id phiếu.** Phim Chelsea - Coventry ghi nhầm thành `requestId` nên app báo "bị kẹt" dù đã làm xong.
+- **Mã phim phải nằm trên GitHub.** 7 phim làm cuối tháng 12 từng chỉ nằm trong kho app vì phiên không push được, đã gom lại ngày 29/12.
+
 ## Giọng đọc
 - Giọng Gemini Bodi ở tốc độ gốc **quá chậm**. Mặc định tăng tốc **1,2 lần** bằng `studio/tools/retime.py` (giữ cao độ). *(Rùa và Thỏ, góp ý của người dùng)*
 
@@ -54,10 +61,10 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Học từ mẫu 3D thực tế thì dựng bằng `studio/engine3d/`, không thay bằng nét vẽ trên giấy. Video làm đá bản nét vẽ đã bị người dùng chê "khác hoàn toàn mẫu".
 
 ## Vận hành
-- **Chi phí (người dùng, 11/11/2026):** chạy Claude (phiên chat, đoàn phim do app gọi) chỉ tốn **hạn mức gói** của người dùng, không phải phí; không báo nó như tiền, không đề xuất thêm "chi phí lượt chạy" vào app. **Phí thật** chỉ là dịch vụ ngoài (ảnh Gemini `genimage.py`, video Omni `genvideo.py`…) và luôn đi qua agent `du-toan` + cổng duyệt dự toán. Việc thử nghiệm làm ngay trong phiên chat, không kích hoạt tác vụ app chỉ để thử.
+- **Chi phí (người dùng, 11/11/2026):** chạy Claude (phiên chat, đoàn phim do app gọi) chỉ tốn **hạn mức gói** của người dùng, không phải phí; không báo nó như tiền, không đề xuất thêm "chi phí lượt chạy" vào app. **Phí thật** chỉ là dịch vụ ngoài (ảnh Gemini `genimage.py`, video Omni `genvideo.py`…); phải hỏi người dùng trước + cổng duyệt dự toán. Việc thử nghiệm làm ngay trong phiên chat, không kích hoạt tác vụ app chỉ để thử.
 - **Một nhánh duy nhất: `ccr-b2d008cc-9o1m5h`** (10/11/2026). Trước đó mỗi phiên làm một nhánh riêng không gộp, phiên sau thiếu code của phiên trước (BĐS, Xưởng AI, gấp giấy) nên app làm lỗi. Mọi phiên checkout và push đúng nhánh này. Phiên không push được thì tải code mới lên app (`videos/<slug>.files`) và báo người dùng, không để mất việc.
 - Nhật ký từng bước ghi vào **trường `log` của doc `videos/<slug>`**, không tạo doc riêng `<slug>.log`.
-- **Tiết kiệm hạn mức:** dựng video ở session mới (do app gọi), không trong chat dài. Biên kịch dùng Sonnet (Opus chỉ cho chủ đề nhạy cảm), đạo diễn kiêm dựng phim, kiểm định nhẹ, họa sĩ chỉ khi thiếu đồ. *(Người dùng, 08/11/2026)*
+- **Tiết kiệm hạn mức:** dựng video ở session mới (do app gọi), không trong chat dài. Biên kịch dùng Sonnet (Opus cho chủ đề nhạy cảm); đạo diễn kiêm họa sĩ và dựng phim. *(Người dùng, 08/11/2026)*
 
 - **Cảnh chuyển động tới trước (đạp xe, đi bộ, bay):** mọi chi tiết trên mặt đất phải trôi theo phối cảnh. Không để lớp nền có họa tiết đứng yên dưới vật đang chạy, nếu không vật trông như trượt trên nền (góp ý phong cách phong-canh-3d, 09/11/2026). Vật mọc trên đất cần bóng dưới gốc.
 - **Nhân vật ảnh AI phải cử động đúng việc đang làm** (góp ý 09/11/2026: người đạp xe mà chân đứng yên). Ảnh AI là ảnh tĩnh: tách lớp (thân trên, xe) và vẽ phần chuyển động bằng code ở giữa (chân đạp, tay vẫy), cùng màu với ảnh. Xem `drawLegs` trong `studio/engine3d/phong-canh.mjs`, lớp `cyclist-top.png`, `cyclist-bike.png`.
@@ -104,3 +111,8 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 - Nền làm mềm nhẹ khi nướng, nhân vật nét rõ: tách lớp ngay mà không tốn thời gian dựng.
 - **Gói code gửi lên kho app phải dưới 4 MB mỗi tệp** (25/12/2026): gói `hanh-trinh-cuu-nuoc` nặng 4,8 MB dạng văn bản nên lượt sau không đọc lại được, phải viết lại từ đầu. Bỏ ảnh nền và tệp tải lại được, chỉ gói mã, giọng thì tải riêng.
 - **Phim bản đồ 3D** (`lemo-map-explainer`): dùng lại `projects/hanh-trinh-cuu-nuoc/lemo/` (địa cầu liền một khối, bóng nướng sẵn, tuyến biển dò trên mặt nước, máy quay làm mượt). Người dùng chê bản nháp ghép ảnh tĩnh là "giật quá": không gửi nháp ảnh tĩnh, gửi đoạn chuyển động thật, dựng 30 khung/giây, đo `do-muot.mjs` và `do-giat.py`. Chụp canvas 4 tiến trình đạt ~4 khung/giây.
+
+## Phim bóng đen vẽ bằng code (Đi nhờ, 26/12/2026)
+- Người lớn dần hay kéo dài: giữ giải phẫu người (vai rộng sát đầu, tay mọc từ vai, thấy cả hai tay). Uốn thân thành vòng cung đều thì người xem thấy con sâu, không thấy người. *(kiểm định vòng 1 đến 4)*
+- Bóng đen chồng nhau dễ nhập thành một khối: người đi sau vẽ nhạt hơn theo màn mưa, hoặc tách ra khi tới câu quan trọng.
+- Máy đọc bản lite chỉ có 100 lượt mỗi ngày. Thu cả vai trong một lượt, nghe lại cả lượt trong ngữ cảnh trước; cắt riêng câu 1 giây thì máy chép hay sai.

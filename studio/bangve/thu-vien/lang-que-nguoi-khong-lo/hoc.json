@@ -1,0 +1,38 @@
+{
+  "ten": "lang-que-nguoi-khong-lo",
+  "nguon": "Ảnh người dùng gửi trong chat ngày 19/12/2026 (4326.webp, 1530x2720, có dấu sao của Gemini ở góc dưới phải). Chỉ dùng để học, không đăng lại.",
+  "phong_cach": "minh họa màu nước và mực nâu trên giấy kem, kiểu sách tranh lịch sử",
+  "don_vi": "H = chiều cao đầu (đỉnh sọ tới cằm) = 225px trên ảnh gốc",
+  "ti_le_nguoi_lon": {
+    "dinh_so": 0, "cam": 1.0, "ho_co": 1.28, "vai": 1.29, "num_nguc": 1.87, "day_nguc": 2.0,
+    "ron": 2.69, "eo_hep_nhat": 2.6, "day_chau": 4.04, "goi": 5.0, "got": 6.75,
+    "rong_vai": 1.9, "rong_eo": 1.22, "rong_co": 0.62, "rong_mat": 0.61, "rong_dau_ca_toc": 0.84, "rong_dui_sat_hang": 0.84,
+    "nam_tay": [0.36, 0.4], "ban_chan_dai_nhin_truoc": 0.55
+  },
+  "khuon_mat_tinh_tu_dinh_so": {
+    "chan_toc": 0.22, "long_may": 0.41, "mat": 0.51, "day_mui": 0.66, "mieng": 0.8, "cam": 1.0,
+    "rong_mat_mot_ben": 0.14, "khoang_giua_hai_mat": 0.18, "tai": [0.5, 0.7],
+    "ghi_chu": "mí trên đậm và dài hơn mí dưới, đuôi mắt kéo; lông mày dày cau vào giữa; mũi vẽ bằng cánh mũi và một nét sống mũi mảnh; môi trên là một nét đậm, môi dưới chỉ là vệt bóng"
+  },
+  "dan_lang": {
+    "nguoi_lon_cao": 5.6, "tre_em_cao": 4.3,
+    "ghi_chu": "đầu to hơn người thật để dễ đọc nét mặt; mặt 3/4, cười tươi mắt cong; áo cánh cổ chéo, thắt lưng vải; quần xắn ống hoặc váy dài; chân trần; ôm rổ gạo, chum đất, chỉ tay, vẫy tay; đứng thành cụm chồng lên nhau, chừa lối giữa"
+  },
+  "nguoi_quay_lung_tien_canh": "thấy lưng áo rộng và đầu 3/4 sau; mặt nghiêng hẳn về phía đang nhìn (trán, mũi, môi, cằm nhô ra khỏi khối đầu); búi tóc thấp sau gáy; khăn vấn có nút và đuôi ở PHÍA SAU; nếp áo nét dày",
+  "mau_tren_giay": {
+    "giay": "#F3E8D3", "muc": "#2B1E14", "duong_vien_da": "#482C1B",
+    "da": {"sang": "#EBCBA9", "trung": "#DBAC84", "toi": "#B37F5B", "sau": "#8A5A3C"},
+    "kho": {"nen": "#A48669", "nep": "#7F6A53", "sau": "#594939"},
+    "la": {"xa": "#C1B894", "giua": "#92906B", "dam": "#4F4C31"},
+    "rom_mai": {"sang": "#E2CDA6", "nen": "#C6AD7F", "toi": "#978861"},
+    "dat": "#E7CC9E", "dat_bong": "#A59579", "chum": "#D1906B",
+    "ao": ["#A88A70", "#B38E86", "#8E8E88", "#A39A72", "#BFA283"],
+    "do_sang_tb": 0.65, "do_ruc_tb": 0.18
+  },
+  "net": {
+    "vien_ngoai_px_tren_1080": 5, "net_trong_px_tren_1080": 2, "rat_manh": 1.4,
+    "ghi_chu": "nét cọ có đậm nhạt, thon hai đầu, đôi chỗ đứt; viền ngoài dày gấp 2-3 lần nét cơ bên trong; vật ở xa nét mảnh và nhạt hơn"
+  },
+  "anh_sang": "một nguồn sáng chéo từ trên; bóng nằm ở mép ngoài của khối và dưới mỗi khối (dưới ngực, dưới múi bụng, dưới cằm); có cả bóng mềm (loang) và bóng sắc (bóng đổ)",
+  "bo_cuc": "nhân vật chính đứng giữa, cao khoảng 56% khung; đầu ở khoảng 19% từ trên; trời trống phía trên; trung cảnh là nhà tranh, tre, chuối, cây lớn, hai bên đối xứng lỏng; tiền cảnh là dân làng vây thành vòng cung ở đáy khung, chừa lối giữa"
+}

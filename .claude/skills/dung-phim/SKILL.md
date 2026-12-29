@@ -21,7 +21,7 @@ Lần đầu trong session: `npm ci` trong `studio/engine` và `studio/engine3d`
    `ffmpeg -v error -y -ss <giây> -i output/<name>.mp4 -frames:v 1 -vf scale=540:960 /tmp/.../f.png`
    Kiểm tra: không có vật thể đè lên phụ đề, chữ không tràn khung, nhân vật không bị cắt ngoài ý muốn; anime: nhân vật đồng nhất giữa các cảnh, chuyển cảnh mượt.
 4. **Âm lượng:** `ffmpeg -i output/<name>.mp4 -af volumedetect -f null - 2>&1 | grep max_volume` phải trong khoảng −3 đến −0,5 dB.
-5. Lỗi thì sửa file dựng (`cut.json`, `scene.json`, `scene3d.json`) và dựng lại. Lỗi ở hình thì báo Nhà sản xuất giao `hoa-si` hoặc `quay-phim`.
+5. Lỗi thì sửa file dựng (`cut.json`, `scene.json`, `scene3d.json`) và dựng lại. Lỗi ở hình thì `dao-dien` sửa lại hình.
 
 ## Bàn giao
 Đường dẫn MP4, SRT, ảnh contact, thời gian render, danh sách mục đã kiểm tra. Ghi rõ: **máy không đánh giá được chất lượng giọng và sfx khi nghe**, người dùng cần nghe thử.

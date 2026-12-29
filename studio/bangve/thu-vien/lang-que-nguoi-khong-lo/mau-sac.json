@@ -1,0 +1,145 @@
+{
+ "anh": "studio/bangve/thu-vien/lang-que-nguoi-khong-lo/mau.webp",
+ "kich_thuoc": [
+  1530,
+  2720
+ ],
+ "giay": "#F3E8D3",
+ "muc": "#0F0A04",
+ "do_sang_tb": 0.649,
+ "do_ruc_tb": 0.178,
+ "bang_mau": [
+  {
+   "mau": "#F5ECD8",
+   "ti_le": 0.16
+  },
+  {
+   "mau": "#EFE1C8",
+   "ti_le": 0.152
+  },
+  {
+   "mau": "#A38668",
+   "ti_le": 0.109
+  },
+  {
+   "mau": "#7F6A53",
+   "ti_le": 0.107
+  },
+  {
+   "mau": "#D7BD99",
+   "ti_le": 0.095
+  },
+  {
+   "mau": "#594939",
+   "ti_le": 0.086
+  },
+  {
+   "mau": "#291E13",
+   "ti_le": 0.08
+  },
+  {
+   "mau": "#B4A385",
+   "ti_le": 0.073
+  },
+  {
+   "mau": "#E6D1AF",
+   "ti_le": 0.072
+  },
+  {
+   "mau": "#D1A77E",
+   "ti_le": 0.067
+  }
+ ],
+ "diem": {
+  "da_sang": "#E1B48B",
+  "da_trung": "#CD966D",
+  "da_bung": "#ECCCAC",
+  "da_toi_dui": "#B37451",
+  "toc": "#595044",
+  "khoo": "#A48669",
+  "khoo_toi": "#AE8E69",
+  "chuoi": "#94975F",
+  "rom": "#C8A977",
+  "vach": "#968264",
+  "dat": "#E7CC9E",
+  "dat_bong": "#A59579",
+  "chum": "#D1906B",
+  "ao_xanh_xam": "#5D564B",
+  "ao_nau": "#947B6B",
+  "ao_tim": "#C0917E"
+ },
+ "vung": {
+  "khoi_than": [
+   {
+    "mau": "#DBAC84",
+    "ti_le": 0.412
+   },
+   {
+    "mau": "#EBCBA9",
+    "ti_le": 0.32
+   },
+   {
+    "mau": "#B37F5B",
+    "ti_le": 0.201
+   },
+   {
+    "mau": "#482C1B",
+    "ti_le": 0.066
+   }
+  ],
+  "khoi_chan": [
+   {
+    "mau": "#EEDDBF",
+    "ti_le": 0.388
+   },
+   {
+    "mau": "#D8AD86",
+    "ti_le": 0.341
+   },
+   {
+    "mau": "#AF7D5C",
+    "ti_le": 0.195
+   },
+   {
+    "mau": "#482F1E",
+    "ti_le": 0.077
+   }
+  ],
+  "la_xanh": [
+   {
+    "mau": "#F1E6CF",
+    "ti_le": 0.538
+   },
+   {
+    "mau": "#C1B894",
+    "ti_le": 0.2
+   },
+   {
+    "mau": "#92906B",
+    "ti_le": 0.186
+   },
+   {
+    "mau": "#4F4C31",
+    "ti_le": 0.076
+   }
+  ],
+  "rom_mai": [
+   {
+    "mau": "#C6AD7F",
+    "ti_le": 0.387
+   },
+   {
+    "mau": "#E2CDA6",
+    "ti_le": 0.279
+   },
+   {
+    "mau": "#978861",
+    "ti_le": 0.23
+   },
+   {
+    "mau": "#4A4127",
+    "ti_le": 0.103
+   }
+  ]
+ }
+}

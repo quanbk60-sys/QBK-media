@@ -24,18 +24,19 @@ export LIB=$HOME/lemo-opuscar PLAYWRIGHT_CHROME=<đường dẫn in ra>
 - Đọc `$LIB/AGENTS.md` (phần Style and story, Workflow), `$LIB/DIRECTOR.md`, `$LIB/TECHNIQUE.md`, rồi `STYLE.md` của phong cách đã chọn. **STYLE.md là luật cứng**: màu, nét, cách hiện hình, chuyển cảnh, phụ đề, âm thanh. Mọi thứ khác (cấu trúc, cảnh, nhịp) do đoàn phim tự đạo diễn theo chủ đề.
 
 ## 3. Làm phim (khớp với `lam-video`)
-1. **Kịch bản, nguồn, giọng**: như thường lệ (`bien-kich`, `long-tieng`). Giọng Gemini tăng tốc 1,2x, phụ đề theo `captions-audio.json` và khoảng lặng thật.
+1. **Kịch bản, nguồn, giọng**: như thường lệ (`bien-kich`, `am-thanh`; thu giọng **sau** khi 3 hình mẫu được chọn). Giọng Gemini tăng tốc 1,2x, phụ đề theo `captions-audio.json` và khoảng lặng thật.
 2. **TREATMENT.md** trong `projects/<slug>/`: 3 cấu trúc ứng viên rồi chọn một, **trước khi** mở demo. Sau đó mới lấy mã demo để học kỹ thuật: `sh .claude/skills/lemo-opuscar/scripts/demo.sh <slug>`. Không dựng lại câu chuyện, cảnh hay đạo cụ của demo.
 3. **Trang dựng hình** ở `projects/<slug>/lemo/`: `index.html` + `main.js` (+ `film.js` cho mỗi chương nếu nhiều phong cách). Chép engine cần dùng (MIT) từ `demo/` vào dự án. Trang nạp thư viện bằng URL tuyệt đối `/core/lib.js` (dự án được phục vụ ở `/@film/`).
    - Khổ 9:16: luôn truyền `--size 1080x1920` và vẽ theo 1080×1920. Engine của demo mặc định 1920×1080, nên truyền kích thước khi tạo canvas/compositor (`makePrinter(W,H)`, `layerSet(W,H)`...) và sửa hằng `W, H` trong file chép về.
    - **Tiếng Việt**: font trong STYLE.md thường thiếu dấu (IM Fell, Bodoni Moda). Thay bằng font OFL cùng tinh thần có đủ dấu: Cormorant Garamond, EB Garamond, VT323 (đủ dấu), Pinyon Script. Kiểm tra bằng fontTools trước khi dùng. Atlas ký tự của `ascii-crt` chỉ có ASCII: chữ Việt đặt từng ký tự lên lưới bằng `fillText`.
    - Phụ đề vẽ trong trang, đúng kiểu của phong cách (đề từ, chữ in lề, mảnh giấy, dòng LOG...), tránh vùng giao diện TikTok ở đáy (đặt khoảng y 1400–1650).
-4. **Xem thử + cổng hình mẫu (bắt buộc, 21/12/2026)**: `cd $LIB && node core/render/still.mjs <dự án>/lemo <8–12 mốc giây> --size 1080x1920 --q ch=a --out <dự án>/qa/stills-<vòng>`, ghép tờ tiếp xúc (`$LIB/.venv/bin/python $LIB/core/render/sheet.py <dự án>/qa/sheet-<vòng>.jpg <dự án>/qa/stills-<vòng>/*.jpg --cols 4`). Giao `kiem-dinh` (session con mới, không phải người vẽ) chấm theo `.claude/agents/kiem-dinh.md` mục "Cổng hình mẫu". **Chỉ sang bước 5 khi ĐẠT** (từ 8/10, không hạng mục 0 điểm). Không đạt thì sửa đúng cảnh lỗi rồi chấm lại, tối đa 2 vòng.
+4. **Ba hình mẫu, rồi mới dựng cả phim (29/12/2026)**: làm theo mục "Cổng 3 hình mẫu" của skill `lam-video`. Trước hết chỉ vẽ đủ cho 3 cảnh (mở đầu, cao trào, cảnh khó nhất), xuất bằng `cd $LIB && node core/render/still.mjs <dự án>/lemo <3 mốc giây> --size 1080x1920 --q ch=a --out <dự án>/mau`. `kiem-dinh` (session con riêng) chấm, tối đa 2 vòng, gửi người dùng chọn. Được đồng ý mới vẽ các cảnh còn lại.
+   - Vẽ xong mọi cảnh, **trước khi render cả phim**: xuất 8–12 khung vào `<dự án>/qa/stills-<vòng>`, ghép tờ tiếp xúc cho người chấm (`$LIB/.venv/bin/python $LIB/core/render/sheet.py <dự án>/qa/sheet-<vòng>.jpg <dự án>/qa/stills-<vòng>/*.jpg --cols 4`), `kiem-dinh` chấm chặng 2. Đạt mới render. Tối đa 2 vòng, vẫn dưới 8 thì hỏi người dùng.
 5. **Render theo khúc (21/12/2026)**: từ thư mục repo chạy `node studio/tools/lemo_range.mjs <dự án>/lemo --size 1080x1920 --fps 24 --workers 4 --q ch=a --out <dự án>/lemo/out/ch-a.mp4` (thêm `--capture canvas` nếu phong cách đã qua phép thử ở mục 8). Lệnh này lưu từng khúc 400 khung; bị dừng giữa chừng thì **chạy lại đúng lệnh đó** là làm tiếp, không mất khúc đã xong. Chạy nền bằng `run_in_background` với `timeout: 7200000` (mặc định chỉ 30 phút: ngày 21/12 phim ma bị dừng ở 2400/3167 khung và mất trắng 34 phút). Không dùng `core/render/video.mjs` cho phim thật nữa. Sự kiện âm thanh vẫn lấy bằng `node core/render/events.mjs ... --out out/ev-a.json`.
 6. **Âm thanh**: **không dùng tiếng làm từ nhiễu** (bút lông, dao khắc, burin, giấy, gõ phím nghe sẹt sẹt, người dùng đã chê), dù STYLE.md có gợi ý. `mix.py` trong dự án dùng `$LIB/core/audio/sfx.py` cho tiếng có cao độ theo `window.EV`, nền nhạc theo bảng nhạc cụ của STYLE.md, giọng cao hơn nền khoảng 10 dB. Chạy bằng `$LIB/.venv/bin/python`.
 7. **Ghép và master**: nối các chương (`ffmpeg concat`), rồi `sh $LIB/core/render/mux.sh video.mp4 mix.wav final.mp4 24` (−14 LUFS). Phong cách nét mảnh, giấy, pixel: không thêm grain.
    - Container cloud có ffmpeg 6.1 nên `mux.sh` từ chối chạy. Khi đó chuẩn hóa `mix.wav` hai lượt `loudnorm` (I=−14, TP=−1,5) ra wav mới, rồi ghép với video bằng `libx264 -crf 20` + `aac 192k` và cắt đúng độ dài (`-t`). Đo lại bằng `ebur128` và so độ dài hình/tiếng. Xem `projects/hanh-trinh-chu-in/notes.md`.
-8. Kiểm định, phát hành, tải lên app như mọi video (`lam-video`, mục App QBK Studio).
+8. Kiểm định, phát hành, tải lên app như mọi video (`lam-video`, file `app.md`).
 
 ## 4. Ghi công
 - Trong `publish.md` và `notes.md`: "Phong cách dựng theo Lemo-Opuscar của Lemomo (LemoLab), github.com/lemomo-ai/lemo-opuscar". Phim tự làm là của người dùng, kể cả đăng kiếm tiền, không bắt buộc ghi công. Ghi công chỉ để minh bạch.
@@ -50,7 +51,7 @@ Request có `project` (dự án nhiều tập trong collection `projects` của 
 - Lấy mã tập trước: ưu tiên repo (`projects/<slug tập trước>/lemo/`); không có trên repo thì tải các tệp trong `videos/<slug tập trước>.files` từ kho app (tool Artifact action "read", `path` = id asset) về đúng đường dẫn ghi trong `path`.
 - Chép sang `projects/<slug tập này>/lemo/`, **giữ nguyên** engine đã chỉnh 9:16, nhân vật, bối cảnh, phông, bảng màu, mix.py. Chỉ viết cảnh mới của tập này. Không vẽ lại nhân vật đã có trừ khi người dùng góp ý về tạo hình.
 - Cuối tập: commit `projects/<slug>/lemo/` (không commit `lemo/out/`, video, wav) và ghi `videos/<slug>.files` như cũ, để tập sau dùng tiếp. Ghi trong `notes.md` tập này dùng lại mã của tập nào.
-- Cổng hình mẫu vẫn chấm đủ, vì cảnh mới vẫn có thể xấu.
+- Tập sau không cần gửi lại 3 hình mẫu, nhưng `kiem-dinh` vẫn chấm đủ, vì cảnh mới vẫn có thể xấu.
 
 ## 7. Render dài không mất tiến độ (21/12/2026)
 - Luôn render bằng `studio/tools/lemo_range.mjs` (mục 3 bước 5). Các khúc nằm ở `<out>.parts/`, khúc chỉ được giữ khi đủ khung; xong hết mới nối và kiểm tổng số khung.

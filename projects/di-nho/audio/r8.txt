@@ -1,0 +1,11 @@
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51062s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerMinutePerProjectPerModel', b'', b''), (b'', b'10', b''), (b'', b'', b'2s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51049s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerMinutePerProjectPerModel', b'', b''), (b'', b'10', b''), (b'', b'', b'49s')]"
+me:Gacrux:q2 3.1 0/1 7c(3.15)✗[Lạnh, con chuột ấy ấy / Lạnh. Còn chưa thấy phê.]
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51023s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'51023s')]"
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'50983s')]"
+me:Gacrux:p1 1.8 1/1 7c(1.77)
+.. gemini-3.8-flash-lite-tts 429 b"[(b'GenerateRequestsPerDayPerProjectPerModel', b'', b''), (b'', b'100', b''), (b'', b'', b'50929s')]"

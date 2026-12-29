@@ -1,0 +1,1 @@
+{"name":"qbk-bang-ve","private":true,"type":"module","description":"Bảng vẽ của họa sĩ QBK: vẽ tranh màu nước, mực bằng code theo lớp (phác, màu, khối, nét, chi tiết)","dependencies":{"@napi-rs/canvas":"0.1.100"}}
