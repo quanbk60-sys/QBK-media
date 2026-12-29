@@ -75,7 +75,7 @@ function cover(ctx, im, x, y, w, h, it, kb) {
 }
 let CREDIT_PX = 19; // scene.creditSize đổi cỡ chữ dòng nguồn (mặc định 19)
 function creditPill(ctx, text, x, y) {
-  ctx.save(); ctx.font = `${CREDIT_PX}px ${F.bold}`; const w = ctx.measureText(text).width + 22, hh = CREDIT_PX + 12;
+  ctx.save(); ctx.font = `${CREDIT_PX}px ${F.bold}, HanQBK`; const w = ctx.measureText(text).width + 22, hh = CREDIT_PX + 12;
   ctx.fillStyle = 'rgba(0,0,0,.6)'; ctx.beginPath(); ctx.roundRect(x, y - hh / 2, w, hh, hh / 2); ctx.fill();
   ctx.fillStyle = 'rgba(255,255,255,.85)'; ctx.textBaseline = 'middle'; ctx.textAlign = 'left'; ctx.fillText(text, x + 11, y + 1); ctx.restore();
 }

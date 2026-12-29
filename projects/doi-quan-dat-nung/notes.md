@@ -1,0 +1,5 @@
+- Thứ tự: tts.py -> atempo 1.04 -> nghe.py -> align.py -> snap.py -> nghe-dong.py -> fix-lines.py -> dl.py, photos.py, sat.py -> build_scene.py -> hold.py -> still.mjs -> render.sh -> lines.py.
+- Không tải được mô hình nghe tại chỗ (mạng chặn), nên căn phụ đề bằng khoảng lặng rồi cắt tiếng từng dòng cho Gemini chép lại (nghe-dong.py), dòng lệch thì chỉnh trong fix-lines.py.
+- han.ttf: 5 chữ Hán cho tên tác giả ảnh (Noto Sans TC, giấy phép OFL).
+- Chưa rõ giọng đọc "nghìn" hay "ngàn" (máy chép "ngàn"), phụ đề giữ "nghìn" theo lời gửi.
+- fix-lines.py tính theo số dòng trước khi gộp 'Tây An, Trung Quốc' (dòng 7–8).

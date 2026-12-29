@@ -1,0 +1,1457 @@
+{
+ "style": "ty-phu",
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "duration": 77.78,
+ "textFollowsCamera": true,
+ "creditSize": 26,
+ "emblem": "none",
+ "sketches": "sketch.mjs",
+ "headline": "*ĐỘI QUÂN ĐẤT NUNG* AI LÀM?\nNHỮNG *BẰNG CHỨNG THẬT*",
+ "narration": {
+  "path": "audio/narration.wav",
+  "lead": 0.2
+ },
+ "captions": {
+  "lead": 0.2,
+  "y": 1560,
+  "size": 62,
+  "maxWidth": 1020,
+  "items": [
+   {
+    "start": 0.0,
+    "end": 1.82,
+    "text": "Hơn hai nghìn hai trăm năm trước,",
+    "size": 55
+   },
+   {
+    "start": 1.82,
+    "end": 3.02,
+    "text": "ai đã làm ra"
+   },
+   {
+    "start": 3.02,
+    "end": 4.29,
+    "text": "cả một đội quân bằng đất?"
+   },
+   {
+    "start": 4.29,
+    "end": 5.54,
+    "text": "Một số người thợ"
+   },
+   {
+    "start": 5.54,
+    "end": 7.44,
+    "text": "đã để lại tên ngay trên tượng."
+   },
+   {
+    "start": 7.44,
+    "end": 9.21,
+    "text": "Đây là đội quân đất nung,"
+   },
+   {
+    "start": 9.21,
+    "end": 10.97,
+    "text": "ở gần thành phố Tây An, Trung Quốc.",
+    "size": 51
+   },
+   {
+    "start": 10.97,
+    "end": 13.01,
+    "text": "Năm một nghìn chín trăm bảy mươi tư,",
+    "size": 49
+   },
+   {
+    "start": 13.01,
+    "end": 13.85,
+    "text": "những người đào giếng"
+   },
+   {
+    "start": 13.85,
+    "end": 15.33,
+    "text": "tình cờ tìm thấy nó."
+   },
+   {
+    "start": 15.33,
+    "end": 16.3,
+    "text": "Ước tính có khoảng"
+   },
+   {
+    "start": 16.3,
+    "end": 17.21,
+    "text": "tám nghìn tượng,"
+   },
+   {
+    "start": 17.21,
+    "end": 18.0,
+    "text": "nhưng mới khai quật"
+   },
+   {
+    "start": 18.0,
+    "end": 19.24,
+    "text": "chừng hai nghìn."
+   },
+   {
+    "start": 19.24,
+    "end": 20.28,
+    "text": "Đội quân này canh giữ"
+   },
+   {
+    "start": 20.28,
+    "end": 21.69,
+    "text": "lăng mộ Tần Thủy Hoàng,"
+   },
+   {
+    "start": 21.69,
+    "end": 23.99,
+    "text": "hoàng đế đầu tiên của Trung Quốc.",
+    "size": 54
+   },
+   {
+    "start": 23.99,
+    "end": 25.12,
+    "text": "Vậy bằng chứng"
+   },
+   {
+    "start": 25.12,
+    "end": 27.03,
+    "text": "về người thợ đâu?"
+   },
+   {
+    "start": 27.03,
+    "end": 28.35,
+    "text": "Các nhà nghiên cứu xem xét"
+   },
+   {
+    "start": 28.35,
+    "end": 29.45,
+    "text": "hơn một nghìn tượng lính"
+   },
+   {
+    "start": 29.45,
+    "end": 30.6,
+    "text": "trong hầm số một."
+   },
+   {
+    "start": 30.6,
+    "end": 32.31,
+    "text": "Hai trăm tám mươi ba tượng"
+   },
+   {
+    "start": 32.31,
+    "end": 34.0,
+    "text": "có dấu đóng, tên khắc,"
+   },
+   {
+    "start": 34.0,
+    "end": 35.17,
+    "text": "hoặc số khắc."
+   },
+   {
+    "start": 35.17,
+    "end": 36.42,
+    "text": "Nhờ vậy, họ đọc được"
+   },
+   {
+    "start": 36.42,
+    "end": 38.44,
+    "text": "tên của hơn sáu mươi người."
+   },
+   {
+    "start": 38.44,
+    "end": 39.8,
+    "text": "Thân tượng được đắp"
+   },
+   {
+    "start": 39.8,
+    "end": 41.73,
+    "text": "từng vòng đất, từ dưới lên,"
+   },
+   {
+    "start": 41.73,
+    "end": 43.38,
+    "text": "còn đầu làm riêng."
+   },
+   {
+    "start": 43.38,
+    "end": 44.39,
+    "text": "Áo giáp và nét mặt"
+   },
+   {
+    "start": 44.39,
+    "end": 46.17,
+    "text": "được thợ thêm vào bằng tay."
+   },
+   {
+    "start": 46.17,
+    "end": 46.95,
+    "text": "Nung xong,"
+   },
+   {
+    "start": 46.95,
+    "end": 48.32,
+    "text": "tượng được phủ sơn mài,"
+   },
+   {
+    "start": 48.32,
+    "end": 49.95,
+    "text": "rồi tô màu."
+   },
+   {
+    "start": 49.95,
+    "end": 51.35,
+    "text": "Năm hai nghìn không trăm mười bốn,",
+    "size": 51
+   },
+   {
+    "start": 51.35,
+    "end": 52.65,
+    "text": "các nhà khoa học so tai trái"
+   },
+   {
+    "start": 52.65,
+    "end": 54.0,
+    "text": "của ba mươi tượng."
+   },
+   {
+    "start": 54.0,
+    "end": 54.9,
+    "text": "Không có hai chiếc nào"
+   },
+   {
+    "start": 54.9,
+    "end": 56.19,
+    "text": "giống hệt nhau."
+   },
+   {
+    "start": 56.19,
+    "end": 57.14,
+    "text": "Nhưng ba mươi tượng"
+   },
+   {
+    "start": 57.14,
+    "end": 57.98,
+    "text": "còn quá ít,"
+   },
+   {
+    "start": 57.98,
+    "end": 58.77,
+    "text": "để nói đây là"
+   },
+   {
+    "start": 58.77,
+    "end": 60.6,
+    "text": "chân dung người thật."
+   },
+   {
+    "start": 60.6,
+    "end": 61.89,
+    "text": "Riêng ngôi mộ chính,"
+   },
+   {
+    "start": 61.89,
+    "end": 63.58,
+    "text": "đến nay vẫn chưa được mở."
+   },
+   {
+    "start": 63.58,
+    "end": 65.01,
+    "text": "Năm hai nghìn không trăm mười sáu,",
+    "size": 51
+   },
+   {
+    "start": 65.01,
+    "end": 65.91,
+    "text": "người ta đo thấy"
+   },
+   {
+    "start": 65.91,
+    "end": 67.1,
+    "text": "thủy ngân trên gò mộ"
+   },
+   {
+    "start": 67.1,
+    "end": 68.24,
+    "text": "cao hơn xung quanh."
+   },
+   {
+    "start": 68.24,
+    "end": 69.66,
+    "text": "Sử cũ kể trong mộ"
+   },
+   {
+    "start": 69.66,
+    "end": 70.66,
+    "text": "có sông thủy ngân,"
+   },
+   {
+    "start": 70.66,
+    "end": 71.72,
+    "text": "nhưng số đo này"
+   },
+   {
+    "start": 71.72,
+    "end": 73.37,
+    "text": "chưa đủ để chứng minh."
+   },
+   {
+    "start": 73.37,
+    "end": 73.92,
+    "text": "Theo bạn,"
+   },
+   {
+    "start": 73.92,
+    "end": 75.38,
+    "text": "có nên mở ngôi mộ đó ra không?"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 4.49,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2023_10_08_Terracotta_Army_Pit_1_01_jpg.jpg",
+     "focus": [
+      0.5,
+      0.55
+     ],
+     "kenburns": 1.12,
+     "credit": "Hầm số 1 · 源義信 · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 2200,
+     "suffix": " NĂM TRƯỚC",
+     "from": 0.1,
+     "dur": 1.0,
+     "size": 92,
+     "y": 1335,
+     "prefix": "> "
+    },
+    {
+     "type": "sketch",
+     "name": "army",
+     "from": 0.1
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UNESCO",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 4.49,
+   "end": 7.64,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2016_Qin_Shihuang_Terracotta_Warriors_Pit_1_jpg.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở hầm số 1 · Gary Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "stamp",
+     "from": 0.1
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 7.64,
+   "end": 11.17,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/view_of_a_section_of_the_terracotta_warriors_35519047732_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Hầm số 1 · shankar s. · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "ĐỘI QUÂN ĐẤT NUNG",
+     "y": 1335,
+     "size": 84
+    },
+    {
+     "type": "sketch",
+     "name": "army",
+     "from": 0.1
+    },
+    {
+     "type": "panel",
+     "path": "sat/china.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics",
+     "from": 1.77,
+     "enter": "none",
+     "stagger": 0
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "china",
+     "pins": [
+      [
+       "xa",
+       "r",
+       0.1
+      ]
+     ],
+     "from": 1.77
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UNESCO",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.3,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 11.17,
+   "end": 15.53,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/lang.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "lang",
+     "pins": [
+      [
+       "h1",
+       "l",
+       0.3
+      ]
+     ],
+     "from": 0,
+     "h1": "NƠI TÌM THẤY (GẦN ĐÚNG)"
+    },
+    {
+     "type": "chip",
+     "text": "Vệ tinh ngày nay",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "well",
+     "from": 0.05,
+     "t1": 2.04,
+     "t2": 2.88
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 15.53,
+   "end": 19.44,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2015_09_22_081415_Terrakotta_Armee_Grosse_Halle_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.12,
+     "credit": "Hầm số 1 · Zossolino · CC BY-SA 4.0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 8000,
+     "suffix": " TƯỢNG",
+     "from": 0.1,
+     "dur": 0.9,
+     "size": 54,
+     "y": 1318,
+     "prefix": "≈ ",
+     "x": 270
+    },
+    {
+     "type": "counter",
+     "value": 2000,
+     "suffix": " KHAI QUẬT",
+     "from": 1.88,
+     "dur": 0.4,
+     "size": 54,
+     "y": 1318,
+     "prefix": "≈ ",
+     "x": 790
+    },
+    {
+     "type": "sketch",
+     "name": "crowd",
+     "from": 0,
+     "enter": "none",
+     "t2": 1.88
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 19.44,
+   "end": 24.19,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/lang.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "lang",
+     "pins": [
+      [
+       "h1",
+       "t",
+       0.1
+      ],
+      [
+       "mo",
+       "b",
+       1.04
+      ]
+     ],
+     "from": 0,
+     "legs": [
+      {
+       "a": "h1",
+       "b": "mo",
+       "t0": 0.74,
+       "run": 0.9,
+       "bend": 0.12
+      }
+     ]
+    },
+    {
+     "type": "chip",
+     "text": "Vệ tinh · đường minh họa",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 1.04,
+     "text": "TẦN THỦY HOÀNG",
+     "sub": "HOÀNG ĐẾ ĐẦU TIÊN CỦA TRUNG QUỐC",
+     "y": 1355,
+     "size": 94
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "CANH GIỮ LĂNG MỘ",
+     "y": 1370,
+     "size": 84,
+     "to": 1.04
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UNESCO",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 24.19,
+   "end": 27.23,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/A_rank_of_terracotta_soldiers_jpg.jpg",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở hầm số 1 · High Contrast · CC BY 3.0 DE"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "BẰNG CHỨNG ĐÂU?",
+      "size": 60,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "AI LÀ NGƯỜI THỢ?",
+     "y": 1335,
+     "size": 84
+    },
+    {
+     "type": "sketch",
+     "name": "army",
+     "from": 0.1
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 27.23,
+   "end": 30.8,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2010_CHINE_4565942475_jpg.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "kenburns": 1.14,
+     "credit": "Hầm số 1 · thierrytutin · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 1087,
+     "suffix": " TƯỢNG LÍNH",
+     "from": 0.3,
+     "dur": 1.2,
+     "size": 88,
+     "y": 1335
+    },
+    {
+     "type": "sketch",
+     "name": "army",
+     "from": 0.1
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 30.8,
+   "end": 35.37,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Qin_Terracotta_Army_Pit_1_05_jpg.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở hầm số 1 · Gary Lee Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 283,
+     "suffix": " TƯỢNG CÓ DẤU",
+     "from": 0.1,
+     "dur": 1.0,
+     "size": 84,
+     "y": 1316
+    },
+    {
+     "type": "sketch",
+     "name": "marks",
+     "from": 1.51
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 35.37,
+   "end": 38.64,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2016_Qin_Shihuang_Terracotta_Warriors_Pit_1_jpg.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở hầm số 1 · Gary Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "counter",
+     "value": 66,
+     "suffix": " TÊN NGƯỜI",
+     "from": 0.1,
+     "dur": 0.8,
+     "size": 100,
+     "y": 1345
+    },
+    {
+     "type": "sketch",
+     "name": "tags",
+     "from": 0.2
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 38.64,
+   "end": 43.58,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Broken_Warriors_of_Terracotta_Army_jpg.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.1,
+     "credit": "Tượng vỡ ở hầm số 1 · Joe K-C · Phạm vi công cộng"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "coil",
+     "from": 0,
+     "enter": "none",
+     "t1": 1.36,
+     "t2": 3.29
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 43.58,
+   "end": 46.37,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/CN_Xi_an_0806_34_17028400829_jpg.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở Tây An · Diego Tirira · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Áo giáp trên tượng gốc",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "armor",
+     "from": 0.05
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 46.37,
+   "end": 50.15,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2009_Qin_State_Terracotta_Kneeling_Archer_Painted_jpg.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng bắn cung quỳ · Gary Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Tượng còn dấu màu",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "paint",
+     "from": 0,
+     "enter": "none",
+     "t1": 0.78,
+     "t2": 2.15
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: UCL · Li và cộng sự 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 50.15,
+   "end": 54.2,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/2011_Qin_Terracotta_Warrior_Pit_1_01_jpg.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.1,
+     "credit": "Tượng ở hầm số 1 · Gary Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "big",
+     "from": 0.15,
+     "text": "NĂM 2014",
+     "y": 1330,
+     "size": 88,
+     "to": 1.4
+    },
+    {
+     "type": "counter",
+     "value": 30,
+     "suffix": " TAI TRÁI",
+     "from": 1.4,
+     "dur": 0.6,
+     "size": 92,
+     "y": 1330
+    },
+    {
+     "type": "sketch",
+     "name": "ears",
+     "from": 0.2
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: National Geographic 2014",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 54.2,
+   "end": 56.39,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/earzoom.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.08,
+     "credit": "Tượng ở hầm số 1 · Gary Todd · CC0"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "earDiff",
+     "from": 0.05
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: National Geographic 2014",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.3,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 56.39,
+   "end": 60.8,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/A_rank_of_terracotta_soldiers_jpg.jpg",
+     "focus": [
+      0.5,
+      0.42
+     ],
+     "kenburns": 1.12,
+     "credit": "Tượng ở hầm số 1 · High Contrast · CC BY 3.0 DE"
+    },
+    {
+     "type": "chip",
+     "text": "Hầm số 1 · Tây An",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 850,
+     "from": 1.79,
+     "enter": "pop",
+     "params": {
+      "text": "CHƯA THỂ KẾT LUẬN",
+      "size": 54,
+      "fill": "#D7263D",
+      "color": "#FFFDF5",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "sample",
+     "from": 0.1
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: National Geographic 2014",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 60.8,
+   "end": 63.78,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/The_burial_pyramid_48043207492_jpg.jpg",
+     "focus": [
+      0.5,
+      0.45
+     ],
+     "kenburns": 1.12,
+     "credit": "Gò mộ Tần Thủy Hoàng · Scott Edmunds · CC BY 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Gò mộ Tần Thủy Hoàng",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "closed",
+     "from": 0.05,
+     "t1": 1.19
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Live Science",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 63.78,
+   "end": 68.44,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "sat/go.jpg",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "kenburns": 1.0,
+     "credit": "Ảnh vệ tinh: Esri, Maxar, Earthstar Geographics"
+    },
+    {
+     "type": "sketch",
+     "name": "route",
+     "map": "go",
+     "pins": [
+      [
+       "mo",
+       "c",
+       0.1
+      ]
+     ],
+     "from": 0
+    },
+    {
+     "type": "chip",
+     "text": "Gò mộ nhìn từ vệ tinh",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "dark",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "mercury",
+     "from": 0.05,
+     "t1": 0.3,
+     "t2": 1.43
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Scientific Reports 2020 · đo năm 2016",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 68.44,
+   "end": 73.57,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/_JPG.jpg",
+     "focus": [
+      0.5,
+      0.4
+     ],
+     "kenburns": 1.12,
+     "credit": "Gò mộ Tần Thủy Hoàng · 申威隆 · CC BY-SA 3.0"
+    },
+    {
+     "type": "chip",
+     "text": "Gò mộ Tần Thủy Hoàng",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "sketch",
+     "name": "river",
+     "from": 0.05,
+     "t1": 2.42
+    },
+    {
+     "type": "chip",
+     "text": "Nguồn: Scientific Reports 2020",
+     "x": 540,
+     "y": 940,
+     "align": "center",
+     "from": 0.4,
+     "bg": "dark",
+     "size": 34
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  },
+  {
+   "start": 73.57,
+   "end": 77.78,
+   "elements": [
+    {
+     "type": "panel",
+     "path": "photos/Tomb_of_Emperor_Qin_Shi_Huang_jpg.jpg",
+     "focus": [
+      0.5,
+      0.35
+     ],
+     "kenburns": 1.12,
+     "credit": "Gò mộ Tần Thủy Hoàng · wit · CC BY-SA 2.0"
+    },
+    {
+     "type": "chip",
+     "text": "Gò mộ Tần Thủy Hoàng",
+     "x": 40,
+     "y": 170,
+     "from": 0.2,
+     "bg": "gold",
+     "size": 32
+    },
+    {
+     "type": "prop",
+     "name": "labelBox",
+     "x": 540,
+     "y": 900,
+     "from": 0.3,
+     "enter": "pop",
+     "params": {
+      "text": "BẠN NGHĨ SAO?",
+      "size": 62,
+      "fill": "#F5C842",
+      "color": "#111111",
+      "stroke": "#111111"
+     }
+    },
+    {
+     "type": "sketch",
+     "name": "choice",
+     "from": 0.1
+    },
+    {
+     "type": "sketch",
+     "name": "emblem",
+     "from": 0,
+     "enter": "none"
+    }
+   ]
+  }
+ ]
+}
