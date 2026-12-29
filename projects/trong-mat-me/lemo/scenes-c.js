@@ -120,12 +120,12 @@ export function s11b(ctx, t) {
 // ---- 12: cùng con phố, qua mắt mẹ ----
 export function s12(ctx, t) {
   const T = t - 53.0, slow = t < 56.2 ? T * .62 : 3.2 * .62 + (() => { const u = Math.min(1, (t - 56.2) / 1.2); return .62 * 1.2 * (u - u * u / 2); })(), stop = ez(t, 56.5, 57.3), Z = 6.55 - slow, q = st(0, Z), S = 1.65 * q.s, d = slow / 1.65;
-  const CAM = c => cam(c, 540, key(t, [[53, 1010], [56.4, 1030], [59.8, 880]]), key(t, [[53, 1.04], [56.4, 1.08], [59.8, 1.34]]));
-  const scene = (c, mono) => { CAM(c); G.mono = mono; G.pale = mono ? 0 : .5; bg(c, mono ? 'street' : 'street12', street); G.pale = mono ? 0 : .72;
+  const CAM = c => cam(c, 540, key(t, [[53, 1010], [56.4, 1020], [59.8, 800]]), key(t, [[53, 1.04], [56.4, 1.08], [59.8, 1.46]]));
+  const scene = (c, mono) => { CAM(c); G.mono = mono; G.pale = mono ? 0 : .22; bg(c, mono ? 'street' : 'street12', street); G.pale = mono ? 0 : .72;
     if (!mono) { c.save(); c.globalCompositeOperation = 'multiply'; blob(c, 540, 620, 900, 800, '#ffdf9e', .30); c.restore(); }
     crowdDraw(c, T * .92 + .6, { Z, draw: () => { G.mono = false; G.pale = 0; c.save(); blob(c, q.x, q.y - S * .52, S * .52, S * .66, '#fff3cf', .85); c.restore(); shadow(c, q.x + S * .05, q.y, S * .18, S * .04, .4); hero(c); G.mono = mono; G.pale = mono ? 0 : .72; } }); G.mono = false; G.pale = 0; };
   const hero = c => { fig(c, { x: q.x, y: q.y, S, yaw: .05, pitch: q.pitch, look: ban({ blush: .7 }), walk: walk(d, .25, 1 - stop), hipY: ADULT.hip - .012 * (1 - stop), head: { yaw: key(t, [[53, .12], [55, .05], [56.6, .0], [59.8, -.04]]), pitch: key(t, [[53, .24], [55.0, .18], [56.4, -.12], [59.8, -.10]]), roll: key(t, [[56.4, 0], [58.4, .07]]) }, ex: { eye: key(t, [[53, .6], [55.2, .7], [56.4, 1], [57.5, 1], [57.6, .06], [57.75, 1], [58.6, .75]]), smile: key(t, [[53, -.1], [55.6, .0], [56.9, .8], [58.6, 1]]), sad: key(t, [[53, .6], [56.5, .2], [57.4, 0]]), blush: .7 } }); };
-  const r = 2700 * Math.pow(seg(t, 54.9, 58.3), 1.7); if (r < 2650) { ctx.save(); scene(ctx, true); ctx.restore(); if (r > 0) { const b = tmp(2), x = b.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); paper(x); x.save(); scene(x, false); x.restore(); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); bloomOver(ctx, b, [[540, 760, .7]], r); ctx.restore(); ctx.save(); CAM(ctx); hero(ctx); ctx.restore(); } } else scene(ctx, false);
+  const r = 2700 * Math.pow(seg(t, 54.3, 57.6), 1.6); if (r < 2650) { ctx.save(); scene(ctx, true); ctx.restore(); if (r > 0) { const b = tmp(2), x = b.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); paper(x); x.save(); scene(x, false); x.restore(); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); bloomOver(ctx, b, [[540, 760, .7]], r); ctx.restore(); ctx.save(); CAM(ctx); hero(ctx); ctx.restore(); } } else scene(ctx, false);
 }
 // ---- 13a: gọi cho mẹ ----
 export function s13a(ctx, t) {

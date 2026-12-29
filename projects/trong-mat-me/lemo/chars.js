@@ -15,7 +15,7 @@ export const SKIN = '#f0c9a6', YEL = '#eeb01f';
 export const mom = (age = 0, o = {}) => ({ B: WOMAN, skin: mix3(hx('#f2caa8'), hx('#e6bd9c'), age), hair: 'bun', hairC: mix3(hx('#43322b'), hx('#b9b2ad'), Math.pow(age, 1.4)), age, top: '#bd7f72', pants: '#6a5a5c', shoe: '#8a6a55', collar: 'lapel', dots: 1, coat: .16, ...o });
 export const ban = (o = {}) => ({ B: ADULT, skin: SKIN, hair: 'short', hairC: '#3f302a', top: YEL, pants: '#5f6b80', shoe: '#6b5146', collar: 'hood', coat: .2, thick: 1.05, ...o, ...(G.mono ? { top: '#f6ecd6', pants: '#b9b6b4' } : {}) });
 const TOPS = ['#8f9aa8', '#a58f86', '#7f8f86', '#9b8aa0', '#b0a08a', '#6f7a8c', '#a6b0b8', '#8d7f78'];
-export const other = i => ({ blush: .12, B: i % 3 ? ADULT : WOMAN, skin: ['#ecc6a4', '#dcb08c', '#f0cdb0'][i % 3], hair: ['man', 'long', 'man', 'bunhi', 'cap', 'man', 'long'][i % 7], hairC: ['#4a3b34', '#5b463a', '#6a605a', '#3a302c'][i % 4], top: TOPS[i % 8], pants: ['#5e5f68', '#6d625c', '#555c6a'][i % 3], shoe: '#4d4642', collar: ['shirt', 'round', 'suit'][i % 3], coat: [.13, .28, .2][i % 3], thick: 1 + (i % 3) * .07, bag: i % 2 });
+export const other = i => ({ blush: .12, B: i % 3 ? ADULT : WOMAN, skin: ['#ecc6a4', '#dcb08c', '#f0cdb0'][i % 3], hair: ['man', 'long', 'man', 'bunhi', 'man', 'man', 'long'][i % 7], hairC: ['#4a3b34', '#5b463a', '#6a605a', '#3a302c'][i % 4], top: TOPS[i % 8], pants: ['#5e5f68', '#6d625c', '#555c6a'][i % 3], shoe: '#4d4642', collar: ['shirt', 'round', 'suit'][i % 3], coat: [.13, .28, .2][i % 3], thick: 1 + (i % 3) * .07, bag: i % 2 });
 
 // ---------- bàn tay ----------
 // ngón: a góc gốc, c độ cong, l độ dài. +y là phía ngón cái (side=1)
@@ -106,7 +106,7 @@ export function fig(ctx, o) {
     if (S > 380) for (const s of [-1, 1]) { const q = (a, l) => at(a, l), f = [q(.36, s * 1.15), q(.33, s * .75), q(.30, s * .4)], g = [q(.24, s * 1.2), q(.20, s * .9), q(.17, s * .66)]; if (f[1][2] > .1) ink(ctx, f.map(p => [p[0], p[1]]), lw * .55, { seed: 127 + s, alpha: .55 }); if (g[1][2] > .1) ink(ctx, g.map(p => [p[0], p[1]]), lw * .5, { seed: 129 + s, alpha: .5 }); }
     if (S > 260 && facing < -.2) { const q = (a, l) => at(a, l); ink(ctx, [q(.84, Math.PI), q(.55, Math.PI + .03), q(.2, Math.PI)].map(p => [p[0], p[1]]), lw * .45, { seed: 131, alpha: .4 }); }
   };
-  const neck = () => { const a = P2(add3(J.neck, [0, .022, -.002])), hC = P2(J.head), w = B.R * .40 * S, T = tube([a, [lerp(a[0], hC[0], .5), lerp(a[1], hC[1], .5)], hC], [w * 1.12, w * .95, w], 5); paint(ctx, T.poly, K.skin, { k: S * .014, rim: 0, off: 0, light: 0, grain: 0, sh: .30, ky: -.9, kx: .2 }); ink(ctx, T.L.slice(0, 8), lw * .8, { raw: true, seed: 133 }); ink(ctx, T.R.slice(0, 8), lw * .8, { raw: true, seed: 134 }); };
+  const neck = () => { const a = P2(add3(J.neck, [0, .034, -.004 + .012 * Math.abs(sin(yaw))])), hC = P2(J.head), w = B.R * .40 * S, T = tube([a, [lerp(a[0], hC[0], .5), lerp(a[1], hC[1], .5)], hC], [w * 1.0, w * .92, w * .92], 5); paint(ctx, T.poly, mix3(hx(K.skin), [200, 118, 104], .20), { k: S * .014, rim: 0, off: 0, light: 0, grain: 0, sh: .30, ky: -.9, kx: .2 }); ink(ctx, T.L.slice(0, 8), lw * .8, { raw: true, seed: 133 }); ink(ctx, T.R.slice(0, 8), lw * .8, { raw: true, seed: 134 }); };
   const collar = front => {
     const ring = (u, k, l0, l1, n = 7) => [...Array(n)].map((_, i) => { const q = at(u, lerp(l0, l1, i / (n - 1)), k); return [q[0], q[1]]; }); const t = K.collar;
     if (t === 'hood') { const back = facing < 0; const cc = pr(add3(J.neck, [0, -.004, back ? -.03 : -.012])), w = S * B.sh * .70 * (.72 + .28 * Math.abs(facing)), h = S * .025; if (front) { // mũ áo ôm cổ
@@ -117,7 +117,7 @@ export function fig(ctx, o) {
   };
   const arm = (s) => {
     const A = s > 0 ? J.sL : J.sR, E = s > 0 ? J.eL : J.eR, Hd = s > 0 ? J.hL : J.hR, h = o[s > 0 ? 'hl' : 'hr'] ?? {}, a = P2(A), e = P2(E), d = P2(Hd), kid = B.R > .1, w = [.0290, .0295, .0265, .0250, .0240].map(v => v * S * th * (kid ? 1.12 : 1) * (K.arm ?? 1));
-    const M = (p, q, u) => [lerp(p[0], q[0], u), lerp(p[1], q[1], u)], pts = [a, M(a, e, .5), M(e, M(a, d, .5), .1), M(e, d, .5), M(e, d, .93)]; const cc = P2(J.chest); pts[0] = [lerp(a[0], cc[0], .13), a[1] + S * .026]; const fold = ((a[0] - e[0]) * (d[0] - e[0]) + (a[1] - e[1]) * (d[1] - e[1])) / ((Math.hypot(a[0] - e[0], a[1] - e[1]) * Math.hypot(d[0] - e[0], d[1] - e[1])) || 1), T = tube(pts, w, 6), n = T.L.length;
+    const M = (p, q, u) => [lerp(p[0], q[0], u), lerp(p[1], q[1], u)], pts = [a, M(a, e, .5), M(e, M(a, d, .5), .1), M(e, d, .5), M(e, d, .93)]; const cc = P2(J.chest); pts[0] = [lerp(a[0], cc[0], .20), lerp(a[1], cc[1], .10) + S * .020]; const fold = ((a[0] - e[0]) * (d[0] - e[0]) + (a[1] - e[1]) * (d[1] - e[1])) / ((Math.hypot(a[0] - e[0], a[1] - e[1]) * Math.hypot(d[0] - e[0], d[1] - e[1])) || 1), T = tube(pts, w, 6), n = T.L.length;
     const fa0 = Math.atan2(d[1] - e[1], d[0] - e[0]), ang = h.angf ? h.angf(fa0) : h.ang ?? fa0 + (h.dang ?? 0), hs = S * .090 * (kid ? .92 : 1) * (h.size ?? 1), side = h.side ?? (s * (facing >= 0 ? 1 : -1));
     const wr = M(e, d, .97);
     const HO = { pose: h.pose ?? 'relax', side, skin: K.skin, lw: Math.max(1.2, lw * .8), fat: kid ? 1.3 : 1.08, thumbFirst: h.thumbFirst, skip: h.skip, wide: h.wide ?? .86, nails: h.nails, noThumb: h.noThumb }, info = { wr, ang, hs, HO };

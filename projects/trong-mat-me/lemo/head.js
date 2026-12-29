@@ -19,7 +19,7 @@ export function head(ctx, o) {
   const bunS = K.hair === 'bun' ? -.66 * Math.tanh(3 * sin(yaw + .45)) : 0;
   // ---- khối tóc sau ----
   const cap = () => {
-    const big = man ? .97 : short ? 1.03 : .99, c = pr([0, .13, -.10]), n = 48, P = [], low = long ? 1.25 : short ? .98 : man ? .80 : .90;
+    const big = man ? .97 : short ? 1.03 : .99, c = pr([0, .13, -.10]), n = 48, P = [], low = long ? 1.25 : short ? .98 : man ? .90 : .92;
     for (let i = 0; i < n; i++) { const a = i / n * TAU, dx = cos(a), dy = sin(a); let r = big * (1 + (short ? .014 * sin(a * 5 + 1) : .008 * sin(a * 5))), X = dx * r, Y = dy * r * (dy > 0 ? low : 1.02); if (dy > 0) X = X * (1 - (long ? .12 : .30) * dy * dy) - sy * .22 * dy; P.push([c[0] + R * (X * cr - Y * sr), c[1] + R * (Y * cr + X * sr)]); }
     return P;
   };
@@ -37,8 +37,8 @@ export function head(ctx, o) {
     if (R < 26) return;
     for (const [e0, a, w] of [[.80, .55, .085], [.98, .28, .035]]) {
       const U = [], D = []; let z = 0;
-      for (let i = 0; i <= 26; i++) { const l = lerp(-1.15, 1.15, i / 26), k = Math.pow(Math.max(0, Math.sin(Math.PI * i / 26)), .7), zz = (i % 2 ? .45 : 1) * w * k, e = e0 + .06 * cos(l * 2), p = d => pr([sin(l) * sin(e + d) * 1.045, cos(e + d) * 1.07 + .07, cos(l) * sin(e + d) * 1.045 - .04]); const q = p(-w * .5 * k); z += q[2]; U.push(q); D.push(p(zz)); }
-      if (z / 27 < .12) continue; softFill(ctx, toPath([...spline(U, 3), ...D.reverse()]), HL, a * clamp((z / 27 - .12) * 3));
+      for (let i = 0; i <= 26; i++) { const l = lerp(-1.15, 1.15, i / 26), k = Math.pow(Math.max(0, Math.sin(Math.PI * i / 26)), .7), zz = (i % 2 ? .45 : 1) * w * k, e = e0 + .06 * cos(l * 2), p = d => pr([sin(l) * sin(e + d) * 1.045, cos(e + d) * 1.07 + .07, cos(l) * sin(e + d) * 1.045 - .04]); const q0 = p(0), vis = clamp(q0[2] * 3.5); z += Math.max(0, q0[2]); if (vis > 0) { U.push(p(-w * .5 * k * vis)); D.push(p(zz * vis)); } }
+      if (z / 27 < .12 || U.length < 4) continue; softFill(ctx, toPath([...spline(U, 3), ...D.reverse()]), HL, a * clamp((z / 27 - .12) * 3));
     }
   };
   const capDraw = () => {
@@ -68,12 +68,13 @@ export function head(ctx, o) {
   };
   // ---- mái tóc: hình để tô và để đổ bóng ----
   const lift = (p, k0) => { const z = p[2] * cy - p[0] * sy, k = clamp((k0 - z) / .4); return pr([p[0], lerp(p[1], Math.max(p[1], .55), k), p[2]]); };
-  const morph = T => T.map(p => lift(p[0] * farS1 > 0 ? [lerp(p[0], 0, farK), lerp(p[1], Math.max(p[1], .30), farK), lerp(p[2], Math.max(p[2], .95 - .42 * Math.max(0, p[1]) ** 2), farK)] : p, .18));
+  const nearK = ss((Math.abs(sy) - .25) / .55), prof = b => .98 - .62 * Math.pow(Math.max(0, b - .3), 1.4);   // near: kéo chân mái ra sau cho liền khối tóc; prof: mặt trước trán khi nhìn nghiêng
+  const morph = T => T.map(p => { if (p[0] * farS1 > 0) { const b = lerp(p[1], Math.max(p[1], .30), farK); return lift([lerp(p[0], 0, farK), b, lerp(p[2], prof(b), farK)], .18 - .5 * farK); } return Math.abs(p[0]) > .84 ? lift([p[0], p[1], lerp(p[2], p[1] > .1 ? -.25 : .02, nearK)], .18) : Math.abs(p[0]) > .7 && p[1] > .5 ? lift([p[0], p[1], lerp(p[2], -.1, nearK)], .18) : lift(p, .18); });
   const bang = () => { // mái lởm chởm, đuôi nhọn
     const tips = short ? [[.80, -.44, .44], [.60, -.03, .81], [.31, -.01, .97], [.02, .02, 1.02], [-.29, -.03, .98], [-.57, -.01, .84], [-.80, -.44, .44]] : [[.80, -.26, .36], [.63, .14, .76], [.40, .20, .90], [.12, .26, .97], [-.22, .20, .96], [-.52, .10, .84], [-.80, -.26, .36]];
     const ny = short ? .27 : .46, last = tips.length - 2, S = [morph([tips[last + 1], [-.885, -.05, .32], [-.90, .28, .42], [-.74, .64, .54], [-.40, .97, .50], [0, 1.09, .40], [.40, .97, .50], [.74, .64, .54], [.90, .28, .42], [.885, -.05, .32], tips[0]])];
     for (let i = 0; i <= last; i++) { const a = tips[i], b = tips[i + 1], e = i === 0 || i === last, nx = lerp(a[0], b[0], i === 0 ? .55 : i === last ? .45 : .62), n = [nx, e ? .10 : ny + .05 * (i % 2), fz(nx, .3) + .05]; S.push(morph([a, [lerp(a[0], n[0], .35) - .015, lerp(a[1], n[1], .55), lerp(a[2], n[2], .5) + .03], n]), morph([n, [lerp(n[0], b[0], .62) - .03, lerp(n[1], b[1], .45), lerp(n[2], b[2], .5) + .03], b])); }
-    return { Q: cusp(...S), low: S.slice(1).map(s => spline(s, 6)), roots: tips.slice(1, -1) };
+    return { Q: cusp(...S), low: S.slice(1).map((s, i) => farK > .35 && lerp(tips[i >> 1][0], tips[(i >> 1) + 1][0], i % 2 ? .75 : .25) * farS1 > .05 ? [] : spline(s, 6)), roots: tips.slice(1, -1) };
   };
   const PX = long ? -.20 : .18;
   const swoop = s => {
@@ -83,6 +84,7 @@ export function head(ctx, o) {
   const fringe = () => {
     if (!fr) return;
     for (const f of fr) { ctx.save(); ctx.globalAlpha *= f.al; const pa = toPath(f.Q), bx = bbox(f.Q); softFill(ctx, pa, HC, 1); ctx.clip(pa); const g = ctx.createLinearGradient(0, bx[1], 0, bx[3]); g.addColorStop(0, rgba(HL, .16)); g.addColorStop(.4, rgba(HL, .02)); g.addColorStop(1, rgba(HD, .45)); ctx.fillStyle = g; ctx.fillRect(bx[0], bx[1], bx[2] - bx[0], bx[3] - bx[1]); ctx.restore(); }
+    if (farK > .02) { const n = -farS1, b0 = man ? .44 : short ? .32 : .52, P = loop([[0, b0, prof(b0) - .02], [0, .68, prof(.68) + .02], [0, .88, prof(.88) + .02], [0, 1.06, .34], [n * .3, 1.08, .0], [n * .75, .70, -.1], [n * .70, .45, .35], [n * .35, b0 + .03, .87]].map(pr), 5); ctx.save(); ctx.globalAlpha *= clamp(farK * 4); softFill(ctx, toPath(P), HC, 1); ctx.restore(); hink([[0, .62, prof(.62) + .02], [0, .75, prof(.75) + .02], [0, .90, prof(.9) + .02], [0, 1.04, .38]].map(pr), lw * .8, { alpha: .9 * farK, seed: 77 }); }
     gloss();
     for (const f of fr) if (f.s) {
       const s = f.s; hink(f.P.slice(2, 8), lw * .85, { alpha: .9 * f.al, seed: 71 + s }); if (s === 1) hink(f.P.slice(0, 3), lw * .6, { alpha: .7 * f.al, seed: 70 });
@@ -93,8 +95,8 @@ export function head(ctx, o) {
       }
       if (f.al > .5) { if (bunny && R > 24) lock([[s * .70, .10, .66], [s * .80, -.16, .58], [s * .76, -.42, .56], [s * .84, -.66, .50]], .035, { cut: 1, w0: .8, min: .05 }); if (long) lock([[s * .80, .1, .50], [s * .90, -.4, .42], [s * .86, -.95, .40], [s * .78, -1.4, .36]], .15, { cut: 1, min: -.1 }); }
     } else {
-      for (const [i, L] of f.low.entries()) hink(L, lw * .72, { raw: true, seed: 71 + i, taper: .7, wob: .3, alpha: .9 });
-      if (R > 26) for (const [i, m] of f.roots.entries()) hink([pr([m[0] * .35, 1.02, .42]), pr([m[0] * .8, .72, .76]), pr([m[0] * .96, m[1] + .12, m[2]])], lw * .45, { alpha: .42, seed: 74 + i, from: .1 });
+      if (cy > .02) for (const [i, L] of f.low.entries()) hink(L, lw * .72, { raw: true, seed: 71 + i, taper: .7, wob: .3, alpha: .9 });
+      if (R > 26 && cy > .02) for (const [i, m] of f.roots.entries()) if (!(farK > .1 && m[0] * farS1 > -.1)) hink([pr([m[0] * .35, 1.02, .42]), pr([m[0] * .8, .72, .76]), pr([m[0] * .96, m[1] + .12, m[2]])], lw * .45, { alpha: .42, seed: 74 + i, from: .1 });
     }
     if (short && R > 24) { lock([[.04, 1.04, .1], [-.02, 1.20, .06], [-.20, 1.30, .02]], .035, { cut: 0, w0: 1 }); lock([[.10, 1.04, .1], [.20, 1.16, .05], [.36, 1.19, .02]], .030, { cut: 0, w0: 1 }); }
     if (K.hair === 'cap') { const V = loop([[-.86, .22, .4], [-.8, .75, .4], [0, 1.18, .25], [.8, .75, .4], [.86, .22, .4], [.5, .26, 1.18], [0, .24, 1.34], [-.5, .26, 1.18]].map(pr), 5); softFill(ctx, toPath(V), C(K.top), 1); inkLoop(ctx, V, lw, { seed: 78 }); }
@@ -121,7 +123,7 @@ export function head(ctx, o) {
     const E = ex.eye ?? 1, hap = ex.happy ?? 0, gx = ex.gx ?? 0, gy = ex.gy ?? 0, br = ex.brow ?? 0, sad = ex.sad ?? 0, sm = ex.smile ?? 0, op = ex.open ?? 0, EE = E >= 1 ? 1 : lerp(ss(clamp((E - .12) / .5)) * .5, E, clamp((E - .3) / .4)), wide = Math.max(0, E - 1);
     const LC = fadeInk(G.mono ? INK : [54, 30, 30]), sz = (kid ? 1.12 : 1) * (age > .3 ? lerp(1, .86, age) : 1) * (man ? .84 : 1), ey = kid ? -.23 : -.17, hw = .192 * sz, HU = .165 * sz, HD2 = .125 * sz;
     for (const s of [-1, 1]) {
-      const ex0 = s * .375, farS = s * sy, c = surf(ex0, ey), v = clamp((c[2] - .10) * 3.4) * (1 - ss((farS - .72) / .14)); if (v <= 0) continue;
+      const ex0 = s * .375, farS = s * sy, c = surf(ex0, ey), v = clamp((c[2] - .02) * 7) * (1 - ss((farS - .75) / .08)); if (v <= 0) continue;
       ctx.save(); if (farS > .1) ctx.clip(FP, 'nonzero'); const top = [], bot = [], n = 10;
       for (let i = 0; i <= n; i++) {
         const u = i / n * 2 - 1, w = u * s, a = Math.abs(u), q = Math.pow(1 - Math.pow(a, 2.6), .72), low = ey - .055 - .075 * (1 - u * u), open = ey + HU * (1 + wide) * q - .03 * w - sad * .035 * Math.max(0, w), shut = lerp(low, ey - .06 + .10 * (1 - u * u), hap);

@@ -2,3 +2,4 @@ output/
 audio/*.wav
 qa/*
 !qa/*.md
+qa/v2/
