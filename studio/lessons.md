@@ -97,3 +97,8 @@ Mọi agent **đọc file này trước khi làm việc**. Nhà sản xuất th�
 ## Lưu việc dở (29/12/2026, phim Trong mắt mẹ)
 - Lượt 28/12 dừng giữa chừng khi phim đã vẽ gần xong mà chưa lưu mã vào kho app, nên lượt sau phải vẽ lại từ đầu. Phiên không push được thì **tải mã, giọng, nhạc lên kho app ngay sau mỗi mốc** (đủ cảnh, trước mỗi lần chấm, trước mỗi lần render) và ghi vào `videos/<slug>.files`.
 - Phong cách `urban-sketch` vẽ trên một canvas 2D: `--capture canvas` chạy khoảng 9 khung/giây trên máy 4 nhân, nên render cả phim để chấm chuyển động thay vì chỉ chấm ảnh tĩnh.
+
+## Nhân vật vẽ bằng code phải đẹp ở mặt trước (người dùng, 29/12/2026, phim Trong mắt mẹ)
+- Bản được chấm 8,1/10 vẫn bị chê "Hình xấu". Lỗi nằm ở nhân vật: mắt nhỏ trên mặt to, tóc như mũ bảo hiểm, tay và vai như ống, cổ áo như gối, vệt màu loang bẩn, viền đen dày. Người chấm đếm lỗi vỡ hình mà bỏ qua "có đẹp không". Trước khi vẽ cảnh, chốt **tờ mẫu nhân vật** (mặt ở 12 góc quay, dáng đi, bàn tay) rồi mới dựng.
+- Bộ nhân vật kiểu anime dùng lại được: `projects/trong-mat-me/lemo/head.js` (mắt có mống, bóng mi, bóng tóc trên trán, tóc từng lọn), `chars.js` (thân, tay), `light.js` (nguồn sáng, tia nắng, bụi sáng từng cảnh). Xem tờ mẫu: mở trang với `?test=1`, giây 5 tới 10.
+- Nền làm mềm nhẹ khi nướng, nhân vật nét rõ: tách lớp ngay mà không tốn thời gian dựng.
