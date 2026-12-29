@@ -1,6 +1,7 @@
 // Dòng thời gian: vẽ cảnh, chuyển trang, phụ đề. Mọi thứ là hàm của t.
 import { G, W, H, cv, clamp, ss, lerp, seg, ez, initPaper, paper, tooth, vignette, tmp, bloomOver, rgba, PAPER, INK, ink, paperImg } from './core.js';
 import { captions, prepCaps } from './caps.js';
+import { light } from './light.js';
 import * as A from './scenes-a.js'; import * as B from './scenes-b.js'; import * as D from './scenes-c.js';
 const F = { ...A, ...B, ...D };
 // [tên, giờ bắt đầu, kiểu chuyển vào, độ dài, tham số]
@@ -9,7 +10,7 @@ export const CUT = [
   ['s7', 27.62, 'bloom', .72, [[860, 380]]], ['s8', 31.28, 'turn', .76], ['s9a', 36.92, 'left', .8], ['s9b', 39.72, 'up', .7], ['s10', 42.52, 'turn', .74], ['s11', 47.98, 'left', .74], ['s11b', 50.72, 'bloom', .7, [[540, 900]]], ['s12', 53.16, 'turn', .8], ['s13a', 58.9, 'left', .8], ['s13b', 61.72, 'up', .8]];
 const ctx = document.getElementById('c').getContext('2d'); const q = new URLSearchParams(location.search);
 window.DUR = 65.5; let caps = [];
-const page = (i, t, slot) => { const c = tmp(slot), x = c.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; G.t = t; G.fade = 0; G.night = 0; G.pale = 0; G.mono = ['s1', 's2', 's3', 's11'].includes(CUT[i][0]); paper(x); x.save(); if (F[CUT[i][0]]) F[CUT[i][0]](x, t); x.restore(); G.mono = false; G.fade = 0; G.night = 0; vignette(x); return c; };
+const page = (i, t, slot) => { const c = tmp(slot), x = c.getContext('2d'); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.globalCompositeOperation = 'source-over'; G.t = t; G.fade = 0; G.night = 0; G.pale = 0; G.mono = ['s1', 's2', 's3', 's11'].includes(CUT[i][0]); paper(x); x.save(); if (F[CUT[i][0]]) F[CUT[i][0]](x, t); x.restore(); G.mono = false; G.fade = 0; G.night = 0; light(x, CUT[i][0], t); vignette(x); return c; };
 window.render = t => {
   t = clamp(t, 0, 65.5); let i = CUT.length - 1; while (i > 0 && CUT[i][1] > t) i--; const [, t0, kind, d, prm] = CUT[i], u = kind ? seg(t, t0, t0 + d) : 1;
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';

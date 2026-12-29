@@ -153,7 +153,7 @@ export function s13a(ctx, t) {
 function c1(ctx, x, y, t, a) { ctx.save(); ctx.globalCompositeOperation = 'lighter'; blob(ctx, x, y, 620, 720, '#b98a5a', .34 * a); ctx.restore(); }
 // ---- 13b: mẹ nhấc máy ----
 export function s13b(ctx, t) {
-  cam(ctx, key(t, [[61.6, 560], [65.5, 540]]), key(t, [[61.6, 965], [65.5, 925]]), 1 + .13 * ss(seg(t, 61.6, 66.4)));
+  cam(ctx, key(t, [[61.6, 570], [65.5, 535]]), key(t, [[61.6, 940], [65.5, 830]]), 1.06 + .22 * ss(seg(t, 61.8, 65.9)));
   bg(ctx, 'kit13', x => { kitchen(x, { night: 1 }); });
   // đèn treo ấm
   layer(ctx, 'lamp13', x => { line(x, [[640, Y0], [640, 120]], 5); round(x, [[560, 214], [590, 140], [640, 118], [690, 140], [720, 214], [640, 230]], '#c9695a', 5, { k: 20 }); x.save(); x.fillStyle = 'rgba(255,246,214,.98)'; x.fill(toPath(ellipse(640, 226, 40, 20))); x.restore(); }); ctx.save(); ctx.globalCompositeOperation = 'lighter'; blob(ctx, 640, 330, 760, 700, '#c98a4a', .30 + .01 * Math.sin(t * 2)); ctx.restore();
