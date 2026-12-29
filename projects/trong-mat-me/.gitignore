@@ -1,0 +1,4 @@
+output/
+audio/*.wav
+qa/*
+!qa/*.md

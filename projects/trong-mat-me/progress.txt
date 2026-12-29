@@ -1,0 +1,10 @@
+04:35 đã xong cảnh 1–4 (bản đầu), bộ nhân vật và bộ cọ chạy được
+04:38 đã xong cảnh 5–8 (bản đầu)
+04:41 đã xong cảnh 9–13 (bản đầu), đủ 13 cảnh chạy từ đầu tới cuối; đang sửa tay, tóc, vai, bàn ăn theo góp ý
+04:42 đã sửa khuỷu tay, tóc, vai, bàn ăn, đám đông, nước mắt; đang soi dải chuyển động
+04:46 đã sửa nắm ngón tay, bước chân, chuyển cảnh 12; đang gọt cổ tay, cằm, vai, cảnh 4–6–13
+04:48 xong 13 cảnh, đã soi chuyển động, tờ tiếp xúc ở qa/sheet-1.jpg
+04:58 vòng 2: đang sửa 12 lỗi trong cham-1.md
+05:04 vòng 2 xong, tờ mới ở qa/sheet-2.jpg
+05:11 vòng 3 (cuối): sửa 7 điểm trong cham-2.md
+05:14 vòng 3 xong, tờ mới qa/sheet-3.jpg

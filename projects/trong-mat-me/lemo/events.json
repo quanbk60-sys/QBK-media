@@ -1,0 +1,532 @@
+[
+ {
+  "t": 0,
+  "name": "pho_dong",
+  "note": "tiếng phố đông, tới 7.3; nhỏ dần từ 5.9"
+ },
+ {
+  "t": 0.55,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 1.1,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 1.65,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 2.2,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 2.75,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 3.3,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 3.85,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 4.4,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 1"
+ },
+ {
+  "t": 4.72,
+  "name": "luot_trang",
+  "note": "trang trượt sang trái"
+ },
+ {
+  "t": 7.24,
+  "name": "giay_loang",
+  "note": "giấy loang sang phòng chờ"
+ },
+ {
+  "t": 7.6,
+  "name": "phong_cho",
+  "note": "ù phòng chờ, tới 13.2"
+ },
+ {
+  "t": 10.0,
+  "name": "ghe_cot_ket",
+  "note": "bạn đứng dậy"
+ },
+ {
+  "t": 10.83,
+  "name": "buoc_chan",
+  "note": "bạn rời ghế"
+ },
+ {
+  "t": 10.99,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 11.06,
+  "name": "buoc_chan",
+  "note": "bạn rời ghế"
+ },
+ {
+  "t": 11.18,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 11.29,
+  "name": "buoc_chan",
+  "note": "bạn rời ghế"
+ },
+ {
+  "t": 11.34,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 11.5,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 11.52,
+  "name": "buoc_chan",
+  "note": "bạn rời ghế"
+ },
+ {
+  "t": 11.65,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 11.84,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 12.12,
+  "name": "buoc_chan",
+  "note": "người mới bước vào"
+ },
+ {
+  "t": 12.85,
+  "name": "ngoi_xuong",
+  "note": "người mới ngồi vào ghế"
+ },
+ {
+  "t": 13.02,
+  "name": "lat_trang",
+  "note": "lật trang"
+ },
+ {
+  "t": 13.4,
+  "name": "noi_soi",
+  "note": "canh sôi lăn tăn, tới 18.8"
+ },
+ {
+  "t": 13.5,
+  "name": "khuay_noi",
+  "note": "muôi khuấy, tới 15.5"
+ },
+ {
+  "t": 13.75,
+  "name": "mau_loang",
+  "note": "màu đầu tiên loang ra, tới 16.2"
+ },
+ {
+  "t": 14,
+  "name": "tich_tac",
+  "note": "kim giây đồng hồ"
+ },
+ {
+  "t": 15,
+  "name": "tich_tac",
+  "note": "kim giây đồng hồ"
+ },
+ {
+  "t": 16,
+  "name": "tich_tac",
+  "note": "kim giây đồng hồ"
+ },
+ {
+  "t": 17,
+  "name": "tich_tac",
+  "note": "kim giây đồng hồ"
+ },
+ {
+  "t": 18,
+  "name": "tich_tac",
+  "note": "kim giây đồng hồ"
+ },
+ {
+  "t": 18.52,
+  "name": "lat_trang",
+  "note": "lật trang"
+ },
+ {
+  "t": 19.62,
+  "name": "cham_ngon",
+  "note": "ngón tay mẹ chạm ngón thứ 1"
+ },
+ {
+  "t": 19.97,
+  "name": "cham_ngon",
+  "note": "ngón tay mẹ chạm ngón thứ 2"
+ },
+ {
+  "t": 20.32,
+  "name": "cham_ngon",
+  "note": "ngón tay mẹ chạm ngón thứ 3"
+ },
+ {
+  "t": 20.67,
+  "name": "cham_ngon",
+  "note": "ngón tay mẹ chạm ngón thứ 4"
+ },
+ {
+  "t": 21.02,
+  "name": "cham_ngon",
+  "note": "ngón tay mẹ chạm ngón thứ 5"
+ },
+ {
+  "t": 21.6,
+  "name": "nam_tay",
+  "note": "bàn tay bé nắm ngón tay mẹ"
+ },
+ {
+  "t": 21.96,
+  "name": "luot_trang",
+  "note": "trang trượt lên"
+ },
+ {
+  "t": 22.8,
+  "name": "nac",
+  "note": "mẹ nấc khẽ (vai rung)"
+ },
+ {
+  "t": 23.4,
+  "name": "nac",
+  "note": "mẹ nấc khẽ"
+ },
+ {
+  "t": 23.55,
+  "name": "giot_nuoc_mat",
+  "note": "giọt nước mắt lăn xuống"
+ },
+ {
+  "t": 24.36,
+  "name": "luot_trang",
+  "note": "trang trượt sang đêm"
+ },
+ {
+  "t": 24.6,
+  "name": "de_keu",
+  "note": "dế đêm, tới 26.9"
+ },
+ {
+  "t": 24.7,
+  "name": "vat_khan",
+  "note": "vắt khăn, nước nhỏ vào chậu, tới 25.8"
+ },
+ {
+  "t": 26.75,
+  "name": "dat_khan",
+  "note": "khăn chạm trán con"
+ },
+ {
+  "t": 26.8,
+  "name": "mau_loang",
+  "note": "bình minh loang từ cửa sổ, tới 28.2"
+ },
+ {
+  "t": 27.62,
+  "name": "giay_loang",
+  "note": "loang sang sân nhà"
+ },
+ {
+  "t": 28.04,
+  "name": "buoc_chan_be",
+  "note": "bé bước chập chững"
+ },
+ {
+  "t": 28.23,
+  "name": "buoc_chan_be",
+  "note": "bé bước chập chững"
+ },
+ {
+  "t": 28.41,
+  "name": "buoc_chan_be",
+  "note": "bé bước chập chững"
+ },
+ {
+  "t": 28.6,
+  "name": "buoc_chan_be",
+  "note": "bé bước chập chững"
+ },
+ {
+  "t": 29.05,
+  "name": "buoc_chan",
+  "note": "mẹ lao tới"
+ },
+ {
+  "t": 29.35,
+  "name": "buoc_chan",
+  "note": "mẹ lao tới"
+ },
+ {
+  "t": 29.36,
+  "name": "nga_phich",
+  "note": "bé ngã ngồi"
+ },
+ {
+  "t": 29.6,
+  "name": "be_mech",
+  "note": "bé mếu, tới 30.6"
+ },
+ {
+  "t": 29.9,
+  "name": "quy_xuong",
+  "note": "mẹ quỳ xuống"
+ },
+ {
+  "t": 30.1,
+  "name": "om_do",
+  "note": "tay mẹ đỡ bé"
+ },
+ {
+  "t": 31.28,
+  "name": "lat_trang",
+  "note": "lật trang"
+ },
+ {
+  "t": 31.6,
+  "name": "san_truong",
+  "note": "sân trường, trẻ con xa, tới 37"
+ },
+ {
+  "t": 33.0,
+  "name": "vay_tay",
+  "note": "mẹ vẫy tay"
+ },
+ {
+  "t": 35.2,
+  "name": "ha_tay",
+  "note": "mẹ hạ tay vẫy, tay buông xuôi"
+ },
+ {
+  "t": 36.92,
+  "name": "luot_trang",
+  "note": "trang trượt"
+ },
+ {
+  "t": 37.2,
+  "name": "va_li_lan",
+  "note": "bánh va li lăn, tới 40.0"
+ },
+ {
+  "t": 37.22,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 37.3,
+  "name": "xe_khach",
+  "note": "xe khách nổ máy xa"
+ },
+ {
+  "t": 37.61,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 38.04,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 38.46,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 38.88,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 39.31,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 39.72,
+  "name": "luot_trang",
+  "note": "trang trượt lên"
+ },
+ {
+  "t": 39.73,
+  "name": "buoc_chan",
+  "note": "bạn đi xa"
+ },
+ {
+  "t": 41.45,
+  "name": "dat_chen",
+  "note": "chén chạm mặt bàn"
+ },
+ {
+  "t": 42.52,
+  "name": "lat_trang",
+  "note": "lật trang"
+ },
+ {
+  "t": 44.0,
+  "name": "go_phim",
+  "note": "văn phòng, gõ phím, tới 45.4"
+ },
+ {
+  "t": 45.2,
+  "name": "xe_giay",
+  "note": "đường xé trượt lên, khung mẹ mở rộng"
+ },
+ {
+  "t": 47.98,
+  "name": "luot_trang",
+  "note": "trang trượt"
+ },
+ {
+  "t": 48.3,
+  "name": "dam_dong",
+  "note": "rì rầm đám đông, tắt ở 50.8"
+ },
+ {
+  "t": 48.65,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 1"
+ },
+ {
+  "t": 48.9,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 2"
+ },
+ {
+  "t": 49.15,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 3"
+ },
+ {
+  "t": 49.4,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 4"
+ },
+ {
+  "t": 49.7,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 5"
+ },
+ {
+  "t": 49.92,
+  "name": "giay_chia",
+  "note": "tờ giấy chìa tới 6"
+ },
+ {
+  "t": 50.72,
+  "name": "mau_loang",
+  "note": "bát cơm loang ra"
+ },
+ {
+  "t": 51.7,
+  "name": "dat_bat",
+  "note": "bát cơm chạm bàn"
+ },
+ {
+  "t": 52.0,
+  "name": "day_bat",
+  "note": "đẩy bát nhẹ về phía trước"
+ },
+ {
+  "t": 53.16,
+  "name": "lat_trang",
+  "note": "lật trang"
+ },
+ {
+  "t": 53.4,
+  "name": "pho_dong",
+  "note": "phố rất khẽ, tới 58.9"
+ },
+ {
+  "t": 53.67,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 12"
+ },
+ {
+  "t": 54.33,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 12"
+ },
+ {
+  "t": 54.9,
+  "name": "mau_loang_lon",
+  "note": "cao trào, màu loang khắp trang, tới 58.3"
+ },
+ {
+  "t": 55.0,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 12"
+ },
+ {
+  "t": 55.66,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 12"
+ },
+ {
+  "t": 56.33,
+  "name": "buoc_chan",
+  "note": "bạn bước trên phố, cảnh 12"
+ },
+ {
+  "t": 58.9,
+  "name": "luot_trang",
+  "note": "trang trượt sang tối"
+ },
+ {
+  "t": 61.02,
+  "name": "cham_man_hinh",
+  "note": "ngón tay bấm nút gọi"
+ },
+ {
+  "t": 61.3,
+  "name": "chuong_goi",
+  "note": "chuông chờ, tới 61.9"
+ },
+ {
+  "t": 61.72,
+  "name": "luot_trang",
+  "note": "trang trượt lên"
+ },
+ {
+  "t": 61.8,
+  "name": "dien_thoai_reo",
+  "note": "máy của mẹ rung trên bàn, tới 62.15"
+ },
+ {
+  "t": 62.2,
+  "name": "nhac_may",
+  "note": "mẹ cầm máy lên"
+ },
+ {
+  "t": 63.4,
+  "name": "me_cuoi",
+  "note": "mẹ cười khẽ"
+ }
+]
